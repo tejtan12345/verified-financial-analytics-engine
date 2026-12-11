@@ -70,7 +70,7 @@ The base model frequently generated malformed or unsupported DSL operations and 
 - PDF → typed signed statement cells → issuer/period/statement checks → SQLite → deterministic formula → source page references. The prepared database contains 3,812 cells across 16 filings. The API exposes 35 metric names; not all have been benchmarked.
 - Supplied table/text → lexical IDF ranking and MiniLM cross-encoder → Qwen3-4B + third-party finance LoRA → bounded whitelist arithmetic program → operand/source validation → execution trace or abstention. No free-form model-generated numeric answer is trusted.
 - FastAPI endpoints `/health`, `/documents`, `/metrics`, `/metric`, `/query`, `/reason`; read-only statement storage, SQLite query cache, structured latency logs, Streamlit dashboard. Actual local API and dashboard smoke tests are saved. The load test measures cached metric requests, not LLM throughput.
-- Docker/Compose and GitHub Actions configuration are supplied, but container execution and remote CI/cloud deployment have not been verified.
+- Docker/Compose configuration is supplied; container execution and cloud deployment have not been verified. The GitHub Actions workflow checks unit/API tests, benchmark source locks, and Python compilation; see the CI badge for the latest status.
 
 ## Run V4
 

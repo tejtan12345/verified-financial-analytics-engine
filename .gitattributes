@@ -1,0 +1,2 @@
+# Keep frozen benchmark bytes exactly as committed across all platforms.
+* -text
