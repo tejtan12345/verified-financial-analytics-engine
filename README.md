@@ -1,10 +1,16 @@
-# Verified Financial Analytics Engine (V4)
+# Verified Financial Analytics Engine (V4) — GenAI, LLMs & Financial RAG
 
 **Current release:** a Python financial statement analytics and evidence-constrained numerical reasoning engine. Two distinct workflows support deterministic metrics from indexed annual filings and LLM-generated arithmetic programs over supplied financial tables/text. Research software, not financial advice.
 
 [![CI](https://github.com/tejtan12345/verified-financial-analytics-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/tejtan12345/verified-financial-analytics-engine/actions)
 
-**43/60 exact** | **95.3% source recall** | **294.9 cached requests/sec** | **36 local tests**
+**43/60 exact** | **95.3% evidence recall** | **294.9 cached requests/sec** | **36/36 CI tests passed**
+
+**Technology stack:** Python · Generative AI (GenAI) · Large Language Models (LLMs) · Retrieval-Augmented Generation (RAG) · Agentic AI tool use · Qwen3-4B · third-party QLoRA/PEFT adapter · BM25 · FAISS · semantic search · MiniLM cross-encoder reranking · ONNX Runtime · llama.cpp/GGUF · deterministic program execution · FastAPI · Pydantic · SQLite · PyMuPDF · Streamlit · Docker · GitHub Actions.
+
+**Engineering focus:** financial NLP, grounded numerical reasoning, hybrid retrieval (historical RAG lane), LLM evaluation, model ablation, evidence provenance, abstention, API caching, and reproducible benchmarks.
+
+[Immutable v4.0.0 release](https://github.com/tejtan12345/verified-financial-analytics-engine/releases/tag/v4.0.0) · [Verified CI run](https://github.com/tejtan12345/verified-financial-analytics-engine/actions/runs/48726702055)
 
 ```mermaid
 flowchart LR
