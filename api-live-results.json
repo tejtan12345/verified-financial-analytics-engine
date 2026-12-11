@@ -1,0 +1,23 @@
+{
+  "scope": "actual full-PDF parsing, live local model routing and FastAPI test client; lexical index injection bypasses unrelated embedding preparation",
+  "http_status": 200,
+  "result": {
+    "answer": "11588.0",
+    "status": "calculated",
+    "route": "numeric_metric",
+    "decision": {
+      "metric": "net_income",
+      "seconds": 0.8001657000277191,
+      "tokens": 154
+    },
+    "metric": "net_income",
+    "value": 11588.0,
+    "doc": "AMAZON_2019_10K",
+    "page": 38,
+    "evidence": [
+      "Net income                                                                       $          3,033   $        10,073   $          11,588"
+    ]
+  },
+  "question": "What is Amazon's FY2019 net income attributable to shareholders (in USD millions)?",
+  "indexed_pages": 83
+}

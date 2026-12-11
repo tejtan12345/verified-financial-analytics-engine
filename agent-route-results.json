@@ -1,0 +1,29 @@
+{
+  "scope": "live model-planned tool smoke test, not independent benchmark",
+  "question": "What is AMD's FY2022 quick ratio? Calculate using cash, short-term investments, accounts receivable and receivables from related parties divided by total current liabilities.",
+  "pages": [
+    {
+      "doc": "AMD_2022_10K",
+      "page": 56
+    },
+    {
+      "doc": "AMD_2022_10K",
+      "page": 58
+    },
+    {
+      "doc": "AMD_2022_10K",
+      "page": 72
+    }
+  ],
+  "result": {
+    "selected_action": "financial_formula",
+    "routing_seconds": 18.635574699845165,
+    "routing_tokens": 101,
+    "answer": "Quick ratio: 1.57",
+    "value": 1.5674360182132203,
+    "expression": "(4835.0+1020.0+4126.0+2.0)/6369.0",
+    "doc": "AMD_2022_10K",
+    "page": 56,
+    "status": "calculated"
+  }
+}

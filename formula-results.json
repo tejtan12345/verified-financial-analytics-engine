@@ -1,0 +1,36 @@
+{
+  "scope": "deterministic arithmetic route; no LLM; unsupported questions are excluded from result rows",
+  "total_questions": 21,
+  "answered": 2,
+  "rows": [
+    {
+      "id": "financebench_id_00222",
+      "question": "Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "gold_answer": "Yes. The quick ratio is 1.57, calculated as (cash and cash equivalents+Short term investments+Accounts receivable, net+receivables from related parties)/ (current liabilities).",
+      "result": {
+        "answer": "Quick ratio: 1.57",
+        "value": 1.5674360182132203,
+        "expression": "(4835.0+1020.0+4126.0+2.0)/6369.0",
+        "doc": "AMD_2022_10K",
+        "page": 56,
+        "status": "calculated"
+      }
+    },
+    {
+      "id": "financebench_id_01279",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?",
+      "gold_answer": "In 2022, AMD brought in the most cashflow from Operations",
+      "result": {
+        "answer": "Operating activities",
+        "values": {
+          "operating": 3565.0,
+          "investing": 1999.0,
+          "financing": -3264.0
+        },
+        "doc": "AMD_2022_10K",
+        "page": 58,
+        "status": "calculated"
+      }
+    }
+  ]
+}

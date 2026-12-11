@@ -1,0 +1,475 @@
+{
+  "scope": "Exploratory query expansion informed by AMD examples; other companies not used to design rules, not independent benchmark validation",
+  "summary": {
+    "all": {
+      "baseline": {
+        "hit_at_3": 0.23809523809523808,
+        "hit_at_10": 0.3333333333333333,
+        "recall_at_10": 0.3333333333333333,
+        "mrr": 0.20396825396825397,
+        "seconds": 0.0033058428449467534
+      },
+      "expanded": {
+        "hit_at_3": 0.2857142857142857,
+        "hit_at_10": 0.38095238095238093,
+        "recall_at_10": 0.38095238095238093,
+        "mrr": 0.30204081632653057,
+        "seconds": 0.003348123770029772
+      }
+    },
+    "development_AMD": {
+      "baseline": {
+        "hit_at_3": 0.42857142857142855,
+        "hit_at_10": 0.7142857142857143,
+        "recall_at_10": 0.7142857142857143,
+        "mrr": 0.3261904761904762,
+        "seconds": 0.0015375428566975252
+      },
+      "expanded": {
+        "hit_at_3": 0.7142857142857143,
+        "hit_at_10": 1.0,
+        "recall_at_10": 1.0,
+        "mrr": 0.7632653061224489,
+        "seconds": 0.0017208571080118418
+      }
+    },
+    "other_companies": {
+      "baseline": {
+        "hit_at_3": 0.14285714285714285,
+        "hit_at_10": 0.14285714285714285,
+        "recall_at_10": 0.14285714285714285,
+        "mrr": 0.14285714285714285,
+        "seconds": 0.004189992839071367
+      },
+      "expanded": {
+        "hit_at_3": 0.07142857142857142,
+        "hit_at_10": 0.07142857142857142,
+        "recall_at_10": 0.07142857142857142,
+        "mrr": 0.07142857142857142,
+        "seconds": 0.004161757101038737
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "financebench_id_00222",
+      "doc": "AMD_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0029334998689591885
+        },
+        "expanded": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.0028736998792737722
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00995",
+      "doc": "AMD_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "mrr": 0.25,
+          "recall_at_10": 1.0,
+          "seconds": 0.0013713000807911158
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "mrr": 0.2,
+          "recall_at_10": 1.0,
+          "seconds": 0.0012966999784111977
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01198",
+      "doc": "AMD_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 0.3333333333333333,
+          "recall_at_10": 1.0,
+          "seconds": 0.00098209991119802
+        },
+        "expanded": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.0015737998764961958
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00917",
+      "doc": "AMD_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.0019954999443143606
+        },
+        "expanded": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.0019223999697715044
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01279",
+      "doc": "AMD_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "mrr": 0.2,
+          "recall_at_10": 1.0,
+          "seconds": 0.0014285000506788492
+        },
+        "expanded": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.0016709000337868929
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00563",
+      "doc": "AMD_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 0.5,
+          "recall_at_10": 1.0,
+          "seconds": 0.0013047000393271446
+        },
+        "expanded": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.001375199994072318
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00757",
+      "doc": "AMD_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0007472001016139984
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "mrr": 0.14285714285714285,
+          "recall_at_10": 1.0,
+          "seconds": 0.0013333000242710114
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00476",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.006411799928173423
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.007415399886667728
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01028",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004446099977940321
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004064599983394146
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00723",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.007535400101915002
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.007679399801418185
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00720",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.007110100006684661
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0077217998914420605
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01351",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004335499834269285
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004741600016131997
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01964",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.003977800020948052
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004567899974063039
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01981",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0035135000944137573
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0033187000080943108
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00517",
+      "doc": "BOEING_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.006236599991098046
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004571799887344241
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01091",
+      "doc": "BOEING_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0032261000014841557
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.001882599899545312
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00678",
+      "doc": "BOEING_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004001100081950426
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.004646999994292855
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01290",
+      "doc": "BOEING_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0020066997967660427
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0019626000430434942
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00464",
+      "doc": "BOEING_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.001704599941149354
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0017049000598490238
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00494",
+      "doc": "BOEING_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.0020006000995635986
+        },
+        "expanded": {
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "mrr": 1.0,
+          "recall_at_10": 1.0,
+          "seconds": 0.001982299843803048
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00585",
+      "doc": "BOEING_2022_10K",
+      "modes": {
+        "baseline": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.0021539998706430197
+        },
+        "expanded": {
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "mrr": 0,
+          "recall_at_10": 0.0,
+          "seconds": 0.002004000125452876
+        }
+      }
+    }
+  ]
+}

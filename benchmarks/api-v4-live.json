@@ -1,0 +1,86 @@
+{
+  "scope": "real loopback API smoke: actual Amazon statement database and synthetic structured table; model invoked live",
+  "query_status": 200,
+  "query": {
+    "status": "calculated",
+    "document": "AMAZON_2019_10K",
+    "metric": "net_income",
+    "year": 2019,
+    "value": 11588000000.0,
+    "unit": "USD",
+    "evidence": [
+      {
+        "id": "p37r25c2",
+        "source": "income_issuer",
+        "label": "Net income",
+        "raw": "11,588",
+        "value": 11588.0,
+        "percent": false,
+        "year": 2019,
+        "unit_multiplier": 1000000,
+        "doc": "AMAZON_2019_10K",
+        "page": 38
+      }
+    ],
+    "cache_hit": true,
+    "latency_ms": 8.296
+  },
+  "reason_status": 200,
+  "reason": {
+    "status": "calculated",
+    "selected_text": [],
+    "raw_model": "PROGRAM: subtract(120, 100), divide(#0, 100)\nANSWER: 0.2",
+    "tokens": 483,
+    "program": "subtract(120, 100), divide(#0, 100)",
+    "value": 0.2,
+    "evidence": [
+      {
+        "id": "r1c1",
+        "source": "table_1",
+        "label": "revenue | 2022",
+        "raw": "120",
+        "value": 120.0,
+        "percent": false,
+        "year": null,
+        "unit_multiplier": 1,
+        "doc": "demo-table",
+        "page": null,
+        "match": "exact_or_percent_scale"
+      },
+      {
+        "id": "r1c2",
+        "source": "table_1",
+        "label": "revenue | 2021",
+        "raw": "100",
+        "value": 100.0,
+        "percent": false,
+        "year": null,
+        "unit_multiplier": 1,
+        "doc": "demo-table",
+        "page": null,
+        "match": "exact_or_percent_scale"
+      }
+    ],
+    "trace": [
+      {
+        "operation": "subtract",
+        "args": [
+          "120",
+          "100"
+        ],
+        "value": 20.0
+      },
+      {
+        "operation": "divide",
+        "args": [
+          "#0",
+          "100"
+        ],
+        "value": 0.2
+      }
+    ],
+    "seconds": 9.077911299886182,
+    "document": "demo-table",
+    "latency_ms": 9078.162
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "scope": "post-run assistant semantic/evidence audit, subjective and not independently blinded; exact-match metric remains in v3-results.json",
+  "summary": {
+    "regression": {
+      "n": 12,
+      "grounded_correct": 5,
+      "answer_only_correct_including_grounded": 5,
+      "abstain": 2,
+      "partial": 1,
+      "wrong": 4,
+      "unsupported_answer_only": 0
+    },
+    "fresh": {
+      "n": 23,
+      "grounded_correct": 4,
+      "answer_only_correct_including_grounded": 6,
+      "abstain": 6,
+      "partial": 1,
+      "wrong": 10,
+      "unsupported_answer_only": 2
+    }
+  },
+  "rows": [
+    {
+      "id": "financebench_id_01163",
+      "group": "regression",
+      "grade": "correct",
+      "reason": "Operating activities correctly identified; extracted signed cash flows."
+    },
+    {
+      "id": "financebench_id_01275",
+      "group": "regression",
+      "grade": "correct",
+      "reason": "Operating activities correctly identified; exact subtotal 1,824 in extraction trace."
+    },
+    {
+      "id": "financebench_id_00799",
+      "group": "regression",
+      "grade": "correct",
+      "reason": "Both fiscal-year ratios and trend match reference."
+    },
+    {
+      "id": "financebench_id_00394",
+      "group": "regression",
+      "grade": "wrong",
+      "reason": "Selected wrong segment and value."
+    },
+    {
+      "id": "financebench_id_00601",
+      "group": "regression",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_00669",
+      "group": "regression",
+      "grade": "wrong",
+      "reason": "Explains SG&A rather than gross-margin drivers."
+    },
+    {
+      "id": "financebench_id_01936",
+      "group": "regression",
+      "grade": "partial",
+      "reason": "Identifies employee costs but misses requested liability concentration; cites stale balance."
+    },
+    {
+      "id": "financebench_id_00859",
+      "group": "regression",
+      "grade": "wrong",
+      "reason": "Incorrect derivative instrument and notional value."
+    },
+    {
+      "id": "financebench_id_00711",
+      "group": "regression",
+      "grade": "wrong",
+      "reason": "Fails to compute turnover and asserts unsupported irrelevance."
+    },
+    {
+      "id": "financebench_id_01902",
+      "group": "regression",
+      "grade": "correct",
+      "reason": "Correct entertainment category, 9% growth, gaming driver."
+    },
+    {
+      "id": "financebench_id_01482",
+      "group": "regression",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_00684",
+      "group": "regression",
+      "grade": "correct",
+      "reason": "Decline is correct; cited statement gives 19.4% to 18.5%, a rounding difference from reference 0.8 percentage points."
+    },
+    {
+      "id": "financebench_id_01487",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Contradictory yes/no and wrong margin values."
+    },
+    {
+      "id": "financebench_id_00839",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Wrong CEO/company experience."
+    },
+    {
+      "id": "financebench_id_00746",
+      "group": "fresh",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_00070",
+      "group": "fresh",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_00956",
+      "group": "fresh",
+      "grade": "correct",
+      "reason": "1.3% sales growth supports not high growth; evidence page matches."
+    },
+    {
+      "id": "financebench_id_00705",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Returns new credit limit, not amount of increase."
+    },
+    {
+      "id": "financebench_id_02416",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Speculates unmentioned acquisition names."
+    },
+    {
+      "id": "financebench_id_00302",
+      "group": "fresh",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_00216",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Quick ratio definition/result disagrees with reference; no healthy-liquidity conclusion."
+    },
+    {
+      "id": "financebench_id_01474",
+      "group": "fresh",
+      "grade": "correct",
+      "reason": "Strong first-quarter performance is the explicit driver; source supports."
+    },
+    {
+      "id": "financebench_id_00790",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Opposite capital-intensity conclusion."
+    },
+    {
+      "id": "financebench_id_01319",
+      "group": "fresh",
+      "grade": "answer_only",
+      "reason": "Zero matches reference, but cited page is MD&A rather than income statement; absence not established."
+    },
+    {
+      "id": "financebench_id_01488",
+      "group": "fresh",
+      "grade": "correct",
+      "reason": "Consumer Health is correct; cited filing/page matches reference."
+    },
+    {
+      "id": "financebench_id_00299",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Wrong segment and revenue."
+    },
+    {
+      "id": "financebench_id_01254",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Incorrect dividend conclusion; wrong filing."
+    },
+    {
+      "id": "financebench_id_00651",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Does not answer requested acceleration comparison; returns incomplete answer."
+    },
+    {
+      "id": "financebench_id_00206",
+      "group": "fresh",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_01491",
+      "group": "fresh",
+      "grade": "correct",
+      "reason": "13.2 billion and correct event; cited evidence supports."
+    },
+    {
+      "id": "financebench_id_01079",
+      "group": "fresh",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_00460",
+      "group": "fresh",
+      "grade": "partial",
+      "reason": "Correct decline direction but incorrect scope/counts."
+    },
+    {
+      "id": "financebench_id_01148",
+      "group": "fresh",
+      "grade": "answer_only",
+      "reason": "Packaging industry matches reference, but cited debt indenture does not establish industry; wrong filing."
+    },
+    {
+      "id": "financebench_id_00822",
+      "group": "fresh",
+      "grade": "abstain",
+      "reason": "No answer."
+    },
+    {
+      "id": "financebench_id_00438",
+      "group": "fresh",
+      "grade": "wrong",
+      "reason": "Does not provide requested operating margin comparison."
+    }
+  ]
+}

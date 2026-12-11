@@ -1,0 +1,4216 @@
+{
+  "scope": "FinQA supplied full table plus retrieved text, no gold evidence; intersect official split with adapter author's specified company split; sample, not full leaderboard",
+  "adapter_split": "test",
+  "eligible": 460,
+  "n": 60,
+  "strict_execution_correct": 43,
+  "normalized_numeric_correct": 44,
+  "answered": 54,
+  "facts": 1710,
+  "mean_gold_source_recall": 0.9527777777777777,
+  "all_gold_sources_retrieved": 54,
+  "median_seconds": 6.2813698498066515,
+  "model_tokens": 52505,
+  "rows": [
+    {
+      "id": "HOLX/2009/page_151.pdf-1",
+      "question": "what is the total fair value of non-vested shares as of september 26 , 2009?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_1",
+          "post_1",
+          "post_7",
+          "post_11",
+          "post_6"
+        ],
+        "raw_model": "PROGRAM: multiply(2770, 21.96)\nANSWER: 61073.2",
+        "tokens": 794,
+        "program": "multiply(2770, 21.96)",
+        "value": 60829.200000000004,
+        "evidence": [
+          {
+            "id": "r5c1",
+            "source": "table_5",
+            "label": "non-vested at september 26 2009 | number of shares",
+            "raw": "2770",
+            "value": 2770.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HOLX/2009/page_151.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r5c2",
+            "source": "table_5",
+            "label": "non-vested at september 26 2009 | weighted-average grant-date fair value",
+            "raw": "$ 21.96",
+            "value": 21.96,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HOLX/2009/page_151.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "multiply",
+            "args": [
+              "2770",
+              "21.96"
+            ],
+            "value": 60829.200000000004
+          }
+        ],
+        "seconds": 4.931303600082174
+      },
+      "gold_answer": 60829.2,
+      "gold_program": "multiply(2770, 21.96)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "C/2008/page_44.pdf-2",
+      "question": "what was the percentage change in non-interest revenue from 2007 to 2008?",
+      "result": {
+        "status": "abstain",
+        "selected_text": [
+          "post_1",
+          "pre_1",
+          "post_6",
+          "post_5",
+          "post_8"
+        ],
+        "raw_model": "PROGRAM: subtract(438, -291), divide(#0, -291)\nANSWER: -2.54296",
+        "tokens": 1023,
+        "program": "subtract(438, -291), divide(#0, -291)",
+        "reason": "operand not present in supplied evidence: -291",
+        "seconds": 7.119468899909407
+      },
+      "gold_answer": 2.50515,
+      "gold_program": "subtract(438, -291), divide(#0, 291)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETFC/2012/page_43.pdf-1",
+      "question": "what was the change in otti between 2011 and 2012 , in millions?",
+      "result": {
+        "status": "abstain",
+        "selected_text": [
+          "pre_1",
+          "post_0",
+          "pre_0",
+          "post_2",
+          "post_7"
+        ],
+        "raw_model": "PROGRAM: subtract(-19.8, -9.2)\nANSWER: -10.6",
+        "tokens": 882,
+        "program": "subtract(-19.8, -9.2)",
+        "reason": "operand not present in supplied evidence: -19.8",
+        "seconds": 5.658538300078362
+      },
+      "gold_answer": 10.6,
+      "gold_program": "subtract(19.8, 9.2)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETFC/2007/page_18.pdf-1",
+      "question": "as of december 2007 what was the ratio of the square footage in alpharetta georgia to charlotte north carolina",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_2",
+          "pre_1",
+          "post_17",
+          "pre_3",
+          "post_2"
+        ],
+        "raw_model": "PROGRAM: divide(219000, 83000)\nANSWER: 2.63859",
+        "tokens": 703,
+        "program": "divide(219000, 83000)",
+        "value": 2.63855421686747,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "alpharetta georgia | approximate square footage",
+            "raw": "219000",
+            "value": 219000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETFC/2007/page_18.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "charlotte north carolina | approximate square footage",
+            "raw": "83000",
+            "value": 83000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETFC/2007/page_18.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "219000",
+              "83000"
+            ],
+            "value": 2.63855421686747
+          }
+        ],
+        "seconds": 4.394128499785438
+      },
+      "gold_answer": 2.63855,
+      "gold_program": "divide(219000, 83000)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "UAA/2016/page_42.pdf-4",
+      "question": "what was the percentage change in working capital from 2015 to 2016?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "pre_0"
+        ],
+        "raw_model": "PROGRAM: subtract(1279337, 1019953), divide(#0, 1019953)\nANSWER: 0.25443",
+        "tokens": 923,
+        "program": "subtract(1279337, 1019953), divide(#0, 1019953)",
+        "value": 0.25430975741039047,
+        "evidence": [
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "working capital ( 1 ) | at december 31 , 2016",
+            "raw": "1279337",
+            "value": 1279337.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "UAA/2016/page_42.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c2",
+            "source": "table_2",
+            "label": "working capital ( 1 ) | at december 31 , 2015",
+            "raw": "1019953",
+            "value": 1019953.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "UAA/2016/page_42.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "1279337",
+              "1019953"
+            ],
+            "value": 259384.0
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "1019953"
+            ],
+            "value": 0.25430975741039047
+          }
+        ],
+        "seconds": 7.158661800203845
+      },
+      "gold_answer": 0.25431,
+      "gold_program": "subtract(1279337, 1019953), divide(#0, 1019953)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "PKG/2005/page_74.pdf-2",
+      "question": "the company purchased how much in millions during the year ended december 31 , 2004 and during the year ended december 31 , 2003 under purchase agreements?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_1",
+          "pre_1",
+          "pre_2",
+          "post_14",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: add(17.6, 19.3)\nANSWER: 36.9",
+        "tokens": 680,
+        "program": "add(17.6, 19.3)",
+        "value": 36.900000000000006,
+        "evidence": [
+          {
+            "id": "post_1_3",
+            "source": "post_1",
+            "label": "the company purchased $ 12.8 million during the year ended december 31 , 2005 , $ 17.6 million during the year ended december 31 , 2004 , and $ 19.3 million during the year ended december 31 , 2003 under these purchase agreements .",
+            "raw": "$ 17.6",
+            "value": 17.6,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "PKG/2005/page_74.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_1_6",
+            "source": "post_1",
+            "label": "the company purchased $ 12.8 million during the year ended december 31 , 2005 , $ 17.6 million during the year ended december 31 , 2004 , and $ 19.3 million during the year ended december 31 , 2003 under these purchase agreements .",
+            "raw": "$ 19.3",
+            "value": 19.3,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "PKG/2005/page_74.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "17.6",
+              "19.3"
+            ],
+            "value": 36.900000000000006
+          }
+        ],
+        "seconds": 3.9047419000416994
+      },
+      "gold_answer": 36.9,
+      "gold_program": "add(17.6, 19.3)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "PKG/2002/page_52.pdf-2",
+      "question": "what is the total value of the balance of options as of december 31 , 2002 , in millions?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_8",
+          "pre_0",
+          "pre_2",
+          "pre_4",
+          "pre_6"
+        ],
+        "raw_model": "PROGRAM: multiply(6474102, 9.10), divide(#0, const_1000000)\nANSWER: 589.145",
+        "tokens": 1006,
+        "program": "multiply(6474102, 9.10), divide(#0, const_1000000)",
+        "value": 58.91432819999999,
+        "evidence": [
+          {
+            "id": "r13c1",
+            "source": "table_13",
+            "label": "balance december 31 2002 | options",
+            "raw": "6474102",
+            "value": 6474102.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "PKG/2002/page_52.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r13c2",
+            "source": "table_13",
+            "label": "balance december 31 2002 | weighted-average exercise price",
+            "raw": "$ 9.10",
+            "value": 9.1,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "PKG/2002/page_52.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "multiply",
+            "args": [
+              "6474102",
+              "9.10"
+            ],
+            "value": 58914328.199999996
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "const_1000000"
+            ],
+            "value": 58.91432819999999
+          }
+        ],
+        "seconds": 8.13337520021014
+      },
+      "gold_answer": 58.91433,
+      "gold_program": "multiply(6474102, 9.10), divide(#0, const_1000000)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "HUM/2009/page_105.pdf-1",
+      "question": "what was the percent of the change of the weighted-average fair value at grant date from 2008 to 2009",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_12",
+          "pre_13",
+          "pre_6",
+          "pre_9",
+          "pre_5"
+        ],
+        "raw_model": "PROGRAM: subtract(14.24, 17.95), divide(#0, 17.95)\nANSWER: -0.20668",
+        "tokens": 837,
+        "program": "subtract(14.24, 17.95), divide(#0, 17.95)",
+        "value": -0.20668523676880218,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "weighted-average fair value at grant date | 2009",
+            "raw": "$ 14.24",
+            "value": 14.24,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HUM/2009/page_105.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r1c2",
+            "source": "table_1",
+            "label": "weighted-average fair value at grant date | 2008",
+            "raw": "$ 17.95",
+            "value": 17.95,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HUM/2009/page_105.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "14.24",
+              "17.95"
+            ],
+            "value": -3.709999999999999
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "17.95"
+            ],
+            "value": -0.20668523676880218
+          }
+        ],
+        "seconds": 6.645334899891168
+      },
+      "gold_answer": -0.20669,
+      "gold_program": "subtract(14.24, 17.95), divide(#0, 17.95)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2016/page_374.pdf-4",
+      "question": "for 2016 , what percentage of net revenue was due to the retail electric price adjustment?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "pre_4",
+          "pre_5",
+          "pre_1",
+          "pre_2"
+        ],
+        "raw_model": "PROGRAM: divide(19.4, 705.4)\nANSWER: 0.02747",
+        "tokens": 868,
+        "program": "divide(19.4, 705.4)",
+        "value": 0.02750212645307627,
+        "evidence": [
+          {
+            "id": "post_0_0",
+            "source": "post_0",
+            "label": "the retail electric price variance is primarily due to a $ 19.4 million net annual increase in revenues , as approved by the mpsc , effective with the first billing cycle of july 2016 , and an increase in revenues collected through the storm damage rider .",
+            "raw": "$ 19.4",
+            "value": 19.4,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_374.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r7c1",
+            "source": "table_7",
+            "label": "2016 net revenue | amount ( in millions )",
+            "raw": "$ 705.4",
+            "value": 705.4,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_374.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "19.4",
+              "705.4"
+            ],
+            "value": 0.02750212645307627
+          }
+        ],
+        "seconds": 6.1740399999544024
+      },
+      "gold_answer": 0.01829,
+      "gold_program": "divide(12.9, 705.4)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "RSG/2016/page_139.pdf-2",
+      "question": "as of december 31 , 2016 what was the percent of the outstanding authorized purchase capacity of the the october 2015 plan",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_5",
+          "pre_4",
+          "pre_3",
+          "post_1",
+          "pre_2"
+        ],
+        "raw_model": "PROGRAM: divide(451.7, const_1000)\nANSWER: 0.4517",
+        "tokens": 771,
+        "program": "divide(451.7, const_1000)",
+        "value": 0.4517,
+        "evidence": [
+          {
+            "id": "post_5_3",
+            "source": "post_5",
+            "label": "as of december 31 , 2016 , the october 2015 repurchase program had remaining authorized purchase capacity of $ 451.7 million .",
+            "raw": "$ 451.7",
+            "value": 451.7,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "RSG/2016/page_139.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "451.7",
+              "const_1000"
+            ],
+            "value": 0.4517
+          }
+        ],
+        "seconds": 5.098666199948639
+      },
+      "gold_answer": 0.50189,
+      "gold_program": "divide(451.7, 900.0)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2008/page_298.pdf-3",
+      "question": "how is the cash flow of entergy gulf states louisiana affected by the balance from money pool from 2007 to 2008 , in thousands?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_9",
+          "post_3",
+          "pre_1",
+          "post_1",
+          "pre_7"
+        ],
+        "raw_model": "PROGRAM: subtract(11589, 55509)\nANSWER: -43920",
+        "tokens": 796,
+        "program": "subtract(11589, 55509)",
+        "value": -43920.0,
+        "evidence": [
+          {
+            "id": "r2c0",
+            "source": "table_2",
+            "label": "$ 11589 | 2008",
+            "raw": "$ 11589",
+            "value": 11589.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_298.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "$ 11589 | 2007",
+            "raw": "$ 55509",
+            "value": 55509.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_298.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "11589",
+              "55509"
+            ],
+            "value": -43920.0
+          }
+        ],
+        "seconds": 5.274396899854764
+      },
+      "gold_answer": 43920.0,
+      "gold_program": "subtract(55509, 11589)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "DXC/2018/page_56.pdf-1",
+      "question": "in fiscal 2018 what percentage of total costs and expenses was costs of services ( excludes depreciation and amortization and restructuring costs ) ?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_5",
+          "post_12",
+          "post_14",
+          "post_11",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: divide(17944, 22885)\nANSWER: 0.78477",
+        "tokens": 1228,
+        "program": "divide(17944, 22885)",
+        "value": 0.7840943849683198,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "costs of services ( excludes depreciation and amortization and restructuring costs ) | fiscal years ended march 31 2018",
+            "raw": "$ 17944",
+            "value": 17944.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "DXC/2018/page_56.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r8c1",
+            "source": "table_8",
+            "label": "total costs and expenses | fiscal years ended march 31 2018",
+            "raw": "$ 22885",
+            "value": 22885.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "DXC/2018/page_56.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "17944",
+              "22885"
+            ],
+            "value": 0.7840943849683198
+          }
+        ],
+        "seconds": 10.06636429997161
+      },
+      "gold_answer": 0.78409,
+      "gold_program": "divide(17944, 22885)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "STT/2011/page_69.pdf-2",
+      "question": "what is the approximate total number of workforce before the restructuring program?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_3",
+          "pre_3",
+          "post_7",
+          "pre_4",
+          "post_9"
+        ],
+        "raw_model": "PROGRAM: divide(1400, 5%)\nANSWER: 28000",
+        "tokens": 833,
+        "program": "divide(1400, 5%)",
+        "value": 28000.0,
+        "evidence": [
+          {
+            "id": "post_3_1",
+            "source": "post_3",
+            "label": "in 2010 , in connection with the program , we initiated the involuntary termination of 1400 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 .",
+            "raw": "1400",
+            "value": 1400.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "STT/2011/page_69.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_3_2",
+            "source": "post_3",
+            "label": "in 2010 , in connection with the program , we initiated the involuntary termination of 1400 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 .",
+            "raw": "5%",
+            "value": 5.0,
+            "percent": true,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "STT/2011/page_69.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "1400",
+              "5%"
+            ],
+            "value": 28000.0
+          }
+        ],
+        "seconds": 5.525997099932283
+      },
+      "gold_answer": 28000.0,
+      "gold_program": "divide(1400, 5%)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "DG/2010/page_136.pdf-1",
+      "question": "what is the maximum depreciation rate that can be used for furniture fixtures and equipment?",
+      "result": {
+        "status": "abstain",
+        "selected_text": [
+          "pre_7",
+          "pre_6",
+          "post_5",
+          "post_3",
+          "pre_2"
+        ],
+        "raw_model": "PROGRAM: divide(const_100, 10)\nANSWER: 10",
+        "tokens": 597,
+        "program": "divide(const_100, 10)",
+        "reason": "operand not present in supplied evidence: 10",
+        "seconds": 3.2688202999997884
+      },
+      "gold_answer": 33.33333,
+      "gold_program": "divide(const_100, 3)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2008/page_298.pdf-2",
+      "question": "what is the total value , in millions of dollars , of issuable long-term securities?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_7",
+          "post_3",
+          "post_4",
+          "post_1",
+          "pre_4"
+        ],
+        "raw_model": "PROGRAM: add(200, 500), add(#0, 750)\nANSWER: 1450",
+        "tokens": 823,
+        "program": "add(200, 500), add(#0, 750)",
+        "value": 1450.0,
+        "evidence": [
+          {
+            "id": "pre_7_0",
+            "source": "pre_7",
+            "label": "filed with the ferc an application , on behalf of entergy gulf states louisiana , for authority to issue up to $ 200 million of short- term debt , up to $ 500 million of tax-exempt bonds and up to $ 750 million of other long-term securities , including common and preferred membership interests and long-term debt .",
+            "raw": "$ 200",
+            "value": 200.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_298.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_7_1",
+            "source": "pre_7",
+            "label": "filed with the ferc an application , on behalf of entergy gulf states louisiana , for authority to issue up to $ 200 million of short- term debt , up to $ 500 million of tax-exempt bonds and up to $ 750 million of other long-term securities , including common and preferred membership interests and long-term debt .",
+            "raw": "$ 500",
+            "value": 500.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_298.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_7_2",
+            "source": "pre_7",
+            "label": "filed with the ferc an application , on behalf of entergy gulf states louisiana , for authority to issue up to $ 200 million of short- term debt , up to $ 500 million of tax-exempt bonds and up to $ 750 million of other long-term securities , including common and preferred membership interests and long-term debt .",
+            "raw": "$ 750",
+            "value": 750.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_298.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "200",
+              "500"
+            ],
+            "value": 700.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "750"
+            ],
+            "value": 1450.0
+          }
+        ],
+        "seconds": 5.8422153000719845
+      },
+      "gold_answer": 1450.0,
+      "gold_program": "add(200, 500), add(#0, 750)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 0.5,
+      "all_gold_sources": false
+    },
+    {
+      "id": "MSI/2007/page_70.pdf-1",
+      "question": "what was the average segment net sales from 2005 to 2007 in millions",
+      "result": {
+        "status": "abstain",
+        "selected_text": [
+          "pre_16",
+          "post_0",
+          "pre_4",
+          "pre_5",
+          "pre_8"
+        ],
+        "raw_model": "PROGRAM: table_average(segment net sales, none)\nANSWER: 6055.67",
+        "tokens": 958,
+        "program": "table_average(segment net sales, none)",
+        "reason": "nonnumeric table cell",
+        "seconds": 6.636837299913168
+      },
+      "gold_answer": 6055.66667,
+      "gold_program": "add(7729, 5400), add(5038, #0), divide(#1, const_3)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2004/page_281.pdf-2",
+      "question": "what is the money pool activity use of operating cash flows as a percentage of receivables from the money pool in 2003?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "pre_1",
+          "post_2",
+          "pre_9",
+          "post_3"
+        ],
+        "raw_model": "PROGRAM: divide(12.0, 19064)\nANSWER: 0.00063",
+        "tokens": 963,
+        "program": "divide(12.0, 19064)",
+        "value": 0.000629458665547629,
+        "evidence": [
+          {
+            "id": "post_0_2",
+            "source": "post_0",
+            "label": "money pool activity used $ 42.5 million of system energy's operating cash flows in 2004 , used $ 12.0 million in 2003 , and provided $ 6.8 million in 2002 .",
+            "raw": "$ 12.0",
+            "value": 12.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2004/page_281.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "$ 61592 | 2003",
+            "raw": "$ 19064",
+            "value": 19064.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2004/page_281.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "12.0",
+              "19064"
+            ],
+            "value": 0.000629458665547629
+          }
+        ],
+        "seconds": 6.593311699805781
+      },
+      "gold_answer": 0.62946,
+      "gold_program": "divide(19064, const_1000), divide(12.0, #0)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 0.6666666666666666,
+      "all_gold_sources": false
+    },
+    {
+      "id": "FIS/2016/page_45.pdf-2",
+      "question": "what portion of the long-term debt is due in the next 12 months?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_5",
+          "pre_23",
+          "pre_22",
+          "pre_21",
+          "pre_1"
+        ],
+        "raw_model": "PROGRAM: divide(332, 10591)\nANSWER: 0.03134",
+        "tokens": 877,
+        "program": "divide(332, 10591)",
+        "value": 0.03134737040883769,
+        "evidence": [
+          {
+            "id": "r1c2",
+            "source": "table_1",
+            "label": "long-term debt ( 1 ) | payments due in less than 1 year",
+            "raw": "$ 332",
+            "value": 332.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_45.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "long-term debt ( 1 ) | total",
+            "raw": "$ 10591",
+            "value": 10591.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_45.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "332",
+              "10591"
+            ],
+            "value": 0.03134737040883769
+          }
+        ],
+        "seconds": 5.941266299923882
+      },
+      "gold_answer": 0.03135,
+      "gold_program": "divide(332, 10591)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "EL/2008/page_59.pdf-2",
+      "question": "considering the 2008 net deferred loss , what is the percentage of amortization expenses?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_26",
+          "pre_18",
+          "pre_25",
+          "pre_15",
+          "pre_23"
+        ],
+        "raw_model": "PROGRAM: divide(34, 66.3)\nANSWER: 0.51282",
+        "tokens": 818,
+        "program": "divide(34, 66.3)",
+        "value": 0.5128205128205129,
+        "evidence": [
+          {
+            "id": "pre_26_4",
+            "source": "pre_26",
+            "label": "for fi scal 2008 , our pension plans had actual negative return on assets of $ 19.3 million as compared with expected return on assets of $ 47.0 million , which resulted in a net deferred loss of $ 66.3 million , of which approximately $ 34 million is subject to amortiza- tion over periods ranging from approximately 8 to 16 years .",
+            "raw": "$ 34",
+            "value": 34.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "EL/2008/page_59.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_26_3",
+            "source": "pre_26",
+            "label": "for fi scal 2008 , our pension plans had actual negative return on assets of $ 19.3 million as compared with expected return on assets of $ 47.0 million , which resulted in a net deferred loss of $ 66.3 million , of which approximately $ 34 million is subject to amortiza- tion over periods ranging from approximately 8 to 16 years .",
+            "raw": "$ 66.3",
+            "value": 66.3,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "EL/2008/page_59.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "34",
+              "66.3"
+            ],
+            "value": 0.5128205128205129
+          }
+        ],
+        "seconds": 5.588545200182125
+      },
+      "gold_answer": 0.51282,
+      "gold_program": "divide(34, 66.3)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "HOLX/2007/page_126.pdf-2",
+      "question": "what portion of the estimated purchase price is derived by the net tangible assets?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "pre_5",
+          "pre_8",
+          "post_6",
+          "pre_7"
+        ],
+        "raw_model": "PROGRAM: divide(2800, 73200)\nANSWER: 0.0382",
+        "tokens": 709,
+        "program": "divide(2800, 73200)",
+        "value": 0.03825136612021858,
+        "evidence": [
+          {
+            "id": "r0c1",
+            "source": "table_0",
+            "label": "net tangible assets acquired as of september 18 2007 | $ 2800",
+            "raw": "$ 2800",
+            "value": 2800.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HOLX/2007/page_126.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "trade name | $ 2800",
+            "raw": "2800",
+            "value": 2800.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HOLX/2007/page_126.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r6c1",
+            "source": "table_6",
+            "label": "estimated purchase price | $ 2800",
+            "raw": "$ 73200",
+            "value": 73200.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HOLX/2007/page_126.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "2800",
+              "73200"
+            ],
+            "value": 0.03825136612021858
+          }
+        ],
+        "seconds": 4.849413899937645
+      },
+      "gold_answer": 0.03825,
+      "gold_program": "divide(2800, 73200)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "AMT/2007/page_29.pdf-3",
+      "question": "what is the range of height of monopole towers , in feet?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_16",
+          "post_17",
+          "post_10",
+          "post_13",
+          "post_14"
+        ],
+        "raw_model": "PROGRAM: subtract(200, 50)\nANSWER: 150",
+        "tokens": 762,
+        "program": "subtract(200, 50)",
+        "value": 150.0,
+        "evidence": [
+          {
+            "id": "post_16_1",
+            "source": "post_16",
+            "label": "monopoles typically have heights ranging from 50 to 200 feet .",
+            "raw": "200",
+            "value": 200.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2007/page_29.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_16_0",
+            "source": "post_16",
+            "label": "monopoles typically have heights ranging from 50 to 200 feet .",
+            "raw": "50",
+            "value": 50.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2007/page_29.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "200",
+              "50"
+            ],
+            "value": 150.0
+          }
+        ],
+        "seconds": 4.226646400056779
+      },
+      "gold_answer": 150.0,
+      "gold_program": "subtract(200, 50)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "GS/2013/page_149.pdf-4",
+      "question": "in millions for 2013 and 2012 , what was the minimum collateral posted?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_3",
+          "post_22",
+          "post_0",
+          "pre_1",
+          "pre_0"
+        ],
+        "raw_model": "PROGRAM: table_min(collateral posted, none)\nANSWER: 18178",
+        "tokens": 823,
+        "program": "table_min(collateral posted, none)",
+        "value": 18178.0,
+        "evidence": [
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "collateral posted | as of december 2013",
+            "raw": "18178",
+            "value": 18178.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2013/page_149.pdf-4",
+            "page": null,
+            "match": "table_row"
+          },
+          {
+            "id": "r2c2",
+            "source": "table_2",
+            "label": "collateral posted | as of december 2012",
+            "raw": "24296",
+            "value": 24296.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2013/page_149.pdf-4",
+            "page": null,
+            "match": "table_row"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "table_min",
+            "args": [
+              "collateral posted",
+              "none"
+            ],
+            "value": 18178.0
+          }
+        ],
+        "seconds": 4.768010900123045
+      },
+      "gold_answer": 18178.0,
+      "gold_program": "table_min(collateral posted, none)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "MSI/2012/page_87.pdf-2",
+      "question": "what is the percent change of weighted-average estimated fair value of employee stock options between 2011 and 2012?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_19",
+          "pre_17",
+          "pre_15",
+          "post_5",
+          "post_6"
+        ],
+        "raw_model": "PROGRAM: subtract(9.60, 13.25), divide(#0, 13.25)\nANSWER: -0.27468",
+        "tokens": 953,
+        "program": "subtract(9.60, 13.25), divide(#0, 13.25)",
+        "value": -0.2754716981132076,
+        "evidence": [
+          {
+            "id": "pre_19_3",
+            "source": "pre_19",
+            "label": "the weighted-average estimated fair value of employee stock options granted during 2012 , 2011 and 2010 was $ 9.60 , $ 13.25 and $ 21.43 , respectively , using the following weighted-average assumptions: .",
+            "raw": "$ 9.60",
+            "value": 9.6,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MSI/2012/page_87.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_19_4",
+            "source": "pre_19",
+            "label": "the weighted-average estimated fair value of employee stock options granted during 2012 , 2011 and 2010 was $ 9.60 , $ 13.25 and $ 21.43 , respectively , using the following weighted-average assumptions: .",
+            "raw": "$ 13.25",
+            "value": 13.25,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MSI/2012/page_87.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "9.60",
+              "13.25"
+            ],
+            "value": -3.6500000000000004
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "13.25"
+            ],
+            "value": -0.2754716981132076
+          }
+        ],
+        "seconds": 7.119598699966446
+      },
+      "gold_answer": -0.27547,
+      "gold_program": "subtract(9.60, 13.25), divide(#0, 13.25)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 0.5,
+      "all_gold_sources": false
+    },
+    {
+      "id": "MS/2013/page_139.pdf-1",
+      "question": "did the company have more exposure to the insurance industry than the real estate industry in its derivative portfolio?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_6",
+          "pre_5",
+          "pre_7",
+          "pre_4",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: greater(538, 503)\nANSWER: yes",
+        "tokens": 759,
+        "program": "greater(538, 503)",
+        "value": "yes",
+        "evidence": [
+          {
+            "id": "r10c1",
+            "source": "table_10",
+            "label": "insurance | otc derivative products ( 1 ) ( dollars in millions )",
+            "raw": "538",
+            "value": 538.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MS/2013/page_139.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r11c1",
+            "source": "table_11",
+            "label": "real estate | otc derivative products ( 1 ) ( dollars in millions )",
+            "raw": "503",
+            "value": 503.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MS/2013/page_139.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "greater",
+            "args": [
+              "538",
+              "503"
+            ],
+            "value": "yes"
+          }
+        ],
+        "seconds": 3.951442199992016
+      },
+      "gold_answer": "yes",
+      "gold_program": "greater(538, 503)",
+      "strict": true,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "STT/2007/page_111.pdf-2",
+      "question": "what is the percent change of the amount of collateral held for indemnified securities between 2006 and 2007?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_6",
+          "post_3",
+          "pre_2",
+          "pre_5",
+          "post_2"
+        ],
+        "raw_model": "PROGRAM: subtract(572.93, 527.37), divide(#0, 527.37)\nANSWER: 0.08997",
+        "tokens": 746,
+        "program": "subtract(572.93, 527.37), divide(#0, 527.37)",
+        "value": 0.08639095890930455,
+        "evidence": [
+          {
+            "id": "post_6_0",
+            "source": "post_6",
+            "label": "government securities totaling $ 572.93 billion and $ 527.37 billion as collateral for indemnified securities on loan at december 31 , 2007 and 2006 , respectively .",
+            "raw": "$ 572.93",
+            "value": 572.93,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "STT/2007/page_111.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_6_1",
+            "source": "post_6",
+            "label": "government securities totaling $ 572.93 billion and $ 527.37 billion as collateral for indemnified securities on loan at december 31 , 2007 and 2006 , respectively .",
+            "raw": "$ 527.37",
+            "value": 527.37,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "STT/2007/page_111.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "572.93",
+              "527.37"
+            ],
+            "value": 45.559999999999945
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "527.37"
+            ],
+            "value": 0.08639095890930455
+          }
+        ],
+        "seconds": 5.589587799971923
+      },
+      "gold_answer": 0.08639,
+      "gold_program": "subtract(572.93, 527.37), divide(#0, 527.37)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 0.5,
+      "all_gold_sources": false
+    },
+    {
+      "id": "ETR/2015/page_17.pdf-4",
+      "question": "in october 2015 , what was the ratio of the entergy recorded a regulatory liability to the tax liability",
+      "result": {
+        "status": "abstain",
+        "selected_text": [
+          "post_6",
+          "post_5",
+          "pre_0",
+          "post_1",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: divide(107, 66)\nANSWER: 1.62121",
+        "tokens": 975,
+        "program": "divide(107, 66)",
+        "reason": "operand not present in supplied evidence: 66",
+        "seconds": 6.975896799936891
+      },
+      "gold_answer": 0.62121,
+      "gold_program": "subtract(107, 66), divide(#0, 66)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "AMAT/2018/page_33.pdf-2",
+      "question": "what is the roi for applied materials if the investment made on october 2013 was sold 5 years later?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_5",
+          "pre_8",
+          "pre_3",
+          "pre_0",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: subtract(198.27, const_100)\nANSWER: 98.27",
+        "tokens": 927,
+        "program": "subtract(198.27, const_100)",
+        "value": 98.27000000000001,
+        "evidence": [
+          {
+            "id": "r1c6",
+            "source": "table_1",
+            "label": "applied materials | 10/28/2018",
+            "raw": "198.27",
+            "value": 198.27,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMAT/2018/page_33.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "198.27",
+              "const_100"
+            ],
+            "value": 98.27000000000001
+          }
+        ],
+        "seconds": 7.921131500042975
+      },
+      "gold_answer": 0.9827,
+      "gold_program": "subtract(198.27, const_100), divide(#0, const_100)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "FIS/2012/page_48.pdf-3",
+      "question": "what was the percentage change in the impact of the euro on earnings from 2011 to 2012?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "post_1",
+          "post_2",
+          "post_7",
+          "pre_0"
+        ],
+        "raw_model": "PROGRAM: subtract(27.1, 26.4), divide(#0, 26.4)\nANSWER: 0.02652",
+        "tokens": 726,
+        "program": "subtract(27.1, 26.4), divide(#0, 26.4)",
+        "value": 0.026515151515151623,
+        "evidence": [
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "euro | 2012",
+            "raw": "27.1",
+            "value": 27.1,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2012/page_48.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c2",
+            "source": "table_2",
+            "label": "euro | 2011",
+            "raw": "26.4",
+            "value": 26.4,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2012/page_48.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "27.1",
+              "26.4"
+            ],
+            "value": 0.7000000000000028
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "26.4"
+            ],
+            "value": 0.026515151515151623
+          }
+        ],
+        "seconds": 5.3927052998915315
+      },
+      "gold_answer": 0.02652,
+      "gold_program": "subtract(27.1, 26.4), divide(#0, 26.4)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "TMUS/2017/page_29.pdf-2",
+      "question": "what is the average size ( in square feet ) of call centers in 2017?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_4",
+          "post_1",
+          "pre_15",
+          "post_2",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: divide(1400000, 17)\nANSWER: 82352.9",
+        "tokens": 749,
+        "program": "divide(1400000, 17)",
+        "value": 82352.94117647059,
+        "evidence": [
+          {
+            "id": "r3c2",
+            "source": "table_3",
+            "label": "call center | approximate size in square feet",
+            "raw": "1400000",
+            "value": 1400000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "TMUS/2017/page_29.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "call center | approximate number",
+            "raw": "17",
+            "value": 17.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "TMUS/2017/page_29.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "1400000",
+              "17"
+            ],
+            "value": 82352.94117647059
+          }
+        ],
+        "seconds": 4.709610600024462
+      },
+      "gold_answer": 82352.94118,
+      "gold_program": "divide(1400000, 17)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "CME/2010/page_91.pdf-1",
+      "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_15",
+          "pre_1",
+          "post_0",
+          "pre_0",
+          "post_17"
+        ],
+        "raw_model": "PROGRAM: subtract(11.2, 8.8), divide(#0, 8.8)\nANSWER: 0.27273",
+        "tokens": 774,
+        "program": "subtract(11.2, 8.8), divide(#0, 8.8)",
+        "value": 0.27272727272727254,
+        "evidence": [
+          {
+            "id": "r5c1",
+            "source": "table_5",
+            "label": "receivables from brokers | 2010",
+            "raw": "11.2",
+            "value": 11.2,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "CME/2010/page_91.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r5c2",
+            "source": "table_5",
+            "label": "receivables from brokers | 2009",
+            "raw": "8.8",
+            "value": 8.8,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "CME/2010/page_91.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "11.2",
+              "8.8"
+            ],
+            "value": 2.3999999999999986
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "8.8"
+            ],
+            "value": 0.27272727272727254
+          }
+        ],
+        "seconds": 5.708289800211787
+      },
+      "gold_answer": 0.27273,
+      "gold_program": "subtract(11.2, 8.8), divide(#0, 8.8)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "GS/2013/page_63.pdf-1",
+      "question": "in millions for 2013 and 2012 , what was average total assets?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_0",
+          "pre_5",
+          "pre_10",
+          "pre_8",
+          "pre_3"
+        ],
+        "raw_model": "PROGRAM: table_average(total assets, none)\nANSWER: 875031",
+        "tokens": 902,
+        "program": "table_average(total assets, none)",
+        "value": 925031.0,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "total assets | as of december 2013",
+            "raw": "$ 911507",
+            "value": 911507.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2013/page_63.pdf-1",
+            "page": null,
+            "match": "table_row"
+          },
+          {
+            "id": "r1c2",
+            "source": "table_1",
+            "label": "total assets | as of december 2012",
+            "raw": "$ 938555",
+            "value": 938555.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2013/page_63.pdf-1",
+            "page": null,
+            "match": "table_row"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "table_average",
+            "args": [
+              "total assets",
+              "none"
+            ],
+            "value": 925031.0
+          }
+        ],
+        "seconds": 7.310295999981463
+      },
+      "gold_answer": 925031.0,
+      "gold_program": "table_average(total assets, none)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2008/page_442.pdf-1",
+      "question": "what is the total number of restricted units expected to vest in the upcoming years?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_25",
+          "pre_15",
+          "pre_17",
+          "pre_13",
+          "pre_10"
+        ],
+        "raw_model": "PROGRAM: add(24000, 8000), add(#0, 8000), add(#1, 8000)\nANSWER: 48000",
+        "tokens": 659,
+        "program": "add(24000, 8000), add(#0, 8000), add(#1, 8000)",
+        "value": 48000.0,
+        "evidence": [
+          {
+            "id": "pre_17_0",
+            "source": "pre_17",
+            "label": "denault , entergy corporation's chief financial officer , 24000 restricted units .",
+            "raw": "24000",
+            "value": 24000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_442.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "january 25 2011 | restricted stock units",
+            "raw": "8000",
+            "value": 8000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_442.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "january 25 2012 | restricted stock units",
+            "raw": "8000",
+            "value": 8000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_442.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "january 25 2013 | restricted stock units",
+            "raw": "8000",
+            "value": 8000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_442.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "24000",
+              "8000"
+            ],
+            "value": 32000.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "8000"
+            ],
+            "value": 40000.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#1",
+              "8000"
+            ],
+            "value": 48000.0
+          }
+        ],
+        "seconds": 6.871481100097299
+      },
+      "gold_answer": 24000.0,
+      "gold_program": "add(8000, 8000), add(#0, 8000)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "C/2008/page_65.pdf-2",
+      "question": "what was the percentage increase in citigroup 2019s allowance for loan losses attributable to the consumer portfolio from 2007 to 2008",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_7",
+          "post_8",
+          "post_6",
+          "post_14",
+          "post_20"
+        ],
+        "raw_model": "PROGRAM: subtract(22.366, 12.393), divide(#0, 12.393)\nANSWER: 0.80776",
+        "tokens": 1059,
+        "program": "subtract(22.366, 12.393), divide(#0, 12.393)",
+        "value": 0.8047284757524408,
+        "evidence": [
+          {
+            "id": "post_7_1",
+            "source": "post_7",
+            "label": "for analytical purposes only , the portion of citigroup 2019s allowance for loan losses attributed to the consumer portfolio was $ 22.366 billion at december 31 , 2008 , $ 12.393 billion at december 31 , 2007 and $ 6.006 billion at december 31 , 2006 .",
+            "raw": "$ 22.366",
+            "value": 22.366,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "C/2008/page_65.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_7_4",
+            "source": "post_7",
+            "label": "for analytical purposes only , the portion of citigroup 2019s allowance for loan losses attributed to the consumer portfolio was $ 22.366 billion at december 31 , 2008 , $ 12.393 billion at december 31 , 2007 and $ 6.006 billion at december 31 , 2006 .",
+            "raw": "$ 12.393",
+            "value": 12.393,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "C/2008/page_65.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "22.366",
+              "12.393"
+            ],
+            "value": 9.972999999999999
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "12.393"
+            ],
+            "value": 0.8047284757524408
+          }
+        ],
+        "seconds": 8.89311349997297
+      },
+      "gold_answer": 0.80473,
+      "gold_program": "subtract(22.366, 12.393), divide(#0, 12.393)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "DISH/2010/page_117.pdf-2",
+      "question": "what percentage of total minimum lease payments are due in 2015?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_0",
+          "post_1",
+          "post_8",
+          "post_6",
+          "post_4"
+        ],
+        "raw_model": "PROGRAM: divide(75970, 777443)\nANSWER: 0.09767",
+        "tokens": 868,
+        "program": "divide(75970, 777443)",
+        "value": 0.09771777480792804,
+        "evidence": [
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "2013 | $ 82184",
+            "raw": "75970",
+            "value": 75970.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "DISH/2010/page_117.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "2014 | $ 82184",
+            "raw": "75970",
+            "value": 75970.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "DISH/2010/page_117.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "2015 | $ 82184",
+            "raw": "75970",
+            "value": 75970.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "DISH/2010/page_117.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r6c1",
+            "source": "table_6",
+            "label": "total minimum lease payments | $ 82184",
+            "raw": "777443",
+            "value": 777443.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "DISH/2010/page_117.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "75970",
+              "777443"
+            ],
+            "value": 0.09771777480792804
+          }
+        ],
+        "seconds": 6.348403199808672
+      },
+      "gold_answer": 0.09772,
+      "gold_program": "divide(75970, 777443)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "FIS/2017/page_64.pdf-4",
+      "question": "what percent of the total increase or decrease would the euro be in 2017?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_14",
+          "post_1",
+          "pre_11",
+          "post_7",
+          "pre_13"
+        ],
+        "raw_model": "PROGRAM: divide(35, 130)\nANSWER: 0.26923",
+        "tokens": 832,
+        "program": "divide(35, 130)",
+        "value": 0.2692307692307692,
+        "evidence": [
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "euro | 2017",
+            "raw": "35",
+            "value": 35.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2017/page_64.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r5c1",
+            "source": "table_5",
+            "label": "total increase or decrease | 2017",
+            "raw": "$ 130",
+            "value": 130.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2017/page_64.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "35",
+              "130"
+            ],
+            "value": 0.2692307692307692
+          }
+        ],
+        "seconds": 5.794951899908483
+      },
+      "gold_answer": 0.26923,
+      "gold_program": "divide(35, 130)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "C/2009/page_45.pdf-2",
+      "question": "what percent of net interest revenue where total operating expenses in 2008?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_1",
+          "post_12",
+          "post_6",
+          "post_16",
+          "post_15"
+        ],
+        "raw_model": "PROGRAM: divide(988, 3332)\nANSWER: 0.29687",
+        "tokens": 1391,
+        "program": "divide(988, 3332)",
+        "value": 0.2965186074429772,
+        "evidence": [
+          {
+            "id": "r4c2",
+            "source": "table_4",
+            "label": "total operating expenses | 2008",
+            "raw": "$ 988",
+            "value": 988.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "C/2009/page_45.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r1c2",
+            "source": "table_1",
+            "label": "net interest revenue | 2008",
+            "raw": "$ 3332",
+            "value": 3332.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "C/2009/page_45.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "988",
+              "3332"
+            ],
+            "value": 0.2965186074429772
+          }
+        ],
+        "seconds": 12.679304300108925
+      },
+      "gold_answer": 0.29652,
+      "gold_program": "divide(988, 3332)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "C/2015/page_96.pdf-3",
+      "question": "what was the difference in billions in net outflows from dec . 31 , 2014 to dec . 31 , 2015?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_15",
+          "pre_12",
+          "pre_13",
+          "post_2",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: subtract(336.5, 368.6)\nANSWER: -32.1",
+        "tokens": 899,
+        "program": "subtract(336.5, 368.6)",
+        "value": -32.10000000000002,
+        "evidence": [
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "net outflows | dec . 31 2015",
+            "raw": "336.5",
+            "value": 336.5,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "C/2015/page_96.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c3",
+            "source": "table_2",
+            "label": "net outflows | dec . 31 2014",
+            "raw": "368.6",
+            "value": 368.6,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "C/2015/page_96.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "336.5",
+              "368.6"
+            ],
+            "value": -32.10000000000002
+          }
+        ],
+        "seconds": 7.01043580006808
+      },
+      "gold_answer": -32.1,
+      "gold_program": "subtract(336.5, 368.6)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "STT/2011/page_69.pdf-3",
+      "question": "what was the percent of the aggregate restructuring costs that were employee-related costs in 2010",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_4",
+          "post_7",
+          "pre_3",
+          "post_3",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: divide(105, 156)\nANSWER: 0.67308",
+        "tokens": 806,
+        "program": "divide(105, 156)",
+        "value": 0.6730769230769231,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "2010 | employee-related costs",
+            "raw": "$ 105",
+            "value": 105.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "STT/2011/page_69.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r1c4",
+            "source": "table_1",
+            "label": "2010 | total",
+            "raw": "$ 156",
+            "value": 156.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "STT/2011/page_69.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_4_1",
+            "source": "pre_4",
+            "label": "to date , we have recorded aggregate restructuring charges of $ 289 million in our consolidated statement of income , composed of $ 156 million in 2010 and $ 133 million in 2011 .",
+            "raw": "$ 156",
+            "value": 156.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "STT/2011/page_69.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "105",
+              "156"
+            ],
+            "value": 0.6730769230769231
+          }
+        ],
+        "seconds": 6.132541399914771
+      },
+      "gold_answer": 0.55263,
+      "gold_program": "divide(105, 190)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2011/page_301.pdf-2",
+      "question": "by how much did the receivables from the money pool differ from 2009 to 2010?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_4",
+          "post_0",
+          "post_15",
+          "post_18",
+          "post_3"
+        ],
+        "raw_model": "PROGRAM: subtract(63003, 50131)\nANSWER: 12872",
+        "tokens": 810,
+        "program": "subtract(63003, 50131)",
+        "value": 12872.0,
+        "evidence": [
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "$ 23596 | 2010",
+            "raw": "$ 63003",
+            "value": 63003.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2011/page_301.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c2",
+            "source": "table_2",
+            "label": "$ 23596 | 2009",
+            "raw": "$ 50131",
+            "value": 50131.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2011/page_301.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "63003",
+              "50131"
+            ],
+            "value": 12872.0
+          }
+        ],
+        "seconds": 6.580521400086582
+      },
+      "gold_answer": 12872.0,
+      "gold_program": "subtract(63003, 50131)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2011/page_17.pdf-2",
+      "question": "what is the total amount of variance that favorably affected net revenue in 2011?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_3",
+          "pre_0",
+          "post_0",
+          "post_12",
+          "post_11"
+        ],
+        "raw_model": "PROGRAM: add(13, 49), add(#0, 24)\nANSWER: 86",
+        "tokens": 811,
+        "program": "add(13, 49), add(#0, 24)",
+        "value": 86.0,
+        "evidence": [
+          {
+            "id": "r5c1",
+            "source": "table_5",
+            "label": "volume/weather | amount ( in millions )",
+            "raw": "13",
+            "value": 13.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2011/page_17.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r7c1",
+            "source": "table_7",
+            "label": "retail electric price | amount ( in millions )",
+            "raw": "49",
+            "value": 49.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2011/page_17.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r6c1",
+            "source": "table_6",
+            "label": "ano decommissioning trust | amount ( in millions )",
+            "raw": "24",
+            "value": 24.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2011/page_17.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "13",
+              "49"
+            ],
+            "value": 62.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "24"
+            ],
+            "value": 86.0
+          }
+        ],
+        "seconds": 6.018317500129342
+      },
+      "gold_answer": 86.0,
+      "gold_program": "add(13, 24), add(#0, 49)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2016/page_150.pdf-3",
+      "question": "what is the total expected payments on the bonds for the next 5 years for entergy new orleans storm recovery funding?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_10",
+          "pre_1",
+          "pre_8",
+          "pre_7",
+          "pre_16"
+        ],
+        "raw_model": "PROGRAM: add(10.6, 11), add(#0, 11.2), add(#1, 11.6), add(#2, 11.9)\nANSWER: 66.5",
+        "tokens": 1082,
+        "program": "add(10.6, 11), add(#0, 11.2), add(#1, 11.6), add(#2, 11.9)",
+        "value": 56.3,
+        "evidence": [
+          {
+            "id": "pre_10_0",
+            "source": "pre_10",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy new orleans storm recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 10.6 million for 2017 , $ 11 million for 2018 , $ 11.2 million for 2019 , $ 11.6 million for 2020 , and $ 11.9 million for 2021 .",
+            "raw": "$ 10.6",
+            "value": 10.6,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_10_2",
+            "source": "pre_10",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy new orleans storm recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 10.6 million for 2017 , $ 11 million for 2018 , $ 11.2 million for 2019 , $ 11.6 million for 2020 , and $ 11.9 million for 2021 .",
+            "raw": "$ 11",
+            "value": 11.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_8",
+            "source": "pre_1",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 .",
+            "raw": "$ 11",
+            "value": 11.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_10_4",
+            "source": "pre_10",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy new orleans storm recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 10.6 million for 2017 , $ 11 million for 2018 , $ 11.2 million for 2019 , $ 11.6 million for 2020 , and $ 11.9 million for 2021 .",
+            "raw": "$ 11.2",
+            "value": 11.2,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_10_6",
+            "source": "pre_10",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy new orleans storm recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 10.6 million for 2017 , $ 11 million for 2018 , $ 11.2 million for 2019 , $ 11.6 million for 2020 , and $ 11.9 million for 2021 .",
+            "raw": "$ 11.6",
+            "value": 11.6,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_10_8",
+            "source": "pre_10",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy new orleans storm recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 10.6 million for 2017 , $ 11 million for 2018 , $ 11.2 million for 2019 , $ 11.6 million for 2020 , and $ 11.9 million for 2021 .",
+            "raw": "$ 11.9",
+            "value": 11.9,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "10.6",
+              "11"
+            ],
+            "value": 21.6
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "11.2"
+            ],
+            "value": 32.8
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#1",
+              "11.6"
+            ],
+            "value": 44.4
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#2",
+              "11.9"
+            ],
+            "value": 56.3
+          }
+        ],
+        "seconds": 10.89476569998078
+      },
+      "gold_answer": 56.3,
+      "gold_program": "add(10.6, 11), add(#0, 11.2), add(#1, 11.6), add(#2, 11.9)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "AMT/2008/page_107.pdf-2",
+      "question": "in 2006 what was percentage change in the employee separations liabilities",
+      "result": {
+        "status": "abstain",
+        "selected_text": [
+          "pre_15",
+          "post_15",
+          "pre_14",
+          "post_14",
+          "pre_9"
+        ],
+        "raw_model": "PROGRAM: subtract(7327, 20963), divide(#0, 20963)\nANSWER: -0.6057",
+        "tokens": 1019,
+        "program": "subtract(7327, 20963), divide(#0, 20963)",
+        "reason": "operand not present in supplied evidence: 7327",
+        "seconds": 11.439548199996352
+      },
+      "gold_answer": -13636.0,
+      "gold_program": "subtract(7327, 20963)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "HUM/2017/page_118.pdf-1",
+      "question": "what was the percent of the decline in amortization expense for other intangible assets from 2016 to 2017",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_1",
+          "pre_2",
+          "post_0",
+          "pre_0"
+        ],
+        "raw_model": "PROGRAM: subtract(75, 77), divide(#0, 77)\nANSWER: -0.02597",
+        "tokens": 626,
+        "program": "subtract(75, 77), divide(#0, 77)",
+        "value": -0.025974025974025976,
+        "evidence": [
+          {
+            "id": "pre_1_1",
+            "source": "pre_1",
+            "label": "notes to consolidated financial statements 2014 ( continued ) amortization expense for other intangible assets was approximately $ 75 million in 2017 , $ 77 million in 2016 , and $ 93 million in 2015 .",
+            "raw": "$ 75",
+            "value": 75.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HUM/2017/page_118.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_3",
+            "source": "pre_1",
+            "label": "notes to consolidated financial statements 2014 ( continued ) amortization expense for other intangible assets was approximately $ 75 million in 2017 , $ 77 million in 2016 , and $ 93 million in 2015 .",
+            "raw": "$ 77",
+            "value": 77.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HUM/2017/page_118.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "75",
+              "77"
+            ],
+            "value": -2.0
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "77"
+            ],
+            "value": -0.025974025974025976
+          }
+        ],
+        "seconds": 4.767685399856418
+      },
+      "gold_answer": -0.02597,
+      "gold_program": "subtract(75, 77), divide(#0, 77)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "AMT/2003/page_102.pdf-1",
+      "question": "what portion of the redemption amount of 6.25% ( 6.25 % ) notes was in accrued interest?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_7",
+          "pre_6",
+          "pre_11",
+          "pre_2",
+          "pre_3"
+        ],
+        "raw_model": "PROGRAM: subtract(102.083%, 100%), divide(#0, 102.083%)\nANSWER: 0.02086",
+        "tokens": 1128,
+        "program": "subtract(102.083%, 100%), divide(#0, 102.083%)",
+        "value": 0.02040496458763938,
+        "evidence": [
+          {
+            "id": "pre_7_2",
+            "source": "pre_7",
+            "label": "the 6.25% ( 6.25 % ) notes were redeemed pursuant to the terms of the indenture at 102.083% ( 102.083 % ) of the principal amount plus unpaid and accrued interest .",
+            "raw": "102.083%",
+            "value": 102.083,
+            "percent": true,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2003/page_102.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_2_4",
+            "source": "pre_2",
+            "label": "the initial redemption price on the 7.50% ( 7.50 % ) notes is 103.750% ( 103.750 % ) of the principal amount , subject to a ratable decline after may 1 of the following year to 100% ( 100 % ) of the principal amount in 2010 and thereafter .",
+            "raw": "1",
+            "value": 1.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2003/page_102.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_2_5",
+            "source": "pre_2",
+            "label": "the initial redemption price on the 7.50% ( 7.50 % ) notes is 103.750% ( 103.750 % ) of the principal amount , subject to a ratable decline after may 1 of the following year to 100% ( 100 % ) of the principal amount in 2010 and thereafter .",
+            "raw": "100%",
+            "value": 100.0,
+            "percent": true,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2003/page_102.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_3_4",
+            "source": "pre_3",
+            "label": "the company may also redeem up to 35% ( 35 % ) of the 7.50% ( 7.50 % ) notes any time prior to february 1 , 2007 ( at a price equal to 107.50% ( 107.50 % ) of the principal amount of the notes plus accrued and unpaid interest , if any ) , with the net cash proceeds of certain public equity offerings within sixty days after the closing of any such offering .",
+            "raw": "1",
+            "value": 1.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2003/page_102.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "102.083%",
+              "100%"
+            ],
+            "value": 0.020829999999999904
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "102.083%"
+            ],
+            "value": 0.02040496458763938
+          }
+        ],
+        "seconds": 10.497955800034106
+      },
+      "gold_answer": 0.02163,
+      "gold_program": "divide(4.8, 221.9)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 0.5,
+      "all_gold_sources": false
+    },
+    {
+      "id": "FIS/2010/page_70.pdf-2",
+      "question": "what portion of total purchase price is related to stock awards?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_18",
+          "pre_17",
+          "post_0",
+          "pre_16",
+          "pre_10"
+        ],
+        "raw_model": "PROGRAM: divide(121.4, 4187.8)\nANSWER: 0.02893",
+        "tokens": 671,
+        "program": "divide(121.4, 4187.8)",
+        "value": 0.0289889679545346,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "value of metavante stock awards | $ 4066.4",
+            "raw": "121.4",
+            "value": 121.4,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2010/page_70.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "total purchase price | $ 4066.4",
+            "raw": "$ 4187.8",
+            "value": 4187.8,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2010/page_70.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "121.4",
+              "4187.8"
+            ],
+            "value": 0.0289889679545346
+          }
+        ],
+        "seconds": 4.994206799892709
+      },
+      "gold_answer": 0.02899,
+      "gold_program": "divide(121.4, 4187.8)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "GS/2014/page_165.pdf-4",
+      "question": "what percentage of total other liabilities and accrued expenses in 2014 are due to compensation and benefits?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_18",
+          "pre_7",
+          "pre_8",
+          "pre_9",
+          "post_2"
+        ],
+        "raw_model": "PROGRAM: divide(8368, 16075)\nANSWER: 0.52049",
+        "tokens": 875,
+        "program": "divide(8368, 16075)",
+        "value": 0.5205598755832037,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "compensation and benefits | as of december 2014",
+            "raw": "$ 8368",
+            "value": 8368.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2014/page_165.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r7c1",
+            "source": "table_7",
+            "label": "total | as of december 2014",
+            "raw": "$ 16075",
+            "value": 16075.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2014/page_165.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "8368",
+              "16075"
+            ],
+            "value": 0.5205598755832037
+          }
+        ],
+        "seconds": 6.578192200046033
+      },
+      "gold_answer": 0.52056,
+      "gold_program": "divide(8368, 16075)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ABMD/2006/page_43.pdf-3",
+      "question": "what percentage of total obligations are operating lease obligations in 2008?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_4",
+          "post_0",
+          "pre_0",
+          "post_19",
+          "pre_1"
+        ],
+        "raw_model": "PROGRAM: divide(1371, 1571)\nANSWER: 0.87241",
+        "tokens": 788,
+        "program": "divide(1371, 1571)",
+        "value": 0.8726925525143221,
+        "evidence": [
+          {
+            "id": "r1c3",
+            "source": "table_1",
+            "label": "operating lease obligations | payments due by fiscal year 2008",
+            "raw": "$ 1371",
+            "value": 1371.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ABMD/2006/page_43.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c3",
+            "source": "table_3",
+            "label": "total obligations | payments due by fiscal year 2008",
+            "raw": "$ 1571",
+            "value": 1571.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ABMD/2006/page_43.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "1371",
+              "1571"
+            ],
+            "value": 0.8726925525143221
+          }
+        ],
+        "seconds": 5.668050299864262
+      },
+      "gold_answer": 0.87269,
+      "gold_program": "divide(1371, 1571)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2016/page_23.pdf-3",
+      "question": "what would 2015 net revenue have been in millions assuming there was no impact from both the retail electric price change and the impact of volume/weather in the year?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "pre_9",
+          "pre_2",
+          "pre_0",
+          "pre_10"
+        ],
+        "raw_model": "PROGRAM: add(5829, 187), add(#0, 95)\nANSWER: 6011",
+        "tokens": 1049,
+        "program": "add(5829, 187), add(#0, 95)",
+        "value": 6111.0,
+        "evidence": [
+          {
+            "id": "r8c1",
+            "source": "table_8",
+            "label": "2015 net revenue | amount ( in millions )",
+            "raw": "$ 5829",
+            "value": 5829.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_23.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "retail electric price | amount ( in millions )",
+            "raw": "187",
+            "value": 187.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_23.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "volume/weather | amount ( in millions )",
+            "raw": "95",
+            "value": 95.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_23.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "5829",
+              "187"
+            ],
+            "value": 6016.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "95"
+            ],
+            "value": 6111.0
+          }
+        ],
+        "seconds": 8.475858200108632
+      },
+      "gold_answer": 6111.0,
+      "gold_program": "add(187, 95), add(5829, #0)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "FIS/2016/page_31.pdf-4",
+      "question": "what is the total return if $ 100000 are invested in fidelity national information system in 12/11 and sold in 12/16?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_1",
+          "pre_0",
+          "post_1",
+          "post_0",
+          "post_2"
+        ],
+        "raw_model": "PROGRAM: subtract(311.81, 100.00), divide(100000, 100), multiply(#1, #0)\nANSWER: 211810",
+        "tokens": 931,
+        "program": "subtract(311.81, 100.00), divide(100000, 100), multiply(#1, #0)",
+        "value": 211810.0,
+        "evidence": [
+          {
+            "id": "r1c6",
+            "source": "table_1",
+            "label": "fidelity national information services inc . | 12/16",
+            "raw": "311.81",
+            "value": 311.81,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_31.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "fidelity national information services inc . | 12/11",
+            "raw": "100.00",
+            "value": 100.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_31.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "s&p 500 | 12/11",
+            "raw": "100.00",
+            "value": 100.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_31.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "s&p supercap data processing & outsourced services | 12/11",
+            "raw": "100.00",
+            "value": 100.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_31.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_2",
+            "source": "pre_1",
+            "label": "stock performance graph the graph below matches fidelity national information services , inc.'s cumulative 5-year total shareholder return on common stock with the cumulative total returns of the s&p 500 index and the s&p supercap data processing & outsourced services index.aa the graph tracks the performance of a $ 100 investment in our common stock and in each index ( with the reinvestment of all dividends ) from december 31 , 2011 to december 31 , 2016. .",
+            "raw": "$ 100",
+            "value": 100.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_31.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "question_0",
+            "source": "question",
+            "label": "what is the total return if $ 100000 are invested in fidelity national information system in 12/11 and sold in 12/16?",
+            "raw": "$ 100000",
+            "value": 100000.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_31.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "311.81",
+              "100.00"
+            ],
+            "value": 211.81
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "100000",
+              "100"
+            ],
+            "value": 1000.0
+          },
+          {
+            "operation": "multiply",
+            "args": [
+              "#1",
+              "#0"
+            ],
+            "value": 211810.0
+          }
+        ],
+        "seconds": 9.150693700183183
+      },
+      "gold_answer": 2118100.0,
+      "gold_program": "subtract(311.81, const_100), divide(const_1000000, const_100), multiply(#1, #0)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "AMT/2008/page_94.pdf-3",
+      "question": "what is the percentage change in the the outstanding debt under the 3.00% ( 3.00 % ) notes from 2007 to 2008?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_10",
+          "pre_2",
+          "pre_4",
+          "pre_1",
+          "pre_5"
+        ],
+        "raw_model": "PROGRAM: subtract(161.9, 344.6), divide(#0, 344.6)\nANSWER: -0.5303",
+        "tokens": 1043,
+        "program": "subtract(161.9, 344.6), divide(#0, 344.6)",
+        "value": -0.5301799187463726,
+        "evidence": [
+          {
+            "id": "pre_10_5",
+            "source": "pre_10",
+            "label": "as of december 31 , 2008 and 2007 , the outstanding debt under the 3.00% ( 3.00 % ) notes was $ 161.9 million ( $ 162.2 million principal amount ) and $ 344.6 million , net of $ 0.3 million and $ 0.4 million discount , respectively .",
+            "raw": "$ 161.9",
+            "value": 161.9,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2008/page_94.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_10_7",
+            "source": "pre_10",
+            "label": "as of december 31 , 2008 and 2007 , the outstanding debt under the 3.00% ( 3.00 % ) notes was $ 161.9 million ( $ 162.2 million principal amount ) and $ 344.6 million , net of $ 0.3 million and $ 0.4 million discount , respectively .",
+            "raw": "$ 344.6",
+            "value": 344.6,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2008/page_94.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "161.9",
+              "344.6"
+            ],
+            "value": -182.70000000000002
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "344.6"
+            ],
+            "value": -0.5301799187463726
+          }
+        ],
+        "seconds": 8.90279750013724
+      },
+      "gold_answer": -0.53018,
+      "gold_program": "subtract(161.9, 344.6), divide(#0, 344.6)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2016/page_150.pdf-1",
+      "question": "what is the total expected payments on the bonds for the next 5 years for entergy louisiana investment recovery funding?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_1",
+          "pre_10",
+          "pre_8",
+          "pre_7",
+          "pre_16"
+        ],
+        "raw_model": "PROGRAM: add(21.7, 22.3), add(#0, 22.7), add(#1, 23.2), add(#2, 11)\nANSWER: 101.9",
+        "tokens": 1082,
+        "program": "add(21.7, 22.3), add(#0, 22.7), add(#1, 23.2), add(#2, 11)",
+        "value": 100.9,
+        "evidence": [
+          {
+            "id": "pre_1_0",
+            "source": "pre_1",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 .",
+            "raw": "$ 21.7",
+            "value": 21.7,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_2",
+            "source": "pre_1",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 .",
+            "raw": "$ 22.3",
+            "value": 22.3,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_4",
+            "source": "pre_1",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 .",
+            "raw": "$ 22.7",
+            "value": 22.7,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_6",
+            "source": "pre_1",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 .",
+            "raw": "$ 23.2",
+            "value": 23.2,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_8",
+            "source": "pre_1",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 .",
+            "raw": "$ 11",
+            "value": 11.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_10_2",
+            "source": "pre_10",
+            "label": "although the principal amount is not due until the date given in the tables above , entergy new orleans storm recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 10.6 million for 2017 , $ 11 million for 2018 , $ 11.2 million for 2019 , $ 11.6 million for 2020 , and $ 11.9 million for 2021 .",
+            "raw": "$ 11",
+            "value": 11.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2016/page_150.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "21.7",
+              "22.3"
+            ],
+            "value": 44.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "22.7"
+            ],
+            "value": 66.7
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#1",
+              "23.2"
+            ],
+            "value": 89.9
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#2",
+              "11"
+            ],
+            "value": 100.9
+          }
+        ],
+        "seconds": 10.244749400066212
+      },
+      "gold_answer": 100.9,
+      "gold_program": "add(21.7, 22.3), add(#0, 22.7), add(#1, 23.2), add(#2, 11)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "GS/2012/page_121.pdf-1",
+      "question": "what is the percentage change in total assets in 2012?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_3",
+          "post_5",
+          "post_4",
+          "post_8",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: subtract(938555, 923225), divide(#0, 923225)\nANSWER: 0.0166",
+        "tokens": 1041,
+        "program": "subtract(938555, 923225), divide(#0, 923225)",
+        "value": 0.016604836307509002,
+        "evidence": [
+          {
+            "id": "r6c1",
+            "source": "table_6",
+            "label": "total assets | as of december 2012",
+            "raw": "$ 938555",
+            "value": 938555.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2012/page_121.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r6c2",
+            "source": "table_6",
+            "label": "total assets | as of december 2011",
+            "raw": "$ 923225",
+            "value": 923225.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "GS/2012/page_121.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "938555",
+              "923225"
+            ],
+            "value": 15330.0
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "923225"
+            ],
+            "value": 0.016604836307509002
+          }
+        ],
+        "seconds": 9.643052600091323
+      },
+      "gold_answer": 0.0166,
+      "gold_program": "subtract(938555, 923225), divide(#0, 923225)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "AMT/2006/page_113.pdf-4",
+      "question": "what was the average construction in progress impairment from 2004 to 2006 im millions",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_14",
+          "pre_12",
+          "pre_10",
+          "pre_13",
+          "pre_11"
+        ],
+        "raw_model": "PROGRAM: add(1.0, 2.3), add(#0, 4.6), divide(#1, const_3)\nANSWER: 2.63333",
+        "tokens": 1274,
+        "program": "add(1.0, 2.3), add(#0, 4.6), divide(#1, const_3)",
+        "value": 2.6333333333333333,
+        "evidence": [
+          {
+            "id": "pre_14_6",
+            "source": "pre_14",
+            "label": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build .",
+            "raw": "$ 1.0",
+            "value": 1.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2006/page_113.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_14_7",
+            "source": "pre_14",
+            "label": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build .",
+            "raw": "$ 2.3",
+            "value": 2.3,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2006/page_113.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_14_8",
+            "source": "pre_14",
+            "label": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build .",
+            "raw": "$ 4.6",
+            "value": 4.6,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "AMT/2006/page_113.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "1.0",
+              "2.3"
+            ],
+            "value": 3.3
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "4.6"
+            ],
+            "value": 7.8999999999999995
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#1",
+              "const_3"
+            ],
+            "value": 2.6333333333333333
+          }
+        ],
+        "seconds": 10.773475599940866
+      },
+      "gold_answer": 2.63333,
+      "gold_program": "add(1.0, 2.3), add(#0, 4.6), divide(#1, const_3)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2017/page_372.pdf-1",
+      "question": "what was the average net revenue between 2016 and 2017 in millions",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_3",
+          "pre_1",
+          "pre_2",
+          "pre_4",
+          "post_1"
+        ],
+        "raw_model": "PROGRAM: add(705.4, 703.1), divide(#0, const_2)\nANSWER: 704.25",
+        "tokens": 813,
+        "program": "add(705.4, 703.1), divide(#0, const_2)",
+        "value": 704.25,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "2016 net revenue | amount ( in millions )",
+            "raw": "$ 705.4",
+            "value": 705.4,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2017/page_372.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r5c1",
+            "source": "table_5",
+            "label": "2017 net revenue | amount ( in millions )",
+            "raw": "$ 703.1",
+            "value": 703.1,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2017/page_372.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "705.4",
+              "703.1"
+            ],
+            "value": 1408.5
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "const_2"
+            ],
+            "value": 704.25
+          }
+        ],
+        "seconds": 6.609049799852073
+      },
+      "gold_answer": 705.25,
+      "gold_program": "add(703.1, 705.4), add(#0, const_2), divide(#1, const_2)",
+      "strict": false,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "PPG/2012/page_29.pdf-2",
+      "question": "what was the average cost per share for the share repurchases in 2012?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_30",
+          "post_33",
+          "post_17",
+          "post_6",
+          "post_9"
+        ],
+        "raw_model": "PROGRAM: divide(92, 1)\nANSWER: 92",
+        "tokens": 811,
+        "program": "divide(92, 1)",
+        "value": 92.0,
+        "evidence": [
+          {
+            "id": "post_30_5",
+            "source": "post_30",
+            "label": "the company 2019s share repurchase activity in 2012 , 2011 and 2010 was 1 million shares at a cost of $ 92 million , 10.2 million shares at a cost of $ 858 million and 8.1 million shares at a cost of $ 586 million , respectively .",
+            "raw": "$ 92",
+            "value": 92.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "PPG/2012/page_29.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_30_4",
+            "source": "post_30",
+            "label": "the company 2019s share repurchase activity in 2012 , 2011 and 2010 was 1 million shares at a cost of $ 92 million , 10.2 million shares at a cost of $ 858 million and 8.1 million shares at a cost of $ 586 million , respectively .",
+            "raw": "1",
+            "value": 1.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "PPG/2012/page_29.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "92",
+              "1"
+            ],
+            "value": 92.0
+          }
+        ],
+        "seconds": 4.9794360001105815
+      },
+      "gold_answer": 92.0,
+      "gold_program": "divide(92, 1)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "FIS/2006/page_31.pdf-2",
+      "question": "what portion of the total leased locations are located in united states?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_1",
+          "pre_8",
+          "post_0",
+          "post_3",
+          "pre_4"
+        ],
+        "raw_model": "PROGRAM: add(57, 26), add(#0, 22), add(#1, 19), add(#2, 9), add(#3, 8), add(#4, 7), add(#5, 63)\nANSWER: 191",
+        "tokens": 605,
+        "program": "add(57, 26), add(#0, 22), add(#1, 19), add(#2, 9), add(#3, 8), add(#4, 7), add(#5, 63)",
+        "value": 211.0,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "california | number of locations ( 1 )",
+            "raw": "57",
+            "value": 57.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "florida | number of locations ( 1 )",
+            "raw": "26",
+            "value": 26.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "georgia | number of locations ( 1 )",
+            "raw": "22",
+            "value": 22.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "texas | number of locations ( 1 )",
+            "raw": "19",
+            "value": 19.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r5c1",
+            "source": "table_5",
+            "label": "minnesota new york | number of locations ( 1 )",
+            "raw": "9",
+            "value": 9.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r6c1",
+            "source": "table_6",
+            "label": "illinois ohio maryland | number of locations ( 1 )",
+            "raw": "8",
+            "value": 8.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r7c1",
+            "source": "table_7",
+            "label": "pennsylvania | number of locations ( 1 )",
+            "raw": "7",
+            "value": 7.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r8c1",
+            "source": "table_8",
+            "label": "other | number of locations ( 1 )",
+            "raw": "63",
+            "value": 63.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2006/page_31.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "add",
+            "args": [
+              "57",
+              "26"
+            ],
+            "value": 83.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#0",
+              "22"
+            ],
+            "value": 105.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#1",
+              "19"
+            ],
+            "value": 124.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#2",
+              "9"
+            ],
+            "value": 133.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#3",
+              "8"
+            ],
+            "value": 141.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#4",
+              "7"
+            ],
+            "value": 148.0
+          },
+          {
+            "operation": "add",
+            "args": [
+              "#5",
+              "63"
+            ],
+            "value": 211.0
+          }
+        ],
+        "seconds": 6.214336499804631
+      },
+      "gold_answer": 0.4375,
+      "gold_program": "add(63, 81), divide(63, #0)",
+      "strict": false,
+      "normalized_numeric": false,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "ETR/2008/page_298.pdf-4",
+      "question": "what is the percent change in receivables from the money pool between 2007 and 2008?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_9",
+          "post_4",
+          "post_5",
+          "post_0",
+          "post_3"
+        ],
+        "raw_model": "PROGRAM: subtract(11589, 55509), divide(#0, 55509)\nANSWER: -0.79877",
+        "tokens": 824,
+        "program": "subtract(11589, 55509), divide(#0, 55509)",
+        "value": -0.791223044911636,
+        "evidence": [
+          {
+            "id": "r2c0",
+            "source": "table_2",
+            "label": "$ 11589 | 2008",
+            "raw": "$ 11589",
+            "value": 11589.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_298.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "$ 11589 | 2007",
+            "raw": "$ 55509",
+            "value": 55509.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ETR/2008/page_298.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "11589",
+              "55509"
+            ],
+            "value": -43920.0
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "55509"
+            ],
+            "value": -0.791223044911636
+          }
+        ],
+        "seconds": 6.472017499851063
+      },
+      "gold_answer": -0.79122,
+      "gold_program": "subtract(11589, 55509), divide(#0, 55509)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 0.5,
+      "all_gold_sources": false
+    },
+    {
+      "id": "HWM/2018/page_96.pdf-1",
+      "question": "considering the average exercise price of options , what is the estimated total value of stock options in 2018 , in millions of dollars?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "post_1",
+          "post_3",
+          "pre_0",
+          "post_2"
+        ],
+        "raw_model": "PROGRAM: multiply(26.79, 9)\nANSWER: 241.11",
+        "tokens": 807,
+        "program": "multiply(26.79, 9)",
+        "value": 241.10999999999999,
+        "evidence": [
+          {
+            "id": "post_0_1",
+            "source": "post_0",
+            "label": "( 1 ) the average exercise price of options per share was $ 26.79 , $ 33.32 , and $ 26.93 for 2018 , 2017 , and 2016 , respectively .",
+            "raw": "$ 26.79",
+            "value": 26.79,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HWM/2018/page_96.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "stock options ( 1 ) | 2018",
+            "raw": "9",
+            "value": 9.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HWM/2018/page_96.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "multiply",
+            "args": [
+              "26.79",
+              "9"
+            ],
+            "value": 241.10999999999999
+          }
+        ],
+        "seconds": 5.086989999981597
+      },
+      "gold_answer": 241.11,
+      "gold_program": "multiply(9, 26.79)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "RSG/2015/page_98.pdf-2",
+      "question": "in december 2015 what was the ratio of the restricted cash and marketable securities to the allowance for doubtful accounts",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "pre_13",
+          "pre_8",
+          "pre_5",
+          "pre_9"
+        ],
+        "raw_model": "PROGRAM: divide(100.3, 46.7)\nANSWER: 2.14556",
+        "tokens": 764,
+        "program": "divide(100.3, 46.7)",
+        "value": 2.147751605995717,
+        "evidence": [
+          {
+            "id": "post_0_2",
+            "source": "post_0",
+            "label": "restricted cash and marketable securities as of december 31 , 2015 , we had $ 100.3 million of restricted cash and marketable securities .",
+            "raw": "$ 100.3",
+            "value": 100.3,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "RSG/2015/page_98.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "balance at end of year | 2015",
+            "raw": "$ 46.7",
+            "value": 46.7,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "RSG/2015/page_98.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "100.3",
+              "46.7"
+            ],
+            "value": 2.147751605995717
+          }
+        ],
+        "seconds": 4.9037737001199275
+      },
+      "gold_answer": 2.14775,
+      "gold_program": "divide(100.3, 46.7)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    },
+    {
+      "id": "FIS/2016/page_45.pdf-4",
+      "question": "what was the percentage change in cash flows from operations from 2014 to 2015?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_10",
+          "pre_14",
+          "pre_13",
+          "pre_12",
+          "pre_18"
+        ],
+        "raw_model": "PROGRAM: divide(1131, 1165), subtract(#0, const_1)\nANSWER: -0.02918",
+        "tokens": 952,
+        "program": "divide(1131, 1165), subtract(#0, const_1)",
+        "value": -0.029184549356223166,
+        "evidence": [
+          {
+            "id": "pre_10_1",
+            "source": "pre_10",
+            "label": "cash flows from operations cash flows from operations were $ 1925 million , $ 1131 million and $ 1165 million in 2016 , 2015 and 2014 respectively .",
+            "raw": "$ 1131",
+            "value": 1131.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_45.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_10_2",
+            "source": "pre_10",
+            "label": "cash flows from operations cash flows from operations were $ 1925 million , $ 1131 million and $ 1165 million in 2016 , 2015 and 2014 respectively .",
+            "raw": "$ 1165",
+            "value": 1165.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "FIS/2016/page_45.pdf-4",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "1131",
+              "1165"
+            ],
+            "value": 0.9708154506437768
+          },
+          {
+            "operation": "subtract",
+            "args": [
+              "#0",
+              "const_1"
+            ],
+            "value": -0.029184549356223166
+          }
+        ],
+        "seconds": 7.020641600014642
+      },
+      "gold_answer": -0.02918,
+      "gold_program": "subtract(1131, 1165), divide(#0, 1165)",
+      "strict": true,
+      "normalized_numeric": true,
+      "source_recall": 1.0,
+      "all_gold_sources": true
+    }
+  ]
+}

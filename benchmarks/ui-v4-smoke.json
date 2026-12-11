@@ -1,0 +1,18 @@
+{
+  "scope": "Streamlit AppTest connected to real local FastAPI and real SQLite statements",
+  "exception_count": 0,
+  "metrics": [
+    {
+      "label": "Filings",
+      "value": "16"
+    },
+    {
+      "label": "Structured facts",
+      "value": "3812"
+    },
+    {
+      "label": "net_income",
+      "value": "1.159e+10 USD"
+    }
+  ]
+}

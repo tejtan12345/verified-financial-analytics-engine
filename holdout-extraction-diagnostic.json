@@ -1,0 +1,26 @@
+{
+  "scope": "post-run frozen parser diagnostic with oracle document and full-page scan, no gold evidence supplied to extractor; not the primary holdout pipeline",
+  "rows": [
+    {
+      "id": "financebench_id_01163",
+      "expected_tool": "cashflow_compare",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Nike in FY2023?",
+      "gold_answer": "Among the three, cash flow from operations was the highest for Nike in FY2023.",
+      "extraction": null
+    },
+    {
+      "id": "financebench_id_01275",
+      "expected_tool": "cashflow_compare",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Best Buy in FY2023?",
+      "gold_answer": "Best Buy generated the most cash flow from operating activities in FY 2023 ($1.8 bn)",
+      "extraction": null
+    },
+    {
+      "id": "financebench_id_00799",
+      "expected_tool": "quick_ratio",
+      "question": "Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.",
+      "gold_answer": "The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump)",
+      "extraction": null
+    }
+  ]
+}

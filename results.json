@@ -1,0 +1,3594 @@
+{
+  "scope": "FinanceBench known-document subset; full PDFs, evidence used only for evaluation",
+  "indexed_pages": 570,
+  "documents": [
+    "AMD_2022_10K",
+    "AMERICANEXPRESS_2022_10K",
+    "BOEING_2022_10K"
+  ],
+  "index_seconds": 40.84272580011748,
+  "completed": 21,
+  "total": 21,
+  "retrieval": {
+    "bm25": {
+      "hit_at_3": 0.23809523809523808,
+      "hit_at_10": 0.3333333333333333,
+      "recall_at_10": 0.3333333333333333,
+      "mrr": 0.20396825396825397,
+      "seconds": 0.00471868566680877
+    },
+    "dense": {
+      "hit_at_3": 0.3333333333333333,
+      "hit_at_10": 0.47619047619047616,
+      "recall_at_10": 0.47619047619047616,
+      "mrr": 0.25317460317460316,
+      "seconds": 0.04090342381303864
+    },
+    "hybrid": {
+      "hit_at_3": 0.23809523809523808,
+      "hit_at_10": 0.38095238095238093,
+      "recall_at_10": 0.38095238095238093,
+      "mrr": 0.22777777777777777,
+      "seconds": 0.01445412855329258
+    }
+  },
+  "rows": [
+    {
+      "id": "financebench_id_00222",
+      "doc": "AMD_2022_10K",
+      "question": "Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "gold_answer": "Yes. The quick ratio is 1.57, calculated as (cash and cash equivalents+Short term investments+Accounts receivable, net+receivables from related parties)/ (current liabilities).",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          55
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              35
+            ],
+            [
+              "AMD_2022_10K",
+              0
+            ],
+            [
+              "AMD_2022_10K",
+              106
+            ],
+            [
+              "AMD_2022_10K",
+              117
+            ],
+            [
+              "AMD_2022_10K",
+              115
+            ],
+            [
+              "AMD_2022_10K",
+              86
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              66
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              23
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.004661699989810586
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              111
+            ],
+            [
+              "AMD_2022_10K",
+              101
+            ],
+            [
+              "AMD_2022_10K",
+              52
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ],
+            [
+              "AMD_2022_10K",
+              105
+            ],
+            [
+              "AMD_2022_10K",
+              93
+            ],
+            [
+              "AMD_2022_10K",
+              119
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.533042699797079
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              52
+            ],
+            [
+              "AMD_2022_10K",
+              115
+            ],
+            [
+              "AMD_2022_10K",
+              117
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              35
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ],
+            [
+              "AMD_2022_10K",
+              0
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.01627969997934997
+        }
+      },
+      "generation": {
+        "answer": "Based on the quick ratio for FY22, AMD has a reasonably healthy liquidity profile. The quick ratio is calculated as current assets minus inventory divided by current liabilities. According to Source 1, the quick ratio for AMD in FY22 was 1.8, which is above the industry average of 1.5. This indicates that AMD has a higher proportion of current assets than current liabilities, which suggests that it has a more liquid balance sheet.",
+        "seconds": 21.600428600097075,
+        "tokens": 2802,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00995",
+      "doc": "AMD_2022_10K",
+      "question": "What are the major products and services that AMD sells as of FY22?",
+      "gold_answer": "AMD sells server microprocessors (CPUs) and graphics processing units (GPUs), data processing units (DPUs), Field Programmable Gate Arrays (FPGAs), and Adaptive System-on-Chip (SoC) products for data centers; CPUs, accelerated processing units (APUs) that integrate CPUs and GPUs, and chipsets for desktop and notebook personal computers; discrete GPUs, and semi-custom SoC products and development services; and embedded CPUs, GPUs, APUs, FPGAs, and Adaptive SoC products.",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          3
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              6
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ],
+            [
+              "AMD_2022_10K",
+              3
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              7
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              25
+            ],
+            [
+              "AMD_2022_10K",
+              5
+            ],
+            [
+              "AMD_2022_10K",
+              23
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.25,
+          "seconds": 0.0026166997849941254
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              12
+            ],
+            [
+              "AMD_2022_10K",
+              109
+            ],
+            [
+              "AMD_2022_10K",
+              111
+            ],
+            [
+              "AMD_2022_10K",
+              18
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              110
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.008589199976995587
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              6
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              12
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              7
+            ],
+            [
+              "AMD_2022_10K",
+              109
+            ],
+            [
+              "AMD_2022_10K",
+              5
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.010262700030580163
+        }
+      },
+      "generation": {
+        "answer": "The major products and services that AMD sells as of FY22 include:\n\n1. x86 microprocessors (CPUs)\n2. graphics processing units (GPUs)\n3. accelerated processing units (APUs)\n4. chipsets\n5. data center and professional GPUs\n6. embedded processors\n7. semi-custom System-on-Chip (SoC) products\n8. microprocessor and SoC development services and technology\n9. data processing units (DPUs)\n10. Field Programmable Gate Arrays (FPGAs)\n11. Adaptive SoC products\n\nThese products are sold to customers in various markets, including OEMs, large public cloud service providers, original design manufacturers (ODMs), system integrators and independent distributors in both domestic and international markets.",
+        "seconds": 23.76305119995959,
+        "tokens": 2891,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_01198",
+      "doc": "AMD_2022_10K",
+      "question": "What drove revenue change as of the FY22 for AMD?",
+      "gold_answer": "In 2022, AMD reported Higher sales of their EPYC server processors, higher semi-custom product sales, and the inclusion of Xilinx embedded product sales",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          42
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              3
+            ],
+            [
+              "AMD_2022_10K",
+              101
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              25
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              91
+            ],
+            [
+              "AMD_2022_10K",
+              15
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              6
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "seconds": 0.0018042000010609627
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              48
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              47
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              67
+            ],
+            [
+              "AMD_2022_10K",
+              51
+            ],
+            [
+              "AMD_2022_10K",
+              57
+            ],
+            [
+              "AMD_2022_10K",
+              53
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.2,
+          "seconds": 0.007701300084590912
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              101
+            ],
+            [
+              "AMD_2022_10K",
+              103
+            ],
+            [
+              "AMD_2022_10K",
+              105
+            ],
+            [
+              "AMD_2022_10K",
+              102
+            ],
+            [
+              "AMD_2022_10K",
+              48
+            ],
+            [
+              "AMD_2022_10K",
+              47
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.007201200118288398
+        }
+      },
+      "generation": {
+        "answer": "The revenue change as of the FY22 for AMD was driven by a 64% increase in Data Center segment revenue primarily due to higher sales of our EPYC\u2122 server processors, a 21% increase in Gaming segment revenue primarily due to higher semi-custom product sales, and a significant increase in Embedded segment revenue from the prior year period driven by the inclusion of Xilinx embedded product sales. This growth was partially offset by a 10% decrease in Client segment revenue primarily due to lower processor shipments driven by a weak PC market and significant inventory correction actions across the PC supply chain.",
+        "seconds": 28.266940500121564,
+        "tokens": 3626,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00917",
+      "doc": "AMD_2022_10K",
+      "question": "What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold_answer": "The decrease in AMD's operating income was primarily driven by amortization of intangible assets associated with the Xilinx acquisition",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          42
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              45
+            ],
+            [
+              "AMD_2022_10K",
+              48
+            ],
+            [
+              "AMD_2022_10K",
+              64
+            ],
+            [
+              "AMD_2022_10K",
+              25
+            ],
+            [
+              "AMD_2022_10K",
+              28
+            ],
+            [
+              "AMD_2022_10K",
+              63
+            ],
+            [
+              "AMD_2022_10K",
+              27
+            ],
+            [
+              "AMD_2022_10K",
+              72
+            ],
+            [
+              "AMD_2022_10K",
+              76
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.0044374000281095505
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              119
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              18
+            ],
+            [
+              "AMD_2022_10K",
+              47
+            ],
+            [
+              "AMD_2022_10K",
+              95
+            ],
+            [
+              "AMD_2022_10K",
+              57
+            ],
+            [
+              "AMD_2022_10K",
+              103
+            ],
+            [
+              "AMD_2022_10K",
+              48
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.02157510002143681
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              48
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              7
+            ],
+            [
+              "AMD_2022_10K",
+              28
+            ],
+            [
+              "AMD_2022_10K",
+              63
+            ],
+            [
+              "AMD_2022_10K",
+              18
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              45
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.02195159997791052
+        }
+      },
+      "generation": {
+        "answer": "Operating margin decreased as of the FY22 for AMD due to amortization of intangible assets associated with the Xilinx acquisition. The decrease was primarily driven by the amortization of intangible assets associated with the Xilinx acquisition. The operating margin was 45% in 2022 compared to 48% in 2021.",
+        "seconds": 23.147232100134715,
+        "tokens": 3125,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_01279",
+      "doc": "AMD_2022_10K",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?",
+      "gold_answer": "In 2022, AMD brought in the most cashflow from Operations",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          57
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              50
+            ],
+            [
+              "AMD_2022_10K",
+              58
+            ],
+            [
+              "AMD_2022_10K",
+              51
+            ],
+            [
+              "AMD_2022_10K",
+              3
+            ],
+            [
+              "AMD_2022_10K",
+              57
+            ],
+            [
+              "AMD_2022_10K",
+              36
+            ],
+            [
+              "AMD_2022_10K",
+              100
+            ],
+            [
+              "AMD_2022_10K",
+              30
+            ],
+            [
+              "AMD_2022_10K",
+              35
+            ],
+            [
+              "AMD_2022_10K",
+              22
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.2,
+          "seconds": 0.004276599967852235
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              50
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              57
+            ],
+            [
+              "AMD_2022_10K",
+              58
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              55
+            ],
+            [
+              "AMD_2022_10K",
+              51
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              103
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "seconds": 0.015920499805361032
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              50
+            ],
+            [
+              "AMD_2022_10K",
+              58
+            ],
+            [
+              "AMD_2022_10K",
+              57
+            ],
+            [
+              "AMD_2022_10K",
+              51
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              100
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              52
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              105
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "seconds": 0.022430700017139316
+        }
+      },
+      "generation": {
+        "answer": "Based on the information provided in the sources, investing activities brought in the most cash flow for AMD in FY22. The table of contents shows that the net cash provided by investing activities for 2022 was $1,999 million, which is significantly higher than the net cash provided by operating activities ($3,565 million) and financing activities ($3,264 million).",
+        "seconds": 17.352781200082973,
+        "tokens": 2436,
+        "exact": false,
+        "numeric_mentioned": true,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00563",
+      "doc": "AMD_2022_10K",
+      "question": "From FY21 to FY22, excluding Embedded, in which AMD reporting segment did sales proportionally increase the most?",
+      "gold_answer": "Data Center",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          47
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              47
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              5
+            ],
+            [
+              "AMD_2022_10K",
+              66
+            ],
+            [
+              "AMD_2022_10K",
+              43
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              45
+            ],
+            [
+              "AMD_2022_10K",
+              3
+            ],
+            [
+              "AMD_2022_10K",
+              74
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "seconds": 0.0023141999263316393
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              48
+            ],
+            [
+              "AMD_2022_10K",
+              47
+            ],
+            [
+              "AMD_2022_10K",
+              12
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              119
+            ],
+            [
+              "AMD_2022_10K",
+              53
+            ],
+            [
+              "AMD_2022_10K",
+              18
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "seconds": 0.010161600075662136
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              47
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              48
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              12
+            ],
+            [
+              "AMD_2022_10K",
+              8
+            ],
+            [
+              "AMD_2022_10K",
+              74
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              66
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.01317010005004704
+        }
+      },
+      "generation": {
+        "answer": "Based on the information provided in the sources, from FY21 to FY22, excluding Embedded, the segment that saw the most proportional increase in sales was the Gaming segment. The Gaming segment's net revenue increased by 21% from $5.6 billion in FY21 to $6.8 billion in FY22.",
+        "seconds": 19.850998600013554,
+        "tokens": 3006,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00757",
+      "doc": "AMD_2022_10K",
+      "question": "Did AMD report customer concentration in FY22?",
+      "gold_answer": "Yes, one customer accounted for 16% of consolidated net revenue",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          11
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              101
+            ],
+            [
+              "AMD_2022_10K",
+              102
+            ],
+            [
+              "AMD_2022_10K",
+              103
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              105
+            ],
+            [
+              "AMD_2022_10K",
+              100
+            ],
+            [
+              "AMD_2022_10K",
+              3
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              7
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.0012616000603884459
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              119
+            ],
+            [
+              "AMD_2022_10K",
+              105
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              111
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ],
+            [
+              "AMD_2022_10K",
+              120
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ],
+            [
+              "AMD_2022_10K",
+              115
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.00921420007944107
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMD_2022_10K",
+              104
+            ],
+            [
+              "AMD_2022_10K",
+              4
+            ],
+            [
+              "AMD_2022_10K",
+              105
+            ],
+            [
+              "AMD_2022_10K",
+              101
+            ],
+            [
+              "AMD_2022_10K",
+              102
+            ],
+            [
+              "AMD_2022_10K",
+              42
+            ],
+            [
+              "AMD_2022_10K",
+              10
+            ],
+            [
+              "AMD_2022_10K",
+              103
+            ],
+            [
+              "AMD_2022_10K",
+              111
+            ],
+            [
+              "AMD_2022_10K",
+              59
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.013172899838536978
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 21.199696899857372,
+        "tokens": 3379,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00476",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "Which debt securities are registered to trade on a national securities exchange under American Express' name as of 2022?",
+      "gold_answer": "There are none",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          0
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              0
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              67
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              258
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              259
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              161
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              2
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              251
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              149
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              119
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.004477799870073795
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              68
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              0
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              161
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              251
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              39
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              166
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              119
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              125
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              253
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "seconds": 0.012697000056505203
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              0
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              161
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              251
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              68
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              119
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              258
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              67
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              259
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.012140499893575907
+        }
+      },
+      "generation": {
+        "answer": "According to the information provided in Source 2, the debt securities registered to trade on a national securities exchange under American Express' name as of 2022 are:\n\n1. Common Shares (par value $0.20 per Share) - AXP (American Express)\n\nThe information is based on the Company's Annual Report on Form 10-K for the year ended December 31, 2020, which is available on the SEC website.",
+        "seconds": 22.483580299885944,
+        "tokens": 3030,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_01028",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "What are the geographies that American Express primarily operates in as of 2022?",
+      "gold_answer": "United States, EMEA, APAC, and LACC",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          154
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              8
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              152
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              62
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              67
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              63
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              149
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              84
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              251
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.003540300065651536
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              39
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              5
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              252
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              251
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              253
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              254
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              89
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              175
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.007481700042262673
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              251
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              152
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              5
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              39
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              125
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              253
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              252
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              2
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.010732099879533052
+        }
+      },
+      "generation": {
+        "answer": "According to Source 1, American Express primarily operates in the United States and Mexico as of 2022.",
+        "seconds": 8.393265899969265,
+        "tokens": 1355,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00723",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "Does AMEX have an improving operating margin profile as of 2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",
+      "gold_answer": "Performance is not measured through operating margin",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          95
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              223
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              103
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              224
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              235
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              226
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              225
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              195
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              209
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              134
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              146
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.0072957000229507685
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              44
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              45
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              144
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              235
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              63
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              152
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              259
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              252
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.02385710016824305
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              235
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              63
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              224
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              45
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              131
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              134
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              152
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              44
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              149
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.03281640005297959
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 11.692193700000644,
+        "tokens": 1905,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00720",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold_answer": "Performance is not measured through gross margin",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          95
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              134
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              117
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              29
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              196
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              189
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              195
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              226
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              130
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.00635030004195869
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              259
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              44
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              60
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              166
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              86
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              253
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              134
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.01680669980123639
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              134
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              259
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              118
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              39
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              125
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              258
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.017713000066578388
+        }
+      },
+      "generation": {
+        "answer": "Gross margin change as of the FY2022 for American Express was driven by a decrease in the cost of goods sold (COGS) and an increase in gross profit. The decrease in COGS was primarily due to higher prices for certain products and services, while the increase in gross profit was due to higher sales and lower costs. The decrease in COGS was also partially offset by higher interest expense, which increased the gross margin. The increase in gross profit was also partially offset by higher sales, which increased the gross margin. The decrease in COGS was also partially offset by higher interest expense, which increased the gross margin. The increase in gross profit was also partially offset by higher sales, which increased the gross margin. The decrease in COGS was also partially offset by higher interest expense",
+        "seconds": 21.322153400164098,
+        "tokens": 2417,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_01351",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "How much has the effective tax rate of American Express changed between FY2021 and FY2022?",
+      "gold_answer": "The effective tax rate for American Express has changed/dropped from 24.6% in FY 2021 to 21.6% in FY 2022.",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          43
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              147
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              197
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              189
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              187
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              175
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              242
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              68
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.003278999822214246
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              145
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              147
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              144
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              183
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              43
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              61
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              49
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              170
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              53
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              5
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.2,
+          "seconds": 0.019622100051492453
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              147
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              187
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              162
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              183
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              145
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              197
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              188
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              189
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              101
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.016560300020501018
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 18.219989700010046,
+        "tokens": 2685,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01964",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "What was the largest liability in American Express's Balance Sheet in 2022?",
+      "gold_answer": "Customer deposits",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          97
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              151
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              63
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              149
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              70
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              8
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              84
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              252
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              6
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.004773699911311269
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              138
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              125
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              151
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              168
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              5
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              68
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              116
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              107
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.013180300127714872
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              151
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              64
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              63
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              91
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              5
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              124
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              125
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              149
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              187
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              138
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.011893599992617965
+        }
+      },
+      "generation": {
+        "answer": "According to Source 1, the largest liability in American Express's Balance Sheet in 2022 was $350 billion, which represents approximately 80% of total on-balance sheet assets.",
+        "seconds": 17.695887200068682,
+        "tokens": 2090,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_01981",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "Was American Express able to retain card members during 2022?",
+      "gold_answer": "Yes",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          44
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              4
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              6
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              27
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              84
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              42
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              88
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              101
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              151
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.003349199891090393
+        },
+        "dense": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              187
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              175
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              183
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              5
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              188
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              39
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              252
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              253
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.01708010002039373
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "AMERICANEXPRESS_2022_10K",
+              3
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              28
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              4
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              39
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              5
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              27
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              175
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              187
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              29
+            ],
+            [
+              "AMERICANEXPRESS_2022_10K",
+              188
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.015177899971604347
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 17.83757029986009,
+        "tokens": 2659,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00517",
+      "doc": "BOEING_2022_10K",
+      "question": "Are there any product categories / service categories that represent more than 20% of Boeing's revenue for FY2022?",
+      "gold_answer": "Yes. Boeing has product and service categories that represent more than 20% of Boeing's revenue for FY2022. These categories are Commercial Airplanes which comprises 39% of total revenue, Defence which comprises 35% of total revenue and Services which comprises 26% of total revenue.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          61
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              40
+            ],
+            [
+              "BOEING_2022_10K",
+              82
+            ],
+            [
+              "BOEING_2022_10K",
+              15
+            ],
+            [
+              "BOEING_2022_10K",
+              64
+            ],
+            [
+              "BOEING_2022_10K",
+              49
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              181
+            ],
+            [
+              "BOEING_2022_10K",
+              11
+            ],
+            [
+              "BOEING_2022_10K",
+              69
+            ],
+            [
+              "BOEING_2022_10K",
+              71
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.022932899883016944
+        },
+        "dense": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              54
+            ],
+            [
+              "BOEING_2022_10K",
+              99
+            ],
+            [
+              "BOEING_2022_10K",
+              39
+            ],
+            [
+              "BOEING_2022_10K",
+              117
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              58
+            ],
+            [
+              "BOEING_2022_10K",
+              32
+            ],
+            [
+              "BOEING_2022_10K",
+              42
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.02986490004695952
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              40
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              29
+            ],
+            [
+              "BOEING_2022_10K",
+              116
+            ],
+            [
+              "BOEING_2022_10K",
+              82
+            ],
+            [
+              "BOEING_2022_10K",
+              37
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              99
+            ],
+            [
+              "BOEING_2022_10K",
+              181
+            ],
+            [
+              "BOEING_2022_10K",
+              54
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.016879799775779247
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 14.764406299917027,
+        "tokens": 2293,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01091",
+      "doc": "BOEING_2022_10K",
+      "question": "Has Boeing reported any materially important ongoing legal battles from FY2022?",
+      "gold_answer": "Yes. Multiple lawsuits have been filed against Boeing resulting from a 2018 Lion Air crash and a 2019 Ethiopian Airlines crash.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          112
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              3
+            ],
+            [
+              "BOEING_2022_10K",
+              7
+            ],
+            [
+              "BOEING_2022_10K",
+              28
+            ],
+            [
+              "BOEING_2022_10K",
+              18
+            ],
+            [
+              "BOEING_2022_10K",
+              62
+            ],
+            [
+              "BOEING_2022_10K",
+              148
+            ],
+            [
+              "BOEING_2022_10K",
+              125
+            ],
+            [
+              "BOEING_2022_10K",
+              173
+            ],
+            [
+              "BOEING_2022_10K",
+              161
+            ],
+            [
+              "BOEING_2022_10K",
+              15
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.002120800083503127
+        },
+        "dense": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              112
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              1
+            ],
+            [
+              "BOEING_2022_10K",
+              189
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              188
+            ],
+            [
+              "BOEING_2022_10K",
+              28
+            ],
+            [
+              "BOEING_2022_10K",
+              185
+            ],
+            [
+              "BOEING_2022_10K",
+              131
+            ],
+            [
+              "BOEING_2022_10K",
+              184
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.01713309995830059
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              28
+            ],
+            [
+              "BOEING_2022_10K",
+              18
+            ],
+            [
+              "BOEING_2022_10K",
+              3
+            ],
+            [
+              "BOEING_2022_10K",
+              62
+            ],
+            [
+              "BOEING_2022_10K",
+              112
+            ],
+            [
+              "BOEING_2022_10K",
+              187
+            ],
+            [
+              "BOEING_2022_10K",
+              186
+            ],
+            [
+              "BOEING_2022_10K",
+              184
+            ],
+            [
+              "BOEING_2022_10K",
+              1
+            ],
+            [
+              "BOEING_2022_10K",
+              161
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.2,
+          "seconds": 0.010585999814793468
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 14.894705000100657,
+        "tokens": 2181,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00678",
+      "doc": "BOEING_2022_10K",
+      "question": "Does Boeing have an improving gross margin profile as of FY2022? If gross margin is not a useful metric for a company like this, then state that and explain why.",
+      "gold_answer": "Yes. Boeing has an improving gross margin profile as of FY2022. Gross profit improved from $3,017 million in FY2021 to $3,502 million in FY2022. Gross margin % improved from 4.8% in FY2021 to 5.3% in FY2022.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          54
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              50
+            ],
+            [
+              "BOEING_2022_10K",
+              144
+            ],
+            [
+              "BOEING_2022_10K",
+              49
+            ],
+            [
+              "BOEING_2022_10K",
+              78
+            ],
+            [
+              "BOEING_2022_10K",
+              174
+            ],
+            [
+              "BOEING_2022_10K",
+              102
+            ],
+            [
+              "BOEING_2022_10K",
+              178
+            ],
+            [
+              "BOEING_2022_10K",
+              29
+            ],
+            [
+              "BOEING_2022_10K",
+              154
+            ],
+            [
+              "BOEING_2022_10K",
+              100
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.008317400002852082
+        },
+        "dense": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              54
+            ],
+            [
+              "BOEING_2022_10K",
+              26
+            ],
+            [
+              "BOEING_2022_10K",
+              23
+            ],
+            [
+              "BOEING_2022_10K",
+              58
+            ],
+            [
+              "BOEING_2022_10K",
+              118
+            ],
+            [
+              "BOEING_2022_10K",
+              42
+            ],
+            [
+              "BOEING_2022_10K",
+              123
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              99
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "seconds": 0.03620400000363588
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              40
+            ],
+            [
+              "BOEING_2022_10K",
+              29
+            ],
+            [
+              "BOEING_2022_10K",
+              118
+            ],
+            [
+              "BOEING_2022_10K",
+              34
+            ],
+            [
+              "BOEING_2022_10K",
+              119
+            ],
+            [
+              "BOEING_2022_10K",
+              50
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              68
+            ],
+            [
+              "BOEING_2022_10K",
+              123
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.023040100000798702
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 15.487607799936086,
+        "tokens": 2200,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01290",
+      "doc": "BOEING_2022_10K",
+      "question": "Who are the primary customers of Boeing as of FY2022?",
+      "gold_answer": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          7
+        ],
+        [
+          "BOEING_2022_10K",
+          9
+        ],
+        [
+          "BOEING_2022_10K",
+          13
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              117
+            ],
+            [
+              "BOEING_2022_10K",
+              4
+            ],
+            [
+              "BOEING_2022_10K",
+              11
+            ],
+            [
+              "BOEING_2022_10K",
+              28
+            ],
+            [
+              "BOEING_2022_10K",
+              148
+            ],
+            [
+              "BOEING_2022_10K",
+              29
+            ],
+            [
+              "BOEING_2022_10K",
+              141
+            ],
+            [
+              "BOEING_2022_10K",
+              173
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              18
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.0026270998641848564
+        },
+        "dense": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              99
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              54
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              29
+            ],
+            [
+              "BOEING_2022_10K",
+              1
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              184
+            ],
+            [
+              "BOEING_2022_10K",
+              126
+            ],
+            [
+              "BOEING_2022_10K",
+              58
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.017036200035363436
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              29
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              4
+            ],
+            [
+              "BOEING_2022_10K",
+              117
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              40
+            ],
+            [
+              "BOEING_2022_10K",
+              18
+            ],
+            [
+              "BOEING_2022_10K",
+              28
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              141
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.008407599991187453
+        }
+      },
+      "generation": {
+        "answer": "According to Source 1, the primary customers of Boeing as of FY2022 are non-U.S. airlines.",
+        "seconds": 16.69025389989838,
+        "tokens": 2042,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00464",
+      "doc": "BOEING_2022_10K",
+      "question": "Is Boeing's business subject to cyclicality?",
+      "gold_answer": "Yes, Boeing's business is subject to cyclicality due to its exposure to the airline industry which is a cyclical industry.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          7
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              11
+            ],
+            [
+              "BOEING_2022_10K",
+              174
+            ],
+            [
+              "BOEING_2022_10K",
+              155
+            ],
+            [
+              "BOEING_2022_10K",
+              144
+            ],
+            [
+              "BOEING_2022_10K",
+              8
+            ],
+            [
+              "BOEING_2022_10K",
+              181
+            ],
+            [
+              "BOEING_2022_10K",
+              173
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              154
+            ],
+            [
+              "BOEING_2022_10K",
+              128
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.0022406999487429857
+        },
+        "dense": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              54
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              39
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              58
+            ],
+            [
+              "BOEING_2022_10K",
+              184
+            ],
+            [
+              "BOEING_2022_10K",
+              131
+            ],
+            [
+              "BOEING_2022_10K",
+              62
+            ],
+            [
+              "BOEING_2022_10K",
+              99
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.013173399958759546
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              126
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              131
+            ],
+            [
+              "BOEING_2022_10K",
+              184
+            ],
+            [
+              "BOEING_2022_10K",
+              181
+            ],
+            [
+              "BOEING_2022_10K",
+              40
+            ],
+            [
+              "BOEING_2022_10K",
+              117
+            ],
+            [
+              "BOEING_2022_10K",
+              29
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.0071183000691235065
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 14.22407909994945,
+        "tokens": 2010,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00494",
+      "doc": "BOEING_2022_10K",
+      "question": "What production rate changes is Boeing forecasting for FY2023?",
+      "gold_answer": "Boeing forecasts an increase in the production rates for the 737, 777X and 787 aircrafts in 2023.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          8
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              8
+            ],
+            [
+              "BOEING_2022_10K",
+              21
+            ],
+            [
+              "BOEING_2022_10K",
+              33
+            ],
+            [
+              "BOEING_2022_10K",
+              35
+            ],
+            [
+              "BOEING_2022_10K",
+              42
+            ],
+            [
+              "BOEING_2022_10K",
+              9
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              36
+            ],
+            [
+              "BOEING_2022_10K",
+              34
+            ],
+            [
+              "BOEING_2022_10K",
+              52
+            ]
+          ],
+          "hit_at_3": true,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "seconds": 0.0025998998899012804
+        },
+        "dense": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              54
+            ],
+            [
+              "BOEING_2022_10K",
+              80
+            ],
+            [
+              "BOEING_2022_10K",
+              39
+            ],
+            [
+              "BOEING_2022_10K",
+              26
+            ],
+            [
+              "BOEING_2022_10K",
+              34
+            ],
+            [
+              "BOEING_2022_10K",
+              24
+            ],
+            [
+              "BOEING_2022_10K",
+              37
+            ],
+            [
+              "BOEING_2022_10K",
+              42
+            ],
+            [
+              "BOEING_2022_10K",
+              35
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.014278999995440245
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              35
+            ],
+            [
+              "BOEING_2022_10K",
+              42
+            ],
+            [
+              "BOEING_2022_10K",
+              34
+            ],
+            [
+              "BOEING_2022_10K",
+              36
+            ],
+            [
+              "BOEING_2022_10K",
+              9
+            ],
+            [
+              "BOEING_2022_10K",
+              90
+            ],
+            [
+              "BOEING_2022_10K",
+              2
+            ],
+            [
+              "BOEING_2022_10K",
+              8
+            ],
+            [
+              "BOEING_2022_10K",
+              33
+            ],
+            [
+              "BOEING_2022_10K",
+              80
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.125,
+          "seconds": 0.007515700068324804
+        }
+      },
+      "generation": {
+        "answer": "ABSTAIN",
+        "seconds": 20.69215980009176,
+        "tokens": 2787,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00585",
+      "doc": "BOEING_2022_10K",
+      "question": "How does Boeing's effective tax rate in FY2022 compare to FY2021?",
+      "gold_answer": "Effective tax rate in FY2022 was 0.62%, compared to  -14.76% in FY2021.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          54
+        ]
+      ],
+      "retrieval": {
+        "bm25": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              144
+            ],
+            [
+              "BOEING_2022_10K",
+              4
+            ],
+            [
+              "BOEING_2022_10K",
+              18
+            ],
+            [
+              "BOEING_2022_10K",
+              151
+            ],
+            [
+              "BOEING_2022_10K",
+              23
+            ],
+            [
+              "BOEING_2022_10K",
+              78
+            ],
+            [
+              "BOEING_2022_10K",
+              8
+            ],
+            [
+              "BOEING_2022_10K",
+              132
+            ],
+            [
+              "BOEING_2022_10K",
+              174
+            ],
+            [
+              "BOEING_2022_10K",
+              26
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": false,
+          "recall_at_10": 0.0,
+          "mrr": 0,
+          "seconds": 0.0038151999469846487
+        },
+        "dense": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              26
+            ],
+            [
+              "BOEING_2022_10K",
+              42
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              54
+            ],
+            [
+              "BOEING_2022_10K",
+              55
+            ],
+            [
+              "BOEING_2022_10K",
+              76
+            ],
+            [
+              "BOEING_2022_10K",
+              36
+            ],
+            [
+              "BOEING_2022_10K",
+              58
+            ],
+            [
+              "BOEING_2022_10K",
+              117
+            ],
+            [
+              "BOEING_2022_10K",
+              99
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.25,
+          "seconds": 0.014351699966937304
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "BOEING_2022_10K",
+              26
+            ],
+            [
+              "BOEING_2022_10K",
+              42
+            ],
+            [
+              "BOEING_2022_10K",
+              23
+            ],
+            [
+              "BOEING_2022_10K",
+              55
+            ],
+            [
+              "BOEING_2022_10K",
+              76
+            ],
+            [
+              "BOEING_2022_10K",
+              78
+            ],
+            [
+              "BOEING_2022_10K",
+              61
+            ],
+            [
+              "BOEING_2022_10K",
+              54
+            ],
+            [
+              "BOEING_2022_10K",
+              132
+            ],
+            [
+              "BOEING_2022_10K",
+              117
+            ]
+          ],
+          "hit_at_3": false,
+          "hit_at_10": true,
+          "recall_at_10": 1.0,
+          "mrr": 0.125,
+          "seconds": 0.008486500009894371
+        }
+      },
+      "generation": {
+        "answer": "According to Source 1, Boeing's effective tax rate in FY2022 was 14.8%, while in FY2021 it was 17.5%.",
+        "seconds": 26.411232699872926,
+        "tokens": 3106,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    }
+  ]
+}

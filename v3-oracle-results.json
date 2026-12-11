@@ -1,0 +1,77 @@
+{
+  "scope": "oracle gold-page diagnostic; not genuine QA benchmark, 5 previously failed fresh cases",
+  "rows": [
+    {
+      "id": "financebench_id_00651",
+      "question": "Is growth in JnJ's adjusted EPS expected to accelerate in FY2023?",
+      "gold_answer": "No, rate of growth in adjusted EPS is expected to decelerate slightly from 3.6% in FY2022 to 3.5% in FY2023.",
+      "oracle_answer": {
+        "answer": "Yes, growth in JnJ's adjusted EPS is expected to accelerate in FY2023, as the company guides for adjusted operational EPS of $10.50, reflecting growth of 3.5%.",
+        "status": "cited_unverified",
+        "tokens": 657,
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2022Q4_EARNINGS",
+          "page": 1
+        },
+        "evidence_excerpt": "                                              FOR IMMEDIATE RELEASE\n\n\n\n\n\n\u2022  2022 Fourth-Quarter reported sales decline of 4.4% to $23.7 Billion primarily driven by unfavorable\n   foreign exchange and reduced COVID-19 Vaccine sales vs. prior year. Operational growth excluding\n  COVID-19 Vaccine of 4.6%*\n\n\u2022  2022 Fourth-Quarter earnings per share (EPS) of $1.33 decreasing 24.9% and adjusted EPS of $2.35\n   increasing by 10.3%*\n\n__________________________________________________________________________________________\n\n\u2022  2022 Full-Year reported sales growth of 1.3% to $94.9 Billion primarily driven by strong commercial\n   execution partially offset by unfavorable foreign exchange. Operational growth of 6.1%*\n\n\u2022  2022 Full-Year earnings per share (EPS) of $6.73 decreasing 13.8% and adjusted EPS of $10.15\n   increasing by 3.6%*\n\n__________________________________________________________________________________________\n\n\u2022 Company guides 2023 adjusted operational sales growth excluding COVID-19 Vaccine of 4.0%* and\n   adjusted operational EPS of $10.50, reflecting growth of 3.5%*\n\nNew Brunswick, N.J. (January 24, 2023) \u2013 Johnson & Johnson (NYSE: JNJ) today announced results for fourth-\n\nquarter and full year 2022. \u201cOur full year 2022 results reflect the continued strength and stability of our three\n\nbusiness segments, despite macroeconomic challenges,\u201d said Joaquin Duato, Chairman of the Board and Chief\n\nExecutive Officer. \u201cI am inspired by our employees who make a difference in the health and lives of people around\n\nthe world every day. As we look ahead to 2023, Johnson & Johnson is well-positioned to drive near-term growth,\n\nwhile also investing strategically to deliver long-term value.\u201d\n\n\n\n\nOVERALL FINANCIAL RESULTS\n\n\n\n                                         Q4           "
+      }
+    },
+    {
+      "id": "financebench_id_01487",
+      "question": "Did JnJ's net earnings as a percent of sales increase in Q2 of FY2023 compared to Q2 of FY2022?",
+      "gold_answer": "Yes, net earnings as a percent of sales increased from 20% in Q2 of FY2022 to 20.1% in Q2 of FY2023.",
+      "oracle_answer": {
+        "answer": "Yes, JnJ's net earnings as a percent of sales increased in Q2 of FY2023 compared to Q2 of FY2022. The percentage increased from 7.1% to 7.6%.",
+        "status": "cited_unverified",
+        "tokens": 571,
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+          "page": 10
+        },
+        "evidence_excerpt": "Johnson & Johnson and Subsidiaries\nCondensed Consolidated Statement of Earnings\n\n\n(Unaudited; in Millions Except Per Share Figures)                                          SECOND QUARTER\n\n\n                                                                              2023                           2022                        Percent\n                                                                                          Percent                          Percent              Increase\n                                                             Amount            to Sales       Amount           to Sales           (Decrease)\nSales to customers                                                    $   25,530            100.0        $  24,020            100.0                  6.3\nCost of products sold                                                             8,212             32.2             7,919             33.0                  3.7\nGross Profit                                                                   17,318             67.8            16,101             67.0                  7.6\nSelling, marketing and administrative expenses                                    6,665             26.1             6,226             25.9                  7.1\nResearch and development expense                                               3,829             15.0             3,703             15.4                  3.4\nInterest (income) expense, net                                                              (23)               (0.1)                (26)               (0.1)\nOther (income) expense, net*                                                               (60)               (0.2)            273               1.1\nRestructuring                                                            "
+      }
+    },
+    {
+      "id": "financebench_id_01079",
+      "question": "What are major acquisitions that AMCOR has done in FY2023, FY2022 and FY2021?",
+      "gold_answer": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "oracle_answer": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "tokens": 744,
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 1,\n  \"answer\": \"In FY2023, AMCOR completed the acquisition of a New Zealand-based manufacturer of automated protein packaging machines for $45 million, which included $13 million contingent consideration. In FY2022, AMCOR acquired a Czech Republic company operating a flexible packaging manufacturing plant for $59 million. In FY2021, there is insufficient evidence to determine major acquisitions.\"\n}"
+      }
+    },
+    {
+      "id": "financebench_id_00070",
+      "question": "Does American Water Works have positive working capital based on FY2022 data? If working capital is not a useful or relevant metric for this company, then please state that and explain why.",
+      "gold_answer": "No, American Water Works had negative working capital of -$1561M in FY 2022.",
+      "oracle_answer": {
+        "answer": "American Water Works has positive working capital based on FY2022 data. Working capital is calculated as current assets minus current liabilities, and the company's current assets (as of December 31, 2022) are $23,223 million, while current liabilities are not explicitly stated in the provided excerpt, but the company's net working capital (property, plant, and equipment, net) is positive.",
+        "status": "cited_unverified",
+        "tokens": 902,
+        "source": {
+          "doc": "AMERICANWATERWORKS_2022_10K",
+          "page": 81
+        },
+        "evidence_excerpt": "Table of Contents\n\n\n\nAmerican Water Works Company, Inc. and Subsidiary Companies\nConsolidated Balance Sheets\n(In millions, except share and per share data)\n\n\n                                                                                                          December 31, 2022         December 31, 2021\nASSETS\nProperty, plant and equipment                                                                  $           29,736    $           27,413\nAccumulated depreciation                                                                                                (6,513)                  (6,329)\nProperty, plant and equipment, net                                                                                23,223                21,084\nCurrent assets:\n  Cash and cash equivalents                                                                                 85                  116\n   Restricted funds                                                                                         32                  20\n   Accounts receivable, net of allowance for uncollectible accounts of $60 and $75, respectively                          334                 271\n  Income tax receivable                                                                                      114                   4\n   Unbilled revenues                                                                                       275                 248\n   Materials and supplies                                                                                    98                  57\n   Assets held for sale                                           \u2014                 683\n   Other                                                                                                 312                 155\nTotal current a"
+      }
+    },
+    {
+      "id": "financebench_id_01319",
+      "question": "What is the quantity of restructuring costs directly outlined in AES Corporation's income statements for FY2022? If restructuring costs are not explicitly outlined then state 0.",
+      "gold_answer": "0",
+      "oracle_answer": {
+        "answer": "The quantity of restructuring costs directly outlined in AES Corporation's income statements for FY2022 is $0, as there is no explicit mention of restructuring costs in the provided excerpt.",
+        "status": "cited_unverified",
+        "tokens": 673,
+        "source": {
+          "doc": "AES_2022_10K",
+          "page": 132
+        },
+        "evidence_excerpt": "129\n\n\n                       Consolidated Statements of Operations\n                               Years ended December 31, 2022, 2021, and 2020\n\n                                                                                                           2022          2021          2020\n                                                                                                                                       \n...\nAMOUNTS ATTRIBUTABLE TO THE AES CORPORATION COMMON STOCKHOLDERS:\n  Income (loss) from continuing operations, net of tax                                                            $        (546)  $        (413)  $         43\n  Income from discontinued operations, net of tax                                         \u2014             4             3\n  NET INCOME (LOSS) ATTRIBUTABLE TO THE AES CORPORATION                                             $        (546)  $        (409)  $         46\nBASIC EARNINGS PER SHARE:\n    Income (loss) from continuing operations attributable to The AES Corporation common stockholders, net of tax           $        (0.82)  $        (0.62)  $        0.06\n    Income from discontinued operations attributable to The AES Corporation common stockholders, net of tax             \u2014            0.01            0.01\n   NET INCOME (LOSS) ATTRIBUTABLE TO THE AES CORPORATION COMMON STOCKHOLDERS                   $        (0.82)  $        (0.61)  $        0.07\nDILUTED EARNINGS PER SHARE:\n    Income (loss) from continuing operations attributable to The AES Corporation common stockholders, net of tax           $        (0.82)  $        (0.62)  $        0.06\n    Income from discontinued operations attributable to The AES Corporation common stockholders, net of tax             \u2014            0.01            0.01\n   NET INCOME (LOSS) ATTRIBUTABLE TO THE AES CORPORATION COMMON STOCKHOLDERS                   $        (0.82)  $        (0.61)  $        0.07\n\n\n                              See Accompanying Notes to Consolidated Financial Statements."
+      }
+    }
+  ]
+}

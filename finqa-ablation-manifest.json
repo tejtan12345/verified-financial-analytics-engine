@@ -1,0 +1,28 @@
+{
+  "scope": "first 20 pre-registered holdout IDs; matched base-model ablation",
+  "eligible": 460,
+  "ids": [
+    "HOLX/2009/page_151.pdf-1",
+    "C/2008/page_44.pdf-2",
+    "ETFC/2012/page_43.pdf-1",
+    "ETFC/2007/page_18.pdf-1",
+    "UAA/2016/page_42.pdf-4",
+    "PKG/2005/page_74.pdf-2",
+    "PKG/2002/page_52.pdf-2",
+    "HUM/2009/page_105.pdf-1",
+    "ETR/2016/page_374.pdf-4",
+    "RSG/2016/page_139.pdf-2",
+    "ETR/2008/page_298.pdf-3",
+    "DXC/2018/page_56.pdf-1",
+    "STT/2011/page_69.pdf-2",
+    "DG/2010/page_136.pdf-1",
+    "ETR/2008/page_298.pdf-2",
+    "MSI/2007/page_70.pdf-1",
+    "ETR/2004/page_281.pdf-2",
+    "FIS/2016/page_45.pdf-2",
+    "EL/2008/page_59.pdf-2",
+    "HOLX/2007/page_126.pdf-2"
+  ],
+  "dataset_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+  "author_manifest_sha256": "a031241256656f7e94830afdfa34576a735c457396b048b7526ece7869c2edac"
+}

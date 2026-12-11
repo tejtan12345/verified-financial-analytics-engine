@@ -1,0 +1,11 @@
+{
+  "finqa_adapter.py": "e9fee9c1c3398d815f101c1a0d103a3f0a18a82e9c200d14a7b9e3676cdd3465",
+  "finqa_adapter_eval.py": "6a0aa8dec9029c90ad9a619e57ab1b35feed029bd500f027e6d541b87b8d2912",
+  "finqa_eval.py": "0b5313ecf60908526d53de134ef710429c49913375317467b1c2b67b912f46b0",
+  "verified_analytics.py": "6c4c95394b7f87b5dc53a21b3804a30b75b64b5659620e881dc22043af5012bd",
+  "adapter-prompt.json": "e8ed49e7d7b26911525c9ee7c2eb36bba04a78351d4fe0225fe3702365395df6",
+  "financial_rag.py": "128dc2c8dd7bea8eb3c12f25e843682c9d161ed31d5c4db511953345438839f4",
+  "rerank_experiment.py": "900819740f070921a821e00731e62d8102799ff60ce2256ea8a4bd1f47c8491f",
+  "finqa-holdout-manifest.json": "0fce39dedde3182760d5cae893e7ab1304bc9dce7e61f6332ad4e52a458514bb",
+  "finqa-ablation-manifest.json": "41100c555330492507163cb46535e4ddaacda718191948caf6c45e10d6ff1612"
+}

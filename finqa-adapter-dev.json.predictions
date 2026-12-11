@@ -1,0 +1,795 @@
+{
+  "completed": 12,
+  "rows": [
+    {
+      "id": "HIG/2008/page_318.pdf-1",
+      "question": "in 2008 what was the percent of the total gaap stockholders 2019 equity and aggregate statutory capital associated with life operations",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_13",
+          "pre_9",
+          "pre_12",
+          "pre_15",
+          "pre_11"
+        ],
+        "raw_model": "PROGRAM: divide(6047, 13777)\nANSWER: 0.43877",
+        "tokens": 729,
+        "program": "divide(6047, 13777)",
+        "value": 0.43891993902881615,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "life operations | 2008",
+            "raw": "$ 6047",
+            "value": 6047.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HIG/2008/page_318.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "total | 2008",
+            "raw": "$ 13777",
+            "value": 13777.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "HIG/2008/page_318.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "6047",
+              "13777"
+            ],
+            "value": 0.43891993902881615
+          }
+        ],
+        "seconds": 7.314253599848598
+      }
+    },
+    {
+      "id": "IPG/2008/page_21.pdf-1",
+      "question": "how much more , in percent , was spent on october shares than november shares?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_0",
+          "post_32",
+          "post_1",
+          "post_2",
+          "post_3"
+        ],
+        "raw_model": "PROGRAM: subtract(5.99, 3.24), divide(#0, 3.24)\nANSWER: 0.85314",
+        "tokens": 736,
+        "program": "subtract(5.99, 3.24), divide(#0, 3.24)",
+        "value": 0.8487654320987654,
+        "evidence": [
+          {
+            "id": "r1c2",
+            "source": "table_1",
+            "label": "october 1-31 | average price paid per share2",
+            "raw": "$ 5.99",
+            "value": 5.99,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_21.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r2c2",
+            "source": "table_2",
+            "label": "november 1-30 | average price paid per share2",
+            "raw": "$ 3.24",
+            "value": 3.24,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_21.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "5.99",
+              "3.24"
+            ],
+            "value": 2.75
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "3.24"
+            ],
+            "value": 0.8487654320987654
+          }
+        ],
+        "seconds": 5.27262629987672
+      }
+    },
+    {
+      "id": "IPG/2008/page_93.pdf-2",
+      "question": "what is the percentage change in the amount of guarantees from parent company from 2007 to 2008?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_1",
+          "pre_3",
+          "pre_0",
+          "post_2",
+          "pre_2"
+        ],
+        "raw_model": "PROGRAM: subtract(255.7, 327.1), divide(#0, 327.1)\nANSWER: -0.2246",
+        "tokens": 957,
+        "program": "subtract(255.7, 327.1), divide(#0, 327.1)",
+        "value": -0.2182818709874657,
+        "evidence": [
+          {
+            "id": "pre_1_0",
+            "source": "pre_1",
+            "label": "the amount of such parent company guarantees was $ 255.7 and $ 327.1 as of december 31 , 2008 and 2007 , respectively .",
+            "raw": "$ 255.7",
+            "value": 255.7,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_93.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "pre_1_1",
+            "source": "pre_1",
+            "label": "the amount of such parent company guarantees was $ 255.7 and $ 327.1 as of december 31 , 2008 and 2007 , respectively .",
+            "raw": "$ 327.1",
+            "value": 327.1,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_93.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "255.7",
+              "327.1"
+            ],
+            "value": -71.40000000000003
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "327.1"
+            ],
+            "value": -0.2182818709874657
+          }
+        ],
+        "seconds": 7.119495099876076
+      }
+    },
+    {
+      "id": "IPG/2015/page_48.pdf-3",
+      "question": "what is the total difference , in millions , in 2015 between a 10% ( 10 % ) increase and 10% ( 10 % ) decrease in interest rates?",
+      "result": {
+        "status": "abstain",
+        "selected_text": [
+          "pre_8",
+          "pre_6",
+          "post_12",
+          "post_5",
+          "pre_7"
+        ],
+        "raw_model": "PROGRAM: subtract(34.7, -33.7)\nANSWER: 68.4",
+        "tokens": 840,
+        "program": "subtract(34.7, -33.7)",
+        "reason": "operand not present in supplied evidence: -33.7",
+        "seconds": 5.156626000069082
+      }
+    },
+    {
+      "id": "ADBE/2018/page_86.pdf-3",
+      "question": "what is the percentage change in total gross amount of unrecognized tax benefits from 2016 to 2017?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_17",
+          "post_12",
+          "pre_9",
+          "post_0",
+          "pre_16"
+        ],
+        "raw_model": "PROGRAM: subtract(172945, 196152), divide(#0, 196152)\nANSWER: -0.1186",
+        "tokens": 895,
+        "program": "subtract(172945, 196152), divide(#0, 196152)",
+        "value": -0.11831130959663934,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "beginning balance | 2018",
+            "raw": "$ 172945",
+            "value": 172945.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ADBE/2018/page_86.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r8c2",
+            "source": "table_8",
+            "label": "ending balance | 2017",
+            "raw": "$ 172945",
+            "value": 172945.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ADBE/2018/page_86.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r8c1",
+            "source": "table_8",
+            "label": "ending balance | 2018",
+            "raw": "$ 196152",
+            "value": 196152.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ADBE/2018/page_86.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "172945",
+              "196152"
+            ],
+            "value": -23207.0
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "196152"
+            ],
+            "value": -0.11831130959663934
+          }
+        ],
+        "seconds": 7.274626400088891
+      }
+    },
+    {
+      "id": "IPG/2015/page_37.pdf-1",
+      "question": "what is the percentage increase from 2014-2015 in total cash flow data?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "post_5",
+          "post_2",
+          "post_15",
+          "post_14",
+          "post_17"
+        ],
+        "raw_model": "PROGRAM: subtract(674.0, 669.5), divide(#0, 669.5)\nANSWER: 0.00673",
+        "tokens": 1010,
+        "program": "subtract(674.0, 669.5), divide(#0, 669.5)",
+        "value": 0.006721433905899925,
+        "evidence": [
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "net cash provided by operating activities | years ended december 31 , 2015",
+            "raw": "$ 674.0",
+            "value": 674.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2015/page_37.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_2_1",
+            "source": "post_2",
+            "label": "operating activities net cash provided by operating activities during 2015 was $ 674.0 , which was an improvement of $ 4.5 as compared to 2014 , primarily as a result of an improvement in working capital usage of $ 13.6 .",
+            "raw": "$ 674.0",
+            "value": 674.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2015/page_37.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c2",
+            "source": "table_4",
+            "label": "net cash provided by operating activities | years ended december 31 , 2014",
+            "raw": "$ 669.5",
+            "value": 669.5,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2015/page_37.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_5_1",
+            "source": "post_5",
+            "label": "net cash provided by operating activities during 2014 was $ 669.5 , which was an improvement of $ 76.6 as compared to 2013 , primarily as a result of an increase in net income , offset by an increase in working capital usage of $ 121.5 .",
+            "raw": "$ 669.5",
+            "value": 669.5,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2015/page_37.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "674.0",
+              "669.5"
+            ],
+            "value": 4.5
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "669.5"
+            ],
+            "value": 0.006721433905899925
+          }
+        ],
+        "seconds": 8.150931300129741
+      }
+    },
+    {
+      "id": "IPG/2008/page_21.pdf-2",
+      "question": "what is the total cash outflow for the repurchase of shares in the last three months of 2008?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_0",
+          "post_32",
+          "post_0",
+          "post_33",
+          "post_9"
+        ],
+        "raw_model": "PROGRAM: multiply(47022, 5.18)\nANSWER: 243321",
+        "tokens": 837,
+        "program": "multiply(47022, 5.18)",
+        "value": 243573.96,
+        "evidence": [
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "total1 | total number of shares purchased",
+            "raw": "47022",
+            "value": 47022.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_21.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_32_0",
+            "source": "post_32",
+            "label": "47022 $ 5.18 2014 2014 1 consists of restricted shares of our common stock withheld under the terms of grants under employee stock compensation plans to offset tax withholding obligations that occurred upon vesting and release of restricted shares during each month of the fourth quarter of 2008 ( the 201cwithheld shares 201d ) .",
+            "raw": "47022",
+            "value": 47022.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_21.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c2",
+            "source": "table_4",
+            "label": "total1 | average price paid per share2",
+            "raw": "$ 5.18",
+            "value": 5.18,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_21.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "post_32_1",
+            "source": "post_32",
+            "label": "47022 $ 5.18 2014 2014 1 consists of restricted shares of our common stock withheld under the terms of grants under employee stock compensation plans to offset tax withholding obligations that occurred upon vesting and release of restricted shares during each month of the fourth quarter of 2008 ( the 201cwithheld shares 201d ) .",
+            "raw": "$ 5.18",
+            "value": 5.18,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_21.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "multiply",
+            "args": [
+              "47022",
+              "5.18"
+            ],
+            "value": 243573.96
+          }
+        ],
+        "seconds": 5.328925200039521
+      }
+    },
+    {
+      "id": "MAS/2012/page_70.pdf-3",
+      "question": "as of december 31 2010 percent of the cabinets and related products to the total gross goodwill",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_1",
+          "post_8",
+          "post_1",
+          "post_11",
+          "post_7"
+        ],
+        "raw_model": "PROGRAM: divide(587, 4216)\nANSWER: 0.13923",
+        "tokens": 1103,
+        "program": "divide(587, 4216)",
+        "value": 0.1392314990512334,
+        "evidence": [
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "cabinets and related products | gross goodwill at december 31 2010",
+            "raw": "$ 587",
+            "value": 587.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MAS/2012/page_70.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r6c1",
+            "source": "table_6",
+            "label": "total | gross goodwill at december 31 2010",
+            "raw": "$ 4216",
+            "value": 4216.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MAS/2012/page_70.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "587",
+              "4216"
+            ],
+            "value": 0.1392314990512334
+          }
+        ],
+        "seconds": 7.56219010008499
+      }
+    },
+    {
+      "id": "ADBE/2018/page_86.pdf-1",
+      "question": "what is the percentage change in total gross amount of unrecognized tax benefits from 2017 to 2018?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_17",
+          "post_12",
+          "pre_9",
+          "post_0",
+          "pre_16"
+        ],
+        "raw_model": "PROGRAM: subtract(196152, 172945), divide(#0, 172945)\nANSWER: 0.13413",
+        "tokens": 896,
+        "program": "subtract(196152, 172945), divide(#0, 172945)",
+        "value": 0.1341871693312903,
+        "evidence": [
+          {
+            "id": "r8c1",
+            "source": "table_8",
+            "label": "ending balance | 2018",
+            "raw": "$ 196152",
+            "value": 196152.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ADBE/2018/page_86.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r1c1",
+            "source": "table_1",
+            "label": "beginning balance | 2018",
+            "raw": "$ 172945",
+            "value": 172945.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ADBE/2018/page_86.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r8c2",
+            "source": "table_8",
+            "label": "ending balance | 2017",
+            "raw": "$ 172945",
+            "value": 172945.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ADBE/2018/page_86.pdf-1",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "subtract",
+            "args": [
+              "196152",
+              "172945"
+            ],
+            "value": 23207.0
+          },
+          {
+            "operation": "divide",
+            "args": [
+              "#0",
+              "172945"
+            ],
+            "value": 0.1341871693312903
+          }
+        ],
+        "seconds": 3.8121674000285566
+      }
+    },
+    {
+      "id": "MAS/2012/page_70.pdf-2",
+      "question": "what percentage of net goodwill at december 31 2011 is comprised of",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_1",
+          "post_12",
+          "post_7",
+          "post_11",
+          "post_6"
+        ],
+        "raw_model": "PROGRAM: divide(181, 1891)\nANSWER: 0.09573",
+        "tokens": 1103,
+        "program": "divide(181, 1891)",
+        "value": 0.09571655208884189,
+        "evidence": [
+          {
+            "id": "r1c8",
+            "source": "table_1",
+            "label": "cabinets and related products | net goodwill at december 31 2011",
+            "raw": "$ 181",
+            "value": 181.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MAS/2012/page_70.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r6c8",
+            "source": "table_6",
+            "label": "total | net goodwill at december 31 2011",
+            "raw": "$ 1891",
+            "value": 1891.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MAS/2012/page_70.pdf-2",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "divide",
+            "args": [
+              "181",
+              "1891"
+            ],
+            "value": 0.09571655208884189
+          }
+        ],
+        "seconds": 7.374028499936685
+      }
+    },
+    {
+      "id": "IPG/2008/page_62.pdf-1",
+      "question": "what is the average liability for all three programs , as of december 31 , 2008 , in millions?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_0",
+          "post_0",
+          "post_3",
+          "post_4",
+          "post_5"
+        ],
+        "raw_model": "PROGRAM: table_average(liability at december 31 2008, none)\nANSWER: 8.5",
+        "tokens": 934,
+        "program": "table_average(liability at december 31 2008, none)",
+        "value": 6.4,
+        "evidence": [
+          {
+            "id": "r7c1",
+            "source": "table_7",
+            "label": "liability at december 31 2008 | 2007 program",
+            "raw": "$ 1.2",
+            "value": 1.2,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_62.pdf-1",
+            "page": null,
+            "match": "table_row"
+          },
+          {
+            "id": "r7c2",
+            "source": "table_7",
+            "label": "liability at december 31 2008 | 2003 program",
+            "raw": "$ 5.7",
+            "value": 5.7,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_62.pdf-1",
+            "page": null,
+            "match": "table_row"
+          },
+          {
+            "id": "r7c3",
+            "source": "table_7",
+            "label": "liability at december 31 2008 | 2001 program",
+            "raw": "$ 5.9",
+            "value": 5.9,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_62.pdf-1",
+            "page": null,
+            "match": "table_row"
+          },
+          {
+            "id": "r7c4",
+            "source": "table_7",
+            "label": "liability at december 31 2008 | total",
+            "raw": "$ 12.8",
+            "value": 12.8,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "IPG/2008/page_62.pdf-1",
+            "page": null,
+            "match": "table_row"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "table_average",
+            "args": [
+              "liability at december 31 2008",
+              "none"
+            ],
+            "value": 6.4
+          }
+        ],
+        "seconds": 6.457351099932566
+      }
+    },
+    {
+      "id": "VLO/2018/page_25.pdf-3",
+      "question": "what is the total price paid for the total number of shares purchased?",
+      "result": {
+        "status": "calculated",
+        "selected_text": [
+          "pre_9",
+          "post_1",
+          "post_3",
+          "pre_8",
+          "post_0"
+        ],
+        "raw_model": "PROGRAM: multiply(7673266, 81.77)\nANSWER: 626322000",
+        "tokens": 1029,
+        "program": "multiply(7673266, 81.77)",
+        "value": 627442960.8199999,
+        "evidence": [
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "total | total numberof sharespurchased",
+            "raw": "7673266",
+            "value": 7673266.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "VLO/2018/page_25.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          },
+          {
+            "id": "r4c2",
+            "source": "table_4",
+            "label": "total | averageprice paidper share",
+            "raw": "$ 81.77",
+            "value": 81.77,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "VLO/2018/page_25.pdf-3",
+            "page": null,
+            "match": "exact_or_percent_scale"
+          }
+        ],
+        "trace": [
+          {
+            "operation": "multiply",
+            "args": [
+              "7673266",
+              "81.77"
+            ],
+            "value": 627442960.8199999
+          }
+        ],
+        "seconds": 7.727011900162324
+      }
+    }
+  ]
+}

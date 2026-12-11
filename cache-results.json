@@ -1,0 +1,257 @@
+{
+  "scope": "actual Amazon dev case, API test client, 2 sequential queries; warm cache includes reranking and routing",
+  "cold_http": 200,
+  "warm_http": 200,
+  "cold": {
+    "answer": "11588.0",
+    "status": "calculated",
+    "retrieved": [
+      [
+        "AMAZON_2019_10K",
+        38
+      ],
+      [
+        "AMAZON_2019_10K",
+        68
+      ],
+      [
+        "AMAZON_2019_10K",
+        40
+      ],
+      [
+        "AMAZON_2019_10K",
+        36
+      ],
+      [
+        "AMAZON_2019_10K",
+        39
+      ],
+      [
+        "AMAZON_2019_10K",
+        37
+      ],
+      [
+        "AMAZON_2019_10K",
+        66
+      ],
+      [
+        "AMAZON_2019_10K",
+        69
+      ],
+      [
+        "AMAZON_2019_10K",
+        62
+      ],
+      [
+        "AMAZON_2019_10K",
+        17
+      ]
+    ],
+    "attempts": 1,
+    "cache_hit": false,
+    "decision": {
+      "document": "AMAZON_2019_10K",
+      "metric": "net_income",
+      "tokens": 118,
+      "company": "AMAZON",
+      "fiscal_year": 2019,
+      "filing": "AMAZON_2019_10K"
+    },
+    "document": "AMAZON_2019_10K",
+    "expected_tool": "net_income",
+    "top_rerank_score": 2.3699166774749756,
+    "first_retrieved": [
+      [
+        "AMAZON_2019_10K",
+        38
+      ],
+      [
+        "AMAZON_2019_10K",
+        68
+      ],
+      [
+        "AMAZON_2019_10K",
+        40
+      ],
+      [
+        "AMAZON_2019_10K",
+        36
+      ],
+      [
+        "AMAZON_2019_10K",
+        39
+      ],
+      [
+        "AMAZON_2019_10K",
+        37
+      ],
+      [
+        "AMAZON_2019_10K",
+        66
+      ],
+      [
+        "AMAZON_2019_10K",
+        69
+      ],
+      [
+        "AMAZON_2019_10K",
+        62
+      ],
+      [
+        "AMAZON_2019_10K",
+        17
+      ]
+    ],
+    "extraction": {
+      "metric": "net_income",
+      "value": 11588.0,
+      "doc": "AMAZON_2019_10K",
+      "page": 38,
+      "evidence": [
+        "Net income                                                                       $          3,033   $        10,073   $          11,588"
+      ]
+    },
+    "quantity": {
+      "value": 11588.0,
+      "unit_multiplier": 1000000,
+      "currency": "USD",
+      "is_negative": false,
+      "unit": "USD"
+    },
+    "timing_ms": {
+      "routing_ms": 3106.743,
+      "index_ms": 12992.26,
+      "retrieval_ms": 212.868,
+      "rerank_ms": 1205.948,
+      "extraction_ms": 19.606,
+      "generation_ms": 0.0,
+      "total_ms": 17539.868
+    }
+  },
+  "warm": {
+    "answer": "11588.0",
+    "status": "calculated",
+    "retrieved": [
+      [
+        "AMAZON_2019_10K",
+        38
+      ],
+      [
+        "AMAZON_2019_10K",
+        68
+      ],
+      [
+        "AMAZON_2019_10K",
+        40
+      ],
+      [
+        "AMAZON_2019_10K",
+        36
+      ],
+      [
+        "AMAZON_2019_10K",
+        39
+      ],
+      [
+        "AMAZON_2019_10K",
+        37
+      ],
+      [
+        "AMAZON_2019_10K",
+        66
+      ],
+      [
+        "AMAZON_2019_10K",
+        69
+      ],
+      [
+        "AMAZON_2019_10K",
+        62
+      ],
+      [
+        "AMAZON_2019_10K",
+        17
+      ]
+    ],
+    "attempts": 1,
+    "cache_hit": true,
+    "decision": {
+      "document": "AMAZON_2019_10K",
+      "metric": "net_income",
+      "tokens": 118,
+      "company": "AMAZON",
+      "fiscal_year": 2019,
+      "filing": "AMAZON_2019_10K"
+    },
+    "document": "AMAZON_2019_10K",
+    "expected_tool": "net_income",
+    "top_rerank_score": 2.3699166774749756,
+    "first_retrieved": [
+      [
+        "AMAZON_2019_10K",
+        38
+      ],
+      [
+        "AMAZON_2019_10K",
+        68
+      ],
+      [
+        "AMAZON_2019_10K",
+        40
+      ],
+      [
+        "AMAZON_2019_10K",
+        36
+      ],
+      [
+        "AMAZON_2019_10K",
+        39
+      ],
+      [
+        "AMAZON_2019_10K",
+        37
+      ],
+      [
+        "AMAZON_2019_10K",
+        66
+      ],
+      [
+        "AMAZON_2019_10K",
+        69
+      ],
+      [
+        "AMAZON_2019_10K",
+        62
+      ],
+      [
+        "AMAZON_2019_10K",
+        17
+      ]
+    ],
+    "extraction": {
+      "metric": "net_income",
+      "value": 11588.0,
+      "doc": "AMAZON_2019_10K",
+      "page": 38,
+      "evidence": [
+        "Net income                                                                       $          3,033   $        10,073   $          11,588"
+      ]
+    },
+    "quantity": {
+      "value": 11588.0,
+      "unit_multiplier": 1000000,
+      "currency": "USD",
+      "is_negative": false,
+      "unit": "USD"
+    },
+    "timing_ms": {
+      "routing_ms": 2139.197,
+      "index_ms": 0.002,
+      "retrieval_ms": 10.765,
+      "rerank_ms": 1248.077,
+      "extraction_ms": 3.45,
+      "generation_ms": 0.0,
+      "total_ms": 3401.721
+    }
+  }
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+data/
+models/
+*.pdf
+*.onnx
+*.gguf
+assets/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.safetensors
+*.bin
+*.zip

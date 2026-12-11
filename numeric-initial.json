@@ -1,0 +1,253 @@
+{
+  "scope": "Exploratory deterministic numeric metric extraction; question-type regex selected all matching direct questions, no gold evidence used for extraction; no LLM calls",
+  "questions": 17,
+  "documents": 16,
+  "pages": 2473,
+  "answered": 13,
+  "correct": 11,
+  "rows": [
+    {
+      "id": "financebench_id_03029",
+      "doc": "3M_2018_10K",
+      "question": "What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.",
+      "gold_answer": "$1577.00",
+      "prediction": null,
+      "correct": false
+    },
+    {
+      "id": "financebench_id_04672",
+      "doc": "3M_2018_10K",
+      "question": "Assume that you are a public equities analyst. Answer the following question by primarily using information that is shown in the balance sheet: what is the year end FY2018 net PPNE for 3M? Answer in USD billions.",
+      "gold_answer": "$8.70",
+      "prediction": null,
+      "correct": false
+    },
+    {
+      "id": "financebench_id_08286",
+      "doc": "AMAZON_2019_10K",
+      "question": "By drawing conclusions from the information stated only in the income statement, what is Amazon's FY2019 net income attributable to shareholders (in USD millions)?",
+      "gold_answer": "$11588.00",
+      "prediction": {
+        "metric": "net_income",
+        "value": 3033.0,
+        "doc": "AMAZON_2019_10K",
+        "page": 38,
+        "evidence": [
+          "Net income                                                                       $          3,033   $        10,073   $          11,588"
+        ]
+      },
+      "correct": false
+    },
+    {
+      "id": "financebench_id_03882",
+      "doc": "AMCOR_2020_10K",
+      "question": "What is Amcor's year end FY2020 net AR (in USD millions)? Address the question by adopting the perspective of a financial analyst who can only use the details shown within the balance sheet.",
+      "gold_answer": "$1616.00",
+      "prediction": {
+        "metric": "net_ar",
+        "value": 1615.9,
+        "doc": "AMCOR_2020_10K",
+        "page": 50,
+        "evidence": [
+          "Trade receivables, net                                                                                                                                                                          1,615.9                         1,864.3"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_05718",
+      "doc": "AMERICANWATERWORKS_2020_10K",
+      "question": "How much (in USD billions) did American Water Works pay out in cash dividends for FY2020? Compute or extract the answer by primarily using the details outlined in the statement of cash flows.",
+      "gold_answer": "$0.40",
+      "prediction": {
+        "metric": "dividends",
+        "value": 0.353,
+        "doc": "AMERICANWATERWORKS_2020_10K",
+        "page": 86,
+        "evidence": [
+          "Dividends paid                                                                                                         (389)                     (353)                     (319)"
+        ]
+      },
+      "correct": false
+    },
+    {
+      "id": "financebench_id_04417",
+      "doc": "BESTBUY_2019_10K",
+      "question": "What is the year end FY2019 total amount of inventories for Best Buy? Answer in USD millions. Base your judgments on the information provided primarily in the balance sheet.",
+      "gold_answer": "$5409.00",
+      "prediction": {
+        "metric": "inventories",
+        "value": 5409.0,
+        "doc": "BESTBUY_2019_10K",
+        "page": 52,
+        "evidence": [
+          "Merchandise inventories                                                                                               5,409               5,209"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_04660",
+      "doc": "BLOCK_2016_10K",
+      "question": "Considering the data in the balance sheet, what is Block's (formerly known as Square) FY2016 working capital ratio? Define working capital ratio as total current assets divided by total current liabilities. Round your answer to two decimal places.",
+      "gold_answer": "1.73",
+      "prediction": {
+        "metric": "working_capital_ratio",
+        "value": 1.7341773686325035,
+        "doc": "BLOCK_2016_10K",
+        "page": 68,
+        "evidence": [
+          "Total current assets                                                                                                    1,001,425           705,563",
+          "Total current liabilities                                                                                              577,464           334,202"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_07661",
+      "doc": "BLOCK_2020_10K",
+      "question": "Using the cash flow statement, answer the following question to the best of your abilities: how much did Block (formerly known as Square) generate in cash flow from operating activities in FY2020? Answer in USD millions.",
+      "gold_answer": "$382.00",
+      "prediction": {
+        "metric": "operating_cashflow",
+        "value": 381.603,
+        "doc": "BLOCK_2020_10K",
+        "page": 90,
+        "evidence": [
+          "Net cash provided by operating activities                                                                    381,603         465,699         295,080"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_10285",
+      "doc": "BOEING_2018_10K",
+      "question": "We need to calculate a financial metric by using information only provided within the balance sheet. Please answer the following question: what is Boeing's year end FY2018 net property, plant, and equipment (in USD millions)?",
+      "gold_answer": "$12645.00",
+      "prediction": {
+        "metric": "net_ppe",
+        "value": 12645.0,
+        "doc": "BOEING_2018_10K",
+        "page": 52,
+        "evidence": [
+          "Property, plant and equipment, net                                                                            12,645         12,672"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_04209",
+      "doc": "COSTCO_2021_10K",
+      "question": "Using only the information within the balance sheet, how much total assets did Costco have at the end of FY2021? Answer in USD millions.",
+      "gold_answer": "$59268.00",
+      "prediction": {
+        "metric": "total_assets",
+        "value": 59268.0,
+        "doc": "COSTCO_2021_10K",
+        "page": 38,
+        "evidence": [
+          "TOTAL ASSETS                                                    $               59,268  $               55,556"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_03471",
+      "doc": "GENERALMILLS_2020_10K",
+      "question": "By drawing conclusions from the information stated only in the statement of financial position, what is General Mills's FY2020 working capital ratio? Define working capital ratio as total current assets divided by total current liabilities. Round your answer to two decimal places.",
+      "gold_answer": "0.68",
+      "prediction": {
+        "metric": "working_capital_ratio",
+        "value": 0.6836147633985183,
+        "doc": "GENERALMILLS_2020_10K",
+        "page": 50,
+        "evidence": [
+          "Total current assets                                                                               5,121.3           4,186.5",
+          "Total current liabilities                                                                            7,491.5           7,087.1"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_03031",
+      "doc": "LOCKHEEDMARTIN_2021_10K",
+      "question": "What is Lockheed Martin's FY2021 net working capital? Define net working capital as total current assets less total current liabilities. Answer in USD millions. Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the balance sheet.",
+      "gold_answer": "$5818.00",
+      "prediction": {
+        "metric": "net_working_capital",
+        "value": 5818.0,
+        "doc": "LOCKHEEDMARTIN_2021_10K",
+        "page": 68,
+        "evidence": [
+          "Total current assets                                                                                                          19,815          19,378",
+          "Total current liabilities                                                                                                       13,997          13,933"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_04171",
+      "doc": "MGMRESORTS_2018_10K",
+      "question": "Basing your judgments off of the balance sheet, what is the year end FY2018 amount of accounts payable for MGM Resorts? Answer in USD millions.",
+      "gold_answer": "$303.00",
+      "prediction": {
+        "metric": "accounts_payable",
+        "value": 302.57800000000003,
+        "doc": "MGMRESORTS_2018_10K",
+        "page": 57,
+        "evidence": [
+          "Accounts payable                                                                          $           302,578   $            255,028"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_04700",
+      "doc": "MICROSOFT_2016_10K",
+      "question": "What is the FY2016 COGS for Microsoft? Please state answer in USD millions. Provide a response to the question by primarily using the statement of income.",
+      "gold_answer": "$32780.00",
+      "prediction": null,
+      "correct": false
+    },
+    {
+      "id": "financebench_id_03282",
+      "doc": "NETFLIX_2017_10K",
+      "question": "What is Netflix's year end FY2017 total current liabilities (in USD millions)? Base your judgments on the information provided primarily in the balance sheet.",
+      "gold_answer": "$5466.00",
+      "prediction": {
+        "metric": "current_liabilities",
+        "value": 5466.312,
+        "doc": "NETFLIX_2017_10K",
+        "page": 45,
+        "evidence": [
+          "Total current liabilities                                                                                      5,466,312             4,586,657"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_03531",
+      "doc": "NIKE_2019_10K",
+      "question": "According to the details clearly outlined within the balance sheet, how much total current assets did Nike have at the end of FY2019? Answer in USD millions.",
+      "gold_answer": "$16525.00",
+      "prediction": {
+        "metric": "current_assets",
+        "value": 16525.0,
+        "doc": "NIKE_2019_10K",
+        "page": 54,
+        "evidence": [
+          "Total current assets                                                                                                                16,525         15,134"
+        ]
+      },
+      "correct": true
+    },
+    {
+      "id": "financebench_id_04980",
+      "doc": "PEPSICO_2021_10K",
+      "question": "What is the FY2021 capital expenditure amount (in USD billions) for PepsiCo? Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the statement of cash flows.",
+      "gold_answer": "$4.60",
+      "prediction": null,
+      "correct": false
+    }
+  ]
+}

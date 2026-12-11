@@ -1,0 +1,829 @@
+{
+  "scope": "Exploratory same 21 questions; stronger Qwen2.5-3B-Instruct and multi-retriever excerpts; no gold evidence used to choose context",
+  "completed": 21,
+  "rows": [
+    {
+      "id": "financebench_id_00222",
+      "doc": "AMD_2022_10K",
+      "question": "Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "gold_answer": "Yes. The quick ratio is 1.57, calculated as (cash and cash equivalents+Short term investments+Accounts receivable, net+receivables from related parties)/ (current liabilities).",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          55
+        ]
+      ],
+      "sources": [
+        [
+          "AMD_2022_10K",
+          4
+        ],
+        [
+          "AMD_2022_10K",
+          106
+        ],
+        [
+          "AMD_2022_10K",
+          55
+        ],
+        [
+          "AMD_2022_10K",
+          8
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain the quick ratio or any liquidity ratios for AMD for FY22. Therefore, there is insufficient information to determine the liquidity profile based on the quick ratio.",
+        "seconds": 24.061375699937344,
+        "tokens": 1753,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00995",
+      "doc": "AMD_2022_10K",
+      "question": "What are the major products and services that AMD sells as of FY22?",
+      "gold_answer": "AMD sells server microprocessors (CPUs) and graphics processing units (GPUs), data processing units (DPUs), Field Programmable Gate Arrays (FPGAs), and Adaptive System-on-Chip (SoC) products for data centers; CPUs, accelerated processing units (APUs) that integrate CPUs and GPUs, and chipsets for desktop and notebook personal computers; discrete GPUs, and semi-custom SoC products and development services; and embedded CPUs, GPUs, APUs, FPGAs, and Adaptive SoC products.",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          3
+        ]
+      ],
+      "sources": [
+        [
+          "AMD_2022_10K",
+          59
+        ],
+        [
+          "AMD_2022_10K",
+          10
+        ],
+        [
+          "AMD_2022_10K",
+          6
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "Based on the provided excerpts, AMD sells a variety of products and services including:\n\n1. **x86 microprocessors (CPUs)**: AMD Ryzen, AMD Ryzen PRO, Ryzen Threadripper, Ryzen Threadripper PRO, AMD Athlon, AMD Athlon PRO, and AMD PRO A-Series.\n2. **Graphics processing units (GPUs)**: AMD Radeon graphics, AMD Embedded Radeon graphics, AMD Radeon PRO graphics, Radeon Instinct, Radeon PRO V-series, and AMD Instinct accelerators for servers.\n3. **Chipsets**: AMD trademarks.\n4. **Server microprocessors**: AMD",
+        "seconds": 28.388719100039452,
+        "tokens": 1804,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_01198",
+      "doc": "AMD_2022_10K",
+      "question": "What drove revenue change as of the FY22 for AMD?",
+      "gold_answer": "In 2022, AMD reported Higher sales of their EPYC server processors, higher semi-custom product sales, and the inclusion of Xilinx embedded product sales",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          42
+        ]
+      ],
+      "sources": [
+        [
+          "AMD_2022_10K",
+          4
+        ],
+        [
+          "AMD_2022_10K",
+          3
+        ],
+        [
+          "AMD_2022_10K",
+          42
+        ],
+        [
+          "AMD_2022_10K",
+          48
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "Based on the provided excerpts, the revenue increase for AMD as of FY22 was primarily driven by a 64% increase in Data Center segment revenue, which was primarily due to higher sales of their EPYC\u2122 server processors. The Gaming and Embedded segments also contributed to the revenue increase, but the Data Center segment's contribution was the largest.",
+        "seconds": 32.741507900180295,
+        "tokens": 2274,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00917",
+      "doc": "AMD_2022_10K",
+      "question": "What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold_answer": "The decrease in AMD's operating income was primarily driven by amortization of intangible assets associated with the Xilinx acquisition",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          42
+        ]
+      ],
+      "sources": [
+        [
+          "AMD_2022_10K",
+          42
+        ],
+        [
+          "AMD_2022_10K",
+          3
+        ],
+        [
+          "AMD_2022_10K",
+          104
+        ],
+        [
+          "AMD_2022_10K",
+          48
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about the operating margin for AMD in FY22 or the factors that drove its change. The documents focus on the acquisition of Xilinx and Pensando, revenue growth, and operating income details for different segments, but do not provide the necessary data to calculate or explain the operating margin change.",
+        "seconds": 31.545290699927136,
+        "tokens": 2304,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01279",
+      "doc": "AMD_2022_10K",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?",
+      "gold_answer": "In 2022, AMD brought in the most cashflow from Operations",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          57
+        ]
+      ],
+      "sources": [
+        [
+          "AMD_2022_10K",
+          50
+        ],
+        [
+          "AMD_2022_10K",
+          57
+        ],
+        [
+          "AMD_2022_10K",
+          4
+        ],
+        [
+          "AMD_2022_10K",
+          3
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific details about the cash flow activities for AMD in FY22, specifically distinguishing between operating, investing, and financing activities. Therefore, it is not possible to determine which category brought in the most (or lost the least) cash flow.",
+        "seconds": 27.683524599997327,
+        "tokens": 2034,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00563",
+      "doc": "AMD_2022_10K",
+      "question": "From FY21 to FY22, excluding Embedded, in which AMD reporting segment did sales proportionally increase the most?",
+      "gold_answer": "Data Center",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          47
+        ]
+      ],
+      "sources": [
+        [
+          "AMD_2022_10K",
+          4
+        ],
+        [
+          "AMD_2022_10K",
+          42
+        ],
+        [
+          "AMD_2022_10K",
+          47
+        ],
+        [
+          "AMD_2022_10K",
+          48
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "To determine which segment's sales proportionally increased the most from FY21 to FY22, we need to compare the percentage increase in net revenue for each segment.\n\nFrom the provided information:\n\n- Data Center segment: $6,043 million in 2022, $3,694 million in 2021, a 64% increase.\n- Client segment: $6,201 million in 2022, $6,887 million in 2021, a 10% decrease.\n- Gaming",
+        "seconds": 32.55506550008431,
+        "tokens": 2194,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00757",
+      "doc": "AMD_2022_10K",
+      "question": "Did AMD report customer concentration in FY22?",
+      "gold_answer": "Yes, one customer accounted for 16% of consolidated net revenue",
+      "gold_pages": [
+        [
+          "AMD_2022_10K",
+          11
+        ]
+      ],
+      "sources": [
+        [
+          "AMD_2022_10K",
+          4
+        ],
+        [
+          "AMD_2022_10K",
+          3
+        ],
+        [
+          "AMD_2022_10K",
+          68
+        ],
+        [
+          "AMD_2022_10K",
+          104
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "Based on the information provided in SOURCE [3], which is a table summarizing sales to major customers, AMD did report customer concentration in FY22. The table shows that customers A and B accounted for 16% and 14% of the Company's consolidated net revenue in 2022, respectively.",
+        "seconds": 27.396302399924025,
+        "tokens": 1987,
+        "exact": false,
+        "numeric_mentioned": true,
+        "abstained": false
+      }
+    },
+    {
+      "id": "financebench_id_00476",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "Which debt securities are registered to trade on a national securities exchange under American Express' name as of 2022?",
+      "gold_answer": "There are none",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          0
+        ]
+      ],
+      "sources": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          68
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          251
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          98
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          0
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about debt securities registered to trade on a national securities exchange under American Express' name as of 2022. The tables and descriptions focus on American Express' financial activities and subsidiaries, but do not specify which securities are registered for trading.",
+        "seconds": 24.88752970006317,
+        "tokens": 1757,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01028",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "What are the geographies that American Express primarily operates in as of 2022?",
+      "gold_answer": "United States, EMEA, APAC, and LACC",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          154
+        ]
+      ],
+      "sources": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          39
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          251
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          8
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          5
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not explicitly list geographies where American Express primarily operates. While the excerpts mention various locations and countries, they do not specifically identify geographies as primary operating areas.",
+        "seconds": 19.866450499976054,
+        "tokens": 1491,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00723",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "Does AMEX have an improving operating margin profile as of 2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",
+      "gold_answer": "Performance is not measured through operating margin",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          95
+        ]
+      ],
+      "sources": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          44
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          63
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          223
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          45
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific operating margin figures or detailed financial metrics that allow for a determination of whether American Express (AMEX) has an improving operating margin profile as of 2022. The text discusses various financial and operational aspects such as revenue growth, network volumes, and expenses but does not provide the necessary financial ratios or metrics to assess the operating margin trend.",
+        "seconds": 30.588054300053045,
+        "tokens": 2132,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00720",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold_answer": "Performance is not measured through gross margin",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          95
+        ]
+      ],
+      "sources": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          91
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          64
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          117
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          259
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\nThe provided excerpts do not contain specific information about gross margin or its change for American Express in FY2022. The documents focus on financial statements, internal control, regulatory capital requirements, and other financial metrics. There is no data available to determine the factors that drove the gross margin change.",
+        "seconds": 26.112796999979764,
+        "tokens": 1868,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01351",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "How much has the effective tax rate of American Express changed between FY2021 and FY2022?",
+      "gold_answer": "The effective tax rate for American Express has changed/dropped from 24.6% in FY 2021 to 21.6% in FY 2022.",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          43
+        ]
+      ],
+      "sources": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          145
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          149
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          147
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          98
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about the effective tax rate of American Express for FY2021 and FY2022. The excerpts provide details on income tax expense, tax credits, state and local income taxes, and other factors affecting the actual tax rate, but do not specify the effective tax rate itself.",
+        "seconds": 61.75716089992784,
+        "tokens": 1823,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01964",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "What was the largest liability in American Express's Balance Sheet in 2022?",
+      "gold_answer": "Customer deposits",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          97
+        ]
+      ],
+      "sources": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          138
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          151
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          63
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          125
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about the largest liability in American Express' Balance Sheet for 2022. The excerpts focus on financial assets, financial liabilities, credit concentrations, capital strategy, and long-term debt obligations, but do not list or quantify liabilities.",
+        "seconds": 25.602096300106496,
+        "tokens": 1914,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01981",
+      "doc": "AMERICANEXPRESS_2022_10K",
+      "question": "Was American Express able to retain card members during 2022?",
+      "gold_answer": "Yes",
+      "gold_pages": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          44
+        ]
+      ],
+      "sources": [
+        [
+          "AMERICANEXPRESS_2022_10K",
+          3
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          6
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          28
+        ],
+        [
+          "AMERICANEXPRESS_2022_10K",
+          187
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about American Express' retention of card members during 2022. The documents focus on the company's business model, operations, and financial strategies, but do not provide data on card member retention rates or trends.",
+        "seconds": 28.149505899986252,
+        "tokens": 2070,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00517",
+      "doc": "BOEING_2022_10K",
+      "question": "Are there any product categories / service categories that represent more than 20% of Boeing's revenue for FY2022?",
+      "gold_answer": "Yes. Boeing has product and service categories that represent more than 20% of Boeing's revenue for FY2022. These categories are Commercial Airplanes which comprises 39% of total revenue, Defence which comprises 35% of total revenue and Services which comprises 26% of total revenue.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          61
+        ]
+      ],
+      "sources": [
+        [
+          "BOEING_2022_10K",
+          61
+        ],
+        [
+          "BOEING_2022_10K",
+          54
+        ],
+        [
+          "BOEING_2022_10K",
+          40
+        ],
+        [
+          "BOEING_2022_10K",
+          82
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific revenue breakdowns by product or service categories for FY2022. Therefore, there is insufficient information to determine if any product or service category represents more than 20% of Boeing's revenue for FY2022.",
+        "seconds": 28.017314300173894,
+        "tokens": 2109,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01091",
+      "doc": "BOEING_2022_10K",
+      "question": "Has Boeing reported any materially important ongoing legal battles from FY2022?",
+      "gold_answer": "Yes. Multiple lawsuits have been filed against Boeing resulting from a 2018 Lion Air crash and a 2019 Ethiopian Airlines crash.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          112
+        ]
+      ],
+      "sources": [
+        [
+          "BOEING_2022_10K",
+          112
+        ],
+        [
+          "BOEING_2022_10K",
+          15
+        ],
+        [
+          "BOEING_2022_10K",
+          3
+        ],
+        [
+          "BOEING_2022_10K",
+          61
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about ongoing legal battles from FY2022. The documents discuss various legal actions and investigations related to the 737 MAX accidents and other matters, but they do not provide a list of all ongoing legal battles. Therefore, based on the given information, it is not possible to determine if Boeing has reported any materially important ongoing legal battles from FY2022.",
+        "seconds": 33.3421343001537,
+        "tokens": 2144,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00678",
+      "doc": "BOEING_2022_10K",
+      "question": "Does Boeing have an improving gross margin profile as of FY2022? If gross margin is not a useful metric for a company like this, then state that and explain why.",
+      "gold_answer": "Yes. Boeing has an improving gross margin profile as of FY2022. Gross profit improved from $3,017 million in FY2021 to $3,502 million in FY2022. Gross margin % improved from 4.8% in FY2021 to 5.3% in FY2022.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          54
+        ]
+      ],
+      "sources": [
+        [
+          "BOEING_2022_10K",
+          61
+        ],
+        [
+          "BOEING_2022_10K",
+          34
+        ],
+        [
+          "BOEING_2022_10K",
+          49
+        ],
+        [
+          "BOEING_2022_10K",
+          54
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific gross margin figures for Boeing's segments or programs. The information available focuses on losses, costs, and operational performance, but does not provide the necessary data to determine the gross margin profile as of FY2022.",
+        "seconds": 28.823163900058717,
+        "tokens": 2132,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_01290",
+      "doc": "BOEING_2022_10K",
+      "question": "Who are the primary customers of Boeing as of FY2022?",
+      "gold_answer": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          7
+        ],
+        [
+          "BOEING_2022_10K",
+          9
+        ],
+        [
+          "BOEING_2022_10K",
+          13
+        ]
+      ],
+      "sources": [
+        [
+          "BOEING_2022_10K",
+          99
+        ],
+        [
+          "BOEING_2022_10K",
+          2
+        ],
+        [
+          "BOEING_2022_10K",
+          117
+        ],
+        [
+          "BOEING_2022_10K",
+          61
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not explicitly mention the primary customers of Boeing as of FY2022. The documents cover financial data, organizational structure, and segment operations but do not provide specific customer information.",
+        "seconds": 26.87827320001088,
+        "tokens": 2094,
+        "exact": false,
+        "numeric_mentioned": false,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00464",
+      "doc": "BOEING_2022_10K",
+      "question": "Is Boeing's business subject to cyclicality?",
+      "gold_answer": "Yes, Boeing's business is subject to cyclicality due to its exposure to the airline industry which is a cyclical industry.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          7
+        ]
+      ],
+      "sources": [
+        [
+          "BOEING_2022_10K",
+          54
+        ],
+        [
+          "BOEING_2022_10K",
+          11
+        ],
+        [
+          "BOEING_2022_10K",
+          61
+        ],
+        [
+          "BOEING_2022_10K",
+          15
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not explicitly discuss the cyclicality of Boeing's business. While the documents mention various risks and uncertainties, including international sales, regulatory changes, and geopolitical risks, they do not provide information on the historical sales patterns or revenue fluctuations that would indicate cyclicality.",
+        "seconds": 27.03563449997455,
+        "tokens": 1986,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00494",
+      "doc": "BOEING_2022_10K",
+      "question": "What production rate changes is Boeing forecasting for FY2023?",
+      "gold_answer": "Boeing forecasts an increase in the production rates for the 737, 777X and 787 aircrafts in 2023.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          8
+        ]
+      ],
+      "sources": [
+        [
+          "BOEING_2022_10K",
+          61
+        ],
+        [
+          "BOEING_2022_10K",
+          36
+        ],
+        [
+          "BOEING_2022_10K",
+          8
+        ],
+        [
+          "BOEING_2022_10K",
+          54
+        ]
+      ],
+      "evidence_hit": true,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about production rate changes for FY2023 in the Commercial Airplanes segment or any other segment. The excerpts discuss revenues, operating losses, and some production issues but do not provide the production rate forecasts for FY2023.",
+        "seconds": 27.571591300191358,
+        "tokens": 2053,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    },
+    {
+      "id": "financebench_id_00585",
+      "doc": "BOEING_2022_10K",
+      "question": "How does Boeing's effective tax rate in FY2022 compare to FY2021?",
+      "gold_answer": "Effective tax rate in FY2022 was 0.62%, compared to  -14.76% in FY2021.",
+      "gold_pages": [
+        [
+          "BOEING_2022_10K",
+          54
+        ]
+      ],
+      "sources": [
+        [
+          "BOEING_2022_10K",
+          26
+        ],
+        [
+          "BOEING_2022_10K",
+          23
+        ],
+        [
+          "BOEING_2022_10K",
+          144
+        ],
+        [
+          "BOEING_2022_10K",
+          42
+        ]
+      ],
+      "evidence_hit": false,
+      "generation": {
+        "answer": "ABSTAIN\n\nThe provided excerpts do not contain specific information about Boeing's effective tax rate for FY2022 and FY2021. The excerpts focus on financial metrics such as loss from operations, revenues, and operating margins but do not provide the effective income tax rate figures needed to compare the two years.",
+        "seconds": 33.57229989999905,
+        "tokens": 2458,
+        "exact": false,
+        "numeric_mentioned": null,
+        "abstained": true
+      }
+    }
+  ]
+}

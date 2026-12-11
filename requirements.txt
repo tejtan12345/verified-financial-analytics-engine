@@ -1,0 +1,10 @@
+numpy
+requests
+PyMuPDF
+onnxruntime
+tokenizers
+faiss-cpu
+fastapi
+uvicorn
+streamlit
+httpx

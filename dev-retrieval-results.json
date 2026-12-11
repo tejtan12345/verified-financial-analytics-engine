@@ -1,0 +1,75 @@
+{
+  "scope": "tuned 17 numeric questions; known-document page BM25 retrieval, not upgraded query pipeline",
+  "n": 17,
+  "hit_at_10": 0.5294117647058824,
+  "rows": [
+    {
+      "id": "financebench_id_03029",
+      "hit_at_10": false
+    },
+    {
+      "id": "financebench_id_04672",
+      "hit_at_10": false
+    },
+    {
+      "id": "financebench_id_08286",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_03882",
+      "hit_at_10": false
+    },
+    {
+      "id": "financebench_id_05718",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_04417",
+      "hit_at_10": false
+    },
+    {
+      "id": "financebench_id_04660",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_07661",
+      "hit_at_10": false
+    },
+    {
+      "id": "financebench_id_10285",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_04209",
+      "hit_at_10": false
+    },
+    {
+      "id": "financebench_id_03471",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_03031",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_04171",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_04700",
+      "hit_at_10": false
+    },
+    {
+      "id": "financebench_id_03282",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_03531",
+      "hit_at_10": true
+    },
+    {
+      "id": "financebench_id_04980",
+      "hit_at_10": false
+    }
+  ]
+}

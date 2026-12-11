@@ -1,0 +1,351 @@
+{
+  "scope": "FinQA supplied document excerpt/table; model program planning and deterministic evaluation; sample, not official leaderboard",
+  "n": 12,
+  "strict_execution_correct": 0,
+  "normalized_numeric_correct": 1,
+  "answered": 5,
+  "facts": 668,
+  "median_seconds": 5.172865099972114,
+  "tokens": 8495,
+  "rows": [
+    {
+      "id": "DRE/2002/page_40.pdf-2",
+      "question": "what is the percent change in quarterly cash dividend for the period ended march 31 2002 to the period ended december 31 2002?",
+      "result": {
+        "status": "abstain",
+        "reason": "ungrounded operand 0.45",
+        "model": {
+          "expression": "(0.45 - 0.455)/0.455",
+          "tokens": 680,
+          "seconds": 5.877447499893606,
+          "raw": "{\"expression\": \"(0.45 - 0.455)/0.455\"}"
+        },
+        "total_seconds": 5.8871656998526305
+      },
+      "gold_answer": 1.11111,
+      "gold_program": "subtract(.455, .450), divide(#0, .450), multiply(#1, const_100)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "LMT/2005/page_40.pdf-1",
+      "question": "what percent of total commitments expire in less than 1 year?",
+      "result": {
+        "status": "calculated",
+        "value": 81.70254403131115,
+        "expression": "(2505 / 3066) * 100",
+        "evidence": [
+          {
+            "id": "r4c2",
+            "source": "table_4",
+            "label": "total commitments | commitment expiration by period less than 1 year ( a )",
+            "raw": "$ 2505",
+            "value": 2505.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "LMT/2005/page_40.pdf-1",
+            "page": null
+          },
+          {
+            "id": "r4c1",
+            "source": "table_4",
+            "label": "total commitments | commitment expiration by period total commitment",
+            "raw": "$ 3066",
+            "value": 3066.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "LMT/2005/page_40.pdf-1",
+            "page": null
+          }
+        ],
+        "model": {
+          "expression": "(2505 / 3066) * 100",
+          "tokens": 745,
+          "seconds": 5.18227620003745,
+          "raw": "{\n  \"expression\": \"(2505 / 3066) * 100\"\n}"
+        },
+        "total_seconds": 5.190489099826664
+      },
+      "gold_answer": 0.81703,
+      "gold_program": "divide(2505, 3066)",
+      "strict": false,
+      "normalized_numeric": true
+    },
+    {
+      "id": "ABMD/2009/page_56.pdf-2",
+      "question": "what portion of contractual obligations is expected to be paid within 12 months?",
+      "result": {
+        "status": "abstain",
+        "reason": "invalid syntax (<unknown>, line 1)",
+        "model": {
+          "expression": "($2313 + $2592 + $1518) / $10690",
+          "tokens": 723,
+          "seconds": 5.411860400112346,
+          "raw": "{\"expression\": \"($2313 + $2592 + $1518) / $10690\"}"
+        },
+        "total_seconds": 5.421043099835515
+      },
+      "gold_answer": 0.48842,
+      "gold_program": "divide(4619, 9457)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "HIG/2011/page_188.pdf-2",
+      "question": "in 2010 what was the percentage change in the deferred policy acquisition costs and present value of future profits",
+      "result": {
+        "status": "calculated",
+        "value": 0.015337423312883436,
+        "expression": "(2648 - 2608)/2608",
+        "evidence": [
+          {
+            "id": "r2c2",
+            "source": "table_2",
+            "label": "deferred costs | 2010",
+            "raw": "2648",
+            "value": 2648.0,
+            "percent": false,
+            "year": 2010,
+            "unit_multiplier": 1,
+            "doc": "HIG/2011/page_188.pdf-2",
+            "page": null
+          },
+          {
+            "id": "r2c1",
+            "source": "table_2",
+            "label": "deferred costs | 2011",
+            "raw": "2608",
+            "value": 2608.0,
+            "percent": false,
+            "year": 2011,
+            "unit_multiplier": 1,
+            "doc": "HIG/2011/page_188.pdf-2",
+            "page": null
+          }
+        ],
+        "model": {
+          "expression": "(2648 - 2608)/2608",
+          "tokens": 841,
+          "seconds": 5.508713599992916,
+          "raw": "{\"expression\": \"(2648 - 2608)/2608\"}"
+        },
+        "total_seconds": 5.517092699883506
+      },
+      "gold_answer": -0.07758,
+      "gold_program": "subtract(9857, 10686), divide(#0, 10686)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "ABMD/2004/page_26.pdf-1",
+      "question": "for the facility leases that have remaining terms through fiscal 2010 , assuming the annual rent is approximately that of 2003 , what is the remaining total obligation?",
+      "result": {
+        "status": "calculated",
+        "value": 4578.0,
+        "expression": "4578",
+        "evidence": [
+          {
+            "id": "r7c1",
+            "source": "table_7",
+            "label": "total future minimum lease payments | operating leases",
+            "raw": "$ 4578",
+            "value": 4578.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "ABMD/2004/page_26.pdf-1",
+            "page": null
+          }
+        ],
+        "model": {
+          "expression": "4578",
+          "tokens": 599,
+          "seconds": 3.2212134001310915,
+          "raw": "{\"expression\": \"4578\"}"
+        },
+        "total_seconds": 3.2308322999160737
+      },
+      "gold_answer": 4926000.0,
+      "gold_program": "subtract(2010, 2004), multiply(821000, #0)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "MRO/2017/page_111.pdf-2",
+      "question": "what was purchases of reserves in place in 2016?",
+      "result": {
+        "status": "calculated",
+        "value": 15.0,
+        "expression": "15",
+        "evidence": [
+          {
+            "id": "r3c1",
+            "source": "table_3",
+            "label": "purchases of reserves in place | 552",
+            "raw": "15",
+            "value": 15.0,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "MRO/2017/page_111.pdf-2",
+            "page": null
+          }
+        ],
+        "model": {
+          "expression": "15",
+          "tokens": 554,
+          "seconds": 2.751947700046003,
+          "raw": "{\"expression\": \"15\"}"
+        },
+        "total_seconds": 2.760013199876994
+      },
+      "gold_answer": -13.0,
+      "gold_program": "subtract(15, 28)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "UNP/2011/page_76.pdf-1",
+      "question": "assuming 2010 accrued casualty costs were completely repaired in the following year , ,what would the repairs and maintenance expense increase to for 2011 in millions?",
+      "result": {
+        "status": "abstain",
+        "reason": "ungrounded operand 2200.0",
+        "model": {
+          "expression": "2200",
+          "tokens": 602,
+          "seconds": 3.286464700009674,
+          "raw": "{\"expression\": \"2200\"}"
+        },
+        "total_seconds": 3.2952048999723047
+      },
+      "gold_answer": 2525.0,
+      "gold_program": "multiply(2.2, const_1000), add(325, #0)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "RE/2015/page_33.pdf-1",
+      "question": "what is the book to market ratio of the commercial mortgage-backed securities",
+      "result": {
+        "status": "calculated",
+        "value": 1.005285013212533,
+        "expression": "266.3 / 264.9",
+        "evidence": [
+          {
+            "id": "pre_7_4",
+            "source": "pre_7",
+            "label": "the company 2019s investment portfolio includes structured commercial mortgage-backed securities ( 201ccmbs 201d ) with a book value of $ 264.9 million and a market value of $ 266.3 million .",
+            "raw": "$ 266.3",
+            "value": 266.3,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "RE/2015/page_33.pdf-1",
+            "page": null
+          },
+          {
+            "id": "pre_7_3",
+            "source": "pre_7",
+            "label": "the company 2019s investment portfolio includes structured commercial mortgage-backed securities ( 201ccmbs 201d ) with a book value of $ 264.9 million and a market value of $ 266.3 million .",
+            "raw": "$ 264.9",
+            "value": 264.9,
+            "percent": false,
+            "year": null,
+            "unit_multiplier": 1,
+            "doc": "RE/2015/page_33.pdf-1",
+            "page": null
+          }
+        ],
+        "model": {
+          "expression": "266.3 / 264.9",
+          "tokens": 968,
+          "seconds": 6.3455690001137555,
+          "raw": "{\"expression\": \"266.3 / 264.9\"}"
+        },
+        "total_seconds": 6.356187300058082
+      },
+      "gold_answer": 0.99474,
+      "gold_program": "divide(264.9, 266.3)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "AMT/2008/page_32.pdf-2",
+      "question": "on february 13 , 2009 what was the market capitalization",
+      "result": {
+        "status": "abstain",
+        "reason": "model abstained",
+        "model": {
+          "expression": "ABSTAIN",
+          "tokens": 709,
+          "seconds": 4.106585600180551,
+          "raw": "{\n  \"expression\": \"ABSTAIN\"\n}"
+        },
+        "total_seconds": 4.116885999916121
+      },
+      "gold_answer": 13764217.57366,
+      "gold_program": "divide(397097677, 28.85)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "ABMD/2007/page_52.pdf-2",
+      "question": "how much of the total contractual commitments are current?",
+      "result": {
+        "status": "abstain",
+        "reason": "invalid syntax (<unknown>, line 1)",
+        "model": {
+          "expression": "($1960 + $3441 + $1652 + $616) / $14090",
+          "tokens": 567,
+          "seconds": 4.6504544001072645,
+          "raw": "{\"expression\": \"($1960 + $3441 + $1652 + $616) / $14090\"}"
+        },
+        "total_seconds": 4.661252000136301
+      },
+      "gold_answer": 0.59482,
+      "gold_program": "divide(8381, 14090)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "ALLE/2016/page_43.pdf-1",
+      "question": "considering the year 2015 , what was the lowest return for the investment?",
+      "result": {
+        "status": "abstain",
+        "reason": "unsupported syntax",
+        "model": {
+          "expression": "min(137.71, 119.22, 99.90)",
+          "tokens": 689,
+          "seconds": 5.147120000096038,
+          "raw": "{\"expression\": \"min(137.71, 119.22, 99.90)\"}"
+        },
+        "total_seconds": 5.155241100117564
+      },
+      "gold_answer": -0.1,
+      "gold_program": "subtract(99.90, 100)",
+      "strict": false,
+      "normalized_numeric": false
+    },
+    {
+      "id": "IPG/2015/page_37.pdf-3",
+      "question": "what is the cash flow statement effect of the change in cash used for working capital from 2013 to 2014?",
+      "result": {
+        "status": "abstain",
+        "reason": "ungrounded operand 131.1",
+        "model": {
+          "expression": "( -131.1 - ( -9.6 ) )",
+          "tokens": 818,
+          "seconds": 5.371704899938777,
+          "raw": "{\"expression\": \"( -131.1 - ( -9.6 ) )\"}"
+        },
+        "total_seconds": 5.3822013000026345
+      },
+      "gold_answer": -121.5,
+      "gold_program": "subtract(9.6, 131.1)",
+      "strict": false,
+      "normalized_numeric": false
+    }
+  ]
+}

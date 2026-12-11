@@ -1,0 +1,5742 @@
+{
+  "completed": 50,
+  "predictions": [
+    {
+      "id": "financebench_id_00005",
+      "question": "Does Corning have positive working capital based on FY2022 data? If working capital is not a useful or relevant metric for this company, then please state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "CORNING_2022_10K",
+            33
+          ],
+          [
+            "CORNING_2022_10K",
+            65
+          ],
+          [
+            "CORNING_2022_10K",
+            63
+          ],
+          [
+            "CORNING_2022_10K",
+            66
+          ],
+          [
+            "CORNING_2022_10K",
+            67
+          ],
+          [
+            "CORNING_2022_10K",
+            72
+          ],
+          [
+            "CORNING_2022_10K",
+            55
+          ],
+          [
+            "CORNING_2022_10K",
+            59
+          ],
+          [
+            "CORNING_2022_10K",
+            92
+          ],
+          [
+            "CORNING_2022_10K",
+            74
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "CORNING_2022_10K",
+          "metric": "working_capital_ratio",
+          "tokens": 608,
+          "company": "CORNING",
+          "fiscal_year": 2022,
+          "filing": "CORNING_2022_10K"
+        },
+        "document": "CORNING_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.12949275970459,
+        "first_retrieved": [
+          [
+            "CORNING_2022_10K",
+            33
+          ],
+          [
+            "CORNING_2022_10K",
+            65
+          ],
+          [
+            "CORNING_2022_10K",
+            29
+          ],
+          [
+            "CORNING_2022_10K",
+            72
+          ],
+          [
+            "CORNING_2022_10K",
+            62
+          ],
+          [
+            "CORNING_2022_10K",
+            7
+          ],
+          [
+            "CORNING_2022_10K",
+            67
+          ],
+          [
+            "CORNING_2022_10K",
+            59
+          ],
+          [
+            "CORNING_2022_10K",
+            55
+          ],
+          [
+            "CORNING_2022_10K",
+            19
+          ]
+        ],
+        "generation_tokens": 1888,
+        "timing_ms": {
+          "routing_ms": 8341.698,
+          "index_ms": 20800.191,
+          "retrieval_ms": 76.931,
+          "rerank_ms": 2523.701,
+          "extraction_ms": 0.003,
+          "generation_ms": 28991.055,
+          "total_ms": 60735.027
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00521",
+      "question": "What are major acquisitions that Ulta Beauty has done in FY2023 and FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            6
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            58
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            99
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            23
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            41
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            8
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            14
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            49
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            11
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "ULTABEAUTY_2023_10K",
+          "metric": "accounts_payable",
+          "tokens": 595,
+          "company": "ULTABEAUTY",
+          "fiscal_year": 2023,
+          "filing": "ULTABEAUTY_2023_10K"
+        },
+        "document": "ULTABEAUTY_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 1.987645149230957,
+        "first_retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            6
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            58
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            99
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            23
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            41
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            8
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            14
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            49
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            11
+          ]
+        ],
+        "generation_tokens": 1972,
+        "timing_ms": {
+          "routing_ms": 2968.536,
+          "index_ms": 13616.636,
+          "retrieval_ms": 18.696,
+          "rerank_ms": 2470.378,
+          "extraction_ms": 0.002,
+          "generation_ms": 17725.816,
+          "total_ms": 36800.598
+        }
+      }
+    },
+    {
+      "id": "financebench_id_02024",
+      "question": "As of FY 2021, how much did Verizon expect to pay for its retirees in 2024?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "VERIZON_2021_10K",
+            43
+          ],
+          [
+            "VERIZON_2021_10K",
+            93
+          ],
+          [
+            "VERIZON_2021_10K",
+            66
+          ],
+          [
+            "VERIZON_2021_10K",
+            88
+          ],
+          [
+            "VERIZON_2021_10K",
+            100
+          ],
+          [
+            "VERIZON_2021_10K",
+            94
+          ],
+          [
+            "VERIZON_2021_10K",
+            22
+          ],
+          [
+            "VERIZON_2021_10K",
+            16
+          ],
+          [
+            "VERIZON_2021_10K",
+            67
+          ],
+          [
+            "VERIZON_2021_10K",
+            44
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "VERIZON_2021_10K",
+          "metric": "total_assets",
+          "tokens": 595,
+          "company": "VERIZON",
+          "fiscal_year": 2021,
+          "filing": "VERIZON_2021_10K"
+        },
+        "document": "VERIZON_2021_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 6.158122539520264,
+        "first_retrieved": [
+          [
+            "VERIZON_2021_10K",
+            43
+          ],
+          [
+            "VERIZON_2021_10K",
+            93
+          ],
+          [
+            "VERIZON_2021_10K",
+            66
+          ],
+          [
+            "VERIZON_2021_10K",
+            88
+          ],
+          [
+            "VERIZON_2021_10K",
+            100
+          ],
+          [
+            "VERIZON_2021_10K",
+            94
+          ],
+          [
+            "VERIZON_2021_10K",
+            22
+          ],
+          [
+            "VERIZON_2021_10K",
+            16
+          ],
+          [
+            "VERIZON_2021_10K",
+            67
+          ],
+          [
+            "VERIZON_2021_10K",
+            44
+          ]
+        ],
+        "generation_tokens": 1906,
+        "timing_ms": {
+          "routing_ms": 2838.119,
+          "index_ms": 19934.884,
+          "retrieval_ms": 22.995,
+          "rerank_ms": 2266.023,
+          "extraction_ms": 0.003,
+          "generation_ms": 11819.203,
+          "total_ms": 36881.588
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00566",
+      "question": "Has Verizon increased its debt on balance sheet between 2022 and the 2021 fiscal period?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "VERIZON_2022_10K",
+            67
+          ],
+          [
+            "VERIZON_2022_10K",
+            55
+          ],
+          [
+            "VERIZON_2022_10K",
+            68
+          ],
+          [
+            "VERIZON_2022_10K",
+            76
+          ],
+          [
+            "VERIZON_2022_10K",
+            80
+          ],
+          [
+            "VERIZON_2022_10K",
+            40
+          ],
+          [
+            "VERIZON_2022_10K",
+            88
+          ],
+          [
+            "VERIZON_2022_10K",
+            24
+          ],
+          [
+            "VERIZON_2022_10K",
+            112
+          ],
+          [
+            "VERIZON_2022_10K",
+            48
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "VERIZON_2022_10K",
+          "metric": "net_income",
+          "tokens": 591,
+          "company": "VERIZON",
+          "fiscal_year": 2022,
+          "filing": "VERIZON_2022_10K"
+        },
+        "document": "VERIZON_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.140829086303711,
+        "first_retrieved": [
+          [
+            "VERIZON_2022_10K",
+            39
+          ],
+          [
+            "VERIZON_2022_10K",
+            67
+          ],
+          [
+            "VERIZON_2022_10K",
+            76
+          ],
+          [
+            "VERIZON_2022_10K",
+            40
+          ],
+          [
+            "VERIZON_2022_10K",
+            112
+          ],
+          [
+            "VERIZON_2022_10K",
+            24
+          ],
+          [
+            "VERIZON_2022_10K",
+            48
+          ],
+          [
+            "VERIZON_2022_10K",
+            17
+          ],
+          [
+            "VERIZON_2022_10K",
+            57
+          ],
+          [
+            "VERIZON_2022_10K",
+            104
+          ]
+        ],
+        "generation_tokens": 1984,
+        "timing_ms": {
+          "routing_ms": 2528.078,
+          "index_ms": 19947.379,
+          "retrieval_ms": 24.028,
+          "rerank_ms": 2437.893,
+          "extraction_ms": 0.003,
+          "generation_ms": 28849.817,
+          "total_ms": 53787.572
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01911",
+      "question": "What was MGM's interest coverage ratio using FY2022 Adjusted EBIT as the numerator and annual Interest Expense as the denominator?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            13
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            6
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            8
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            1
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            14
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            3
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            2
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            11
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            0
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            5
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "MGMRESORTS_2022Q4_EARNINGS",
+          "metric": "operating_cashflow",
+          "tokens": 600,
+          "company": "MGMRESORTS",
+          "fiscal_year": 2022,
+          "filing": "MGMRESORTS_2022Q4_EARNINGS"
+        },
+        "document": "MGMRESORTS_2022Q4_EARNINGS",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.039330244064331,
+        "first_retrieved": [
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            13
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            6
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            8
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            1
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            14
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            3
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            2
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            11
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            0
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            5
+          ]
+        ],
+        "generation_tokens": 2163,
+        "timing_ms": {
+          "routing_ms": 2903.673,
+          "index_ms": 2036.594,
+          "retrieval_ms": 14.896,
+          "rerank_ms": 2470.311,
+          "extraction_ms": 0.003,
+          "generation_ms": 13445.466,
+          "total_ms": 20871.294
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01484",
+      "question": "How did JnJ's US sales growth compare to international sales growth in FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            32
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            29
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            28
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            80
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            35
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            86
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            67
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            107
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            43
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "JOHNSON_JOHNSON_2022_10K",
+          "metric": "net_income",
+          "tokens": 596,
+          "company": "JOHNSON_JOHNSON",
+          "fiscal_year": 2022,
+          "filing": "JOHNSON_JOHNSON_2022_10K"
+        },
+        "document": "JOHNSON_JOHNSON_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 4.294325351715088,
+        "first_retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            32
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            29
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            28
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            80
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            35
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            86
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            67
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            107
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            43
+          ]
+        ],
+        "generation_tokens": 2377,
+        "timing_ms": {
+          "routing_ms": 2999.118,
+          "index_ms": 21801.83,
+          "retrieval_ms": 23.213,
+          "rerank_ms": 2850.673,
+          "extraction_ms": 0.003,
+          "generation_ms": 20670.323,
+          "total_ms": 48345.503
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01163",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Nike in FY2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "NIKE_2023_10K",
+            92
+          ],
+          [
+            "NIKE_2023_10K",
+            48
+          ],
+          [
+            "NIKE_2023_10K",
+            61
+          ],
+          [
+            "NIKE_2023_10K",
+            47
+          ],
+          [
+            "NIKE_2023_10K",
+            81
+          ],
+          [
+            "NIKE_2023_10K",
+            91
+          ],
+          [
+            "NIKE_2023_10K",
+            71
+          ],
+          [
+            "NIKE_2023_10K",
+            85
+          ],
+          [
+            "NIKE_2023_10K",
+            82
+          ],
+          [
+            "NIKE_2023_10K",
+            59
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "NIKE_2023_10K",
+          "metric": "net_income",
+          "tokens": 597,
+          "company": "NIKE",
+          "fiscal_year": 2023,
+          "filing": "NIKE_2023_10K"
+        },
+        "document": "NIKE_2023_10K",
+        "expected_tool": "cashflow_compare",
+        "top_rerank_score": 2.7614386081695557,
+        "first_retrieved": [
+          [
+            "NIKE_2023_10K",
+            92
+          ],
+          [
+            "NIKE_2023_10K",
+            48
+          ],
+          [
+            "NIKE_2023_10K",
+            61
+          ],
+          [
+            "NIKE_2023_10K",
+            47
+          ],
+          [
+            "NIKE_2023_10K",
+            13
+          ],
+          [
+            "NIKE_2023_10K",
+            20
+          ],
+          [
+            "NIKE_2023_10K",
+            91
+          ],
+          [
+            "NIKE_2023_10K",
+            68
+          ],
+          [
+            "NIKE_2023_10K",
+            81
+          ],
+          [
+            "NIKE_2023_10K",
+            49
+          ]
+        ],
+        "timing_ms": {
+          "routing_ms": 2729.892,
+          "index_ms": 25949.127,
+          "retrieval_ms": 39.018,
+          "rerank_ms": 3553.603,
+          "extraction_ms": 0.014,
+          "generation_ms": 0.0,
+          "total_ms": 32272.155
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00394",
+      "question": "In 2022 Q2, which of JPM's business segments had the highest net income?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "JPMORGAN_2022Q2_10Q",
+            2
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            4
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            87
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            177
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            162
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            20
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            176
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            32
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            36
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            178
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "JPMORGAN_2022Q2_10Q",
+          "metric": "net_income",
+          "tokens": 592,
+          "company": "JPMORGAN",
+          "fiscal_year": 2022,
+          "filing": "JPMORGAN_2022Q2_10Q"
+        },
+        "document": "JPMORGAN_2022Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 1.3833651542663574,
+        "first_retrieved": [
+          [
+            "JPMORGAN_2022Q2_10Q",
+            4
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            176
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            177
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            36
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            21
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            32
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            20
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            26
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            7
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            165
+          ]
+        ],
+        "generation_tokens": 2556,
+        "timing_ms": {
+          "routing_ms": 2807.476,
+          "index_ms": 38835.494,
+          "retrieval_ms": 36.056,
+          "rerank_ms": 2410.259,
+          "extraction_ms": 0.003,
+          "generation_ms": 33708.041,
+          "total_ms": 77798.016
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00288",
+      "question": "Was there any drop in Cash & Cash equivalents between FY 2023 and Q2 of FY2024?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            6
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            7
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            5
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            2
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            8
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            1
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            0
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            3
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            9
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            10
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2023Q1_EARNINGS",
+          "metric": "net_income",
+          "tokens": 594,
+          "company": "PEPSICO",
+          "fiscal_year": 2023,
+          "filing": "PEPSICO_2023Q1_EARNINGS"
+        },
+        "document": "PEPSICO_2023Q1_EARNINGS",
+        "expected_tool": "rag",
+        "top_rerank_score": -0.5326911807060242,
+        "first_retrieved": [
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            6
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            7
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            5
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            2
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            8
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            1
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            0
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            3
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            9
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            10
+          ]
+        ],
+        "generation_tokens": 1890,
+        "timing_ms": {
+          "routing_ms": 2616.945,
+          "index_ms": 1692.536,
+          "retrieval_ms": 15.592,
+          "rerank_ms": 2581.27,
+          "extraction_ms": 0.003,
+          "generation_ms": 20416.5,
+          "total_ms": 27326.992
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00882",
+      "question": "As of May 26, 2023, what is the total amount Pepsico may borrow under its unsecured revolving credit agreements?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            1
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            80
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            4
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            101
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            8
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            84
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            103
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            2
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            159
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            104
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2023_8K_dated-2023-05-30",
+          "metric": "total_assets",
+          "tokens": 612,
+          "company": "PEPSICO",
+          "fiscal_year": 2023,
+          "filing": "PEPSICO_2023_8K_dated-2023-05-30"
+        },
+        "document": "PEPSICO_2023_8K_dated-2023-05-30",
+        "expected_tool": "rag",
+        "top_rerank_score": 7.419712543487549,
+        "first_retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            1
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            80
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            4
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            101
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            8
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            84
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            103
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            2
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            159
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            104
+          ]
+        ],
+        "generation_tokens": 2174,
+        "timing_ms": {
+          "routing_ms": 3400.914,
+          "index_ms": 24960.343,
+          "retrieval_ms": 25.075,
+          "rerank_ms": 2455.826,
+          "extraction_ms": 0.003,
+          "generation_ms": 14070.245,
+          "total_ms": 44914.337
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01328",
+      "question": "What is the quantity of restructuring costs directly outlined in Pepsico's income statements for FY2022? If restructuring costs are not explicitly outlined then state 0.",
+      "result": {
+        "answer": "0\n\n[1] outlines restructuring and impairment charges for FY2022, FY2021, and FY2020, but does not explicitly list restructuring costs for FY2022.",
+        "status": "cited_unverified",
+        "retrieved": [
+          [
+            "PEPSICO_2022_10K",
+            77
+          ],
+          [
+            "PEPSICO_2022_10K",
+            78
+          ],
+          [
+            "PEPSICO_2022_10K",
+            41
+          ],
+          [
+            "PEPSICO_2022_10K",
+            63
+          ],
+          [
+            "PEPSICO_2022_10K",
+            48
+          ],
+          [
+            "PEPSICO_2022_10K",
+            106
+          ],
+          [
+            "PEPSICO_2022_10K",
+            45
+          ],
+          [
+            "PEPSICO_2022_10K",
+            49
+          ],
+          [
+            "PEPSICO_2022_10K",
+            51
+          ],
+          [
+            "PEPSICO_2022_10K",
+            75
+          ]
+        ],
+        "attempts": 1,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2022_10K",
+          "metric": "net_income",
+          "tokens": 602,
+          "company": "PEPSICO",
+          "fiscal_year": 2022,
+          "filing": "PEPSICO_2022_10K"
+        },
+        "document": "PEPSICO_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 3.1696343421936035,
+        "first_retrieved": [
+          [
+            "PEPSICO_2022_10K",
+            77
+          ],
+          [
+            "PEPSICO_2022_10K",
+            78
+          ],
+          [
+            "PEPSICO_2022_10K",
+            41
+          ],
+          [
+            "PEPSICO_2022_10K",
+            63
+          ],
+          [
+            "PEPSICO_2022_10K",
+            48
+          ],
+          [
+            "PEPSICO_2022_10K",
+            106
+          ],
+          [
+            "PEPSICO_2022_10K",
+            45
+          ],
+          [
+            "PEPSICO_2022_10K",
+            49
+          ],
+          [
+            "PEPSICO_2022_10K",
+            51
+          ],
+          [
+            "PEPSICO_2022_10K",
+            75
+          ]
+        ],
+        "generation_tokens": 932,
+        "timing_ms": {
+          "routing_ms": 2420.946,
+          "index_ms": 55990.359,
+          "retrieval_ms": 28.683,
+          "rerank_ms": 1288.837,
+          "extraction_ms": 0.001,
+          "generation_ms": 12628.746,
+          "total_ms": 72358.036
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00859",
+      "question": "Among all of the derivative instruments that Verizon used to manage the exposure to fluctuations of foreign currencies exchange rates or interest rates, which one had the highest notional value in FY 2021?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "VERIZON_2021_10K",
+            84
+          ],
+          [
+            "VERIZON_2021_10K",
+            62
+          ],
+          [
+            "VERIZON_2021_10K",
+            45
+          ],
+          [
+            "VERIZON_2021_10K",
+            86
+          ],
+          [
+            "VERIZON_2021_10K",
+            46
+          ],
+          [
+            "VERIZON_2021_10K",
+            85
+          ],
+          [
+            "VERIZON_2021_10K",
+            83
+          ],
+          [
+            "VERIZON_2021_10K",
+            92
+          ],
+          [
+            "VERIZON_2021_10K",
+            61
+          ],
+          [
+            "VERIZON_2021_10K",
+            37
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "VERIZON_2021_10K",
+          "metric": "total_assets",
+          "tokens": 609,
+          "company": "VERIZON",
+          "fiscal_year": 2021,
+          "filing": "VERIZON_2021_10K"
+        },
+        "document": "VERIZON_2021_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 4.347812175750732,
+        "first_retrieved": [
+          [
+            "VERIZON_2021_10K",
+            84
+          ],
+          [
+            "VERIZON_2021_10K",
+            62
+          ],
+          [
+            "VERIZON_2021_10K",
+            45
+          ],
+          [
+            "VERIZON_2021_10K",
+            86
+          ],
+          [
+            "VERIZON_2021_10K",
+            46
+          ],
+          [
+            "VERIZON_2021_10K",
+            85
+          ],
+          [
+            "VERIZON_2021_10K",
+            83
+          ],
+          [
+            "VERIZON_2021_10K",
+            92
+          ],
+          [
+            "VERIZON_2021_10K",
+            61
+          ],
+          [
+            "VERIZON_2021_10K",
+            37
+          ]
+        ],
+        "generation_tokens": 1916,
+        "timing_ms": {
+          "routing_ms": 2906.499,
+          "index_ms": 0.002,
+          "retrieval_ms": 45.222,
+          "rerank_ms": 2729.683,
+          "extraction_ms": 0.003,
+          "generation_ms": 11891.046,
+          "total_ms": 17572.827
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01009",
+      "question": "What are the geographies that Pepsico primarily operates in as of FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PEPSICO_2022_10K",
+            8
+          ],
+          [
+            "PEPSICO_2022_10K",
+            14
+          ],
+          [
+            "PEPSICO_2022_10K",
+            99
+          ],
+          [
+            "PEPSICO_2022_10K",
+            5
+          ],
+          [
+            "PEPSICO_2022_10K",
+            4
+          ],
+          [
+            "PEPSICO_2022_10K",
+            490
+          ],
+          [
+            "PEPSICO_2022_10K",
+            3
+          ],
+          [
+            "PEPSICO_2022_10K",
+            44
+          ],
+          [
+            "PEPSICO_2022_10K",
+            113
+          ],
+          [
+            "PEPSICO_2022_10K",
+            216
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2022_10K",
+          "metric": "operating_cashflow",
+          "tokens": 590,
+          "company": "PEPSICO",
+          "fiscal_year": 2022,
+          "filing": "PEPSICO_2022_10K"
+        },
+        "document": "PEPSICO_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 3.6319892406463623,
+        "first_retrieved": [
+          [
+            "PEPSICO_2022_10K",
+            8
+          ],
+          [
+            "PEPSICO_2022_10K",
+            14
+          ],
+          [
+            "PEPSICO_2022_10K",
+            99
+          ],
+          [
+            "PEPSICO_2022_10K",
+            5
+          ],
+          [
+            "PEPSICO_2022_10K",
+            4
+          ],
+          [
+            "PEPSICO_2022_10K",
+            490
+          ],
+          [
+            "PEPSICO_2022_10K",
+            3
+          ],
+          [
+            "PEPSICO_2022_10K",
+            44
+          ],
+          [
+            "PEPSICO_2022_10K",
+            113
+          ],
+          [
+            "PEPSICO_2022_10K",
+            216
+          ]
+        ],
+        "generation_tokens": 2038,
+        "timing_ms": {
+          "routing_ms": 2634.242,
+          "index_ms": 0.002,
+          "retrieval_ms": 47.239,
+          "rerank_ms": 2376.322,
+          "extraction_ms": 0.003,
+          "generation_ms": 20243.213,
+          "total_ms": 25301.44
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01077",
+      "question": "What are major acquisitions that Best Buy has done in FY2023, FY2022 and FY2021?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "BESTBUY_2023_10K",
+            43
+          ],
+          [
+            "BESTBUY_2023_10K",
+            5
+          ],
+          [
+            "BESTBUY_2023_10K",
+            68
+          ],
+          [
+            "BESTBUY_2023_10K",
+            22
+          ],
+          [
+            "BESTBUY_2023_10K",
+            4
+          ],
+          [
+            "BESTBUY_2023_10K",
+            3
+          ],
+          [
+            "BESTBUY_2023_10K",
+            28
+          ],
+          [
+            "BESTBUY_2023_10K",
+            65
+          ],
+          [
+            "BESTBUY_2023_10K",
+            7
+          ],
+          [
+            "BESTBUY_2023_10K",
+            50
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "BESTBUY_2023_10K",
+          "metric": "accounts_payable",
+          "tokens": 597,
+          "company": "BESTBUY",
+          "fiscal_year": 2023,
+          "filing": "BESTBUY_2023_10K"
+        },
+        "document": "BESTBUY_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 0.9125213623046875,
+        "first_retrieved": [
+          [
+            "BESTBUY_2023_10K",
+            43
+          ],
+          [
+            "BESTBUY_2023_10K",
+            5
+          ],
+          [
+            "BESTBUY_2023_10K",
+            68
+          ],
+          [
+            "BESTBUY_2023_10K",
+            22
+          ],
+          [
+            "BESTBUY_2023_10K",
+            4
+          ],
+          [
+            "BESTBUY_2023_10K",
+            3
+          ],
+          [
+            "BESTBUY_2023_10K",
+            28
+          ],
+          [
+            "BESTBUY_2023_10K",
+            65
+          ],
+          [
+            "BESTBUY_2023_10K",
+            7
+          ],
+          [
+            "BESTBUY_2023_10K",
+            50
+          ]
+        ],
+        "generation_tokens": 1830,
+        "timing_ms": {
+          "routing_ms": 2685.215,
+          "index_ms": 12792.595,
+          "retrieval_ms": 18.215,
+          "rerank_ms": 2577.093,
+          "extraction_ms": 0.004,
+          "generation_ms": 18210.504,
+          "total_ms": 36285.35
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01930",
+      "question": "How much was the Real change in Sales for AMCOR in FY 2023 vs FY 2022, if we exclude the impact of FX movement, passthrough costs and one-off items?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "AMCOR_2023_10K",
+            32
+          ],
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            45
+          ],
+          [
+            "AMCOR_2023_10K",
+            92
+          ],
+          [
+            "AMCOR_2023_10K",
+            100
+          ],
+          [
+            "AMCOR_2023_10K",
+            29
+          ],
+          [
+            "AMCOR_2023_10K",
+            39
+          ],
+          [
+            "AMCOR_2023_10K",
+            78
+          ],
+          [
+            "AMCOR_2023_10K",
+            101
+          ],
+          [
+            "AMCOR_2023_10K",
+            116
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "AMCOR_2023_10K",
+          "metric": "net_income",
+          "tokens": 609,
+          "company": "AMCOR",
+          "fiscal_year": 2023,
+          "filing": "AMCOR_2023_10K"
+        },
+        "document": "AMCOR_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.123721599578857,
+        "first_retrieved": [
+          [
+            "AMCOR_2023_10K",
+            32
+          ],
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            45
+          ],
+          [
+            "AMCOR_2023_10K",
+            92
+          ],
+          [
+            "AMCOR_2023_10K",
+            100
+          ],
+          [
+            "AMCOR_2023_10K",
+            29
+          ],
+          [
+            "AMCOR_2023_10K",
+            39
+          ],
+          [
+            "AMCOR_2023_10K",
+            78
+          ],
+          [
+            "AMCOR_2023_10K",
+            101
+          ],
+          [
+            "AMCOR_2023_10K",
+            116
+          ]
+        ],
+        "generation_tokens": 2210,
+        "timing_ms": {
+          "routing_ms": 2558.411,
+          "index_ms": 21711.058,
+          "retrieval_ms": 30.784,
+          "rerank_ms": 2478.722,
+          "extraction_ms": 0.003,
+          "generation_ms": 21085.391,
+          "total_ms": 47864.955
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01275",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Best Buy in FY2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "BESTBUY_2023_10K",
+            28
+          ],
+          [
+            "BESTBUY_2023_10K",
+            41
+          ],
+          [
+            "BESTBUY_2023_10K",
+            43
+          ],
+          [
+            "BESTBUY_2023_10K",
+            35
+          ],
+          [
+            "BESTBUY_2023_10K",
+            45
+          ],
+          [
+            "BESTBUY_2023_10K",
+            29
+          ],
+          [
+            "BESTBUY_2023_10K",
+            17
+          ],
+          [
+            "BESTBUY_2023_10K",
+            36
+          ],
+          [
+            "BESTBUY_2023_10K",
+            31
+          ],
+          [
+            "BESTBUY_2023_10K",
+            46
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "BESTBUY_2023_10K",
+          "metric": "net_income",
+          "tokens": 598,
+          "company": "BESTBUY",
+          "fiscal_year": 2023,
+          "filing": "BESTBUY_2023_10K"
+        },
+        "document": "BESTBUY_2023_10K",
+        "expected_tool": "cashflow_compare",
+        "top_rerank_score": 1.8660764694213867,
+        "first_retrieved": [
+          [
+            "BESTBUY_2023_10K",
+            28
+          ],
+          [
+            "BESTBUY_2023_10K",
+            41
+          ],
+          [
+            "BESTBUY_2023_10K",
+            43
+          ],
+          [
+            "BESTBUY_2023_10K",
+            22
+          ],
+          [
+            "BESTBUY_2023_10K",
+            17
+          ],
+          [
+            "BESTBUY_2023_10K",
+            31
+          ],
+          [
+            "BESTBUY_2023_10K",
+            35
+          ],
+          [
+            "BESTBUY_2023_10K",
+            29
+          ],
+          [
+            "BESTBUY_2023_10K",
+            36
+          ],
+          [
+            "BESTBUY_2023_10K",
+            7
+          ]
+        ],
+        "timing_ms": {
+          "routing_ms": 2387.545,
+          "index_ms": 0.003,
+          "retrieval_ms": 27.9,
+          "rerank_ms": 2505.642,
+          "extraction_ms": 0.009,
+          "generation_ms": 0.0,
+          "total_ms": 4926.213
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01936",
+      "question": "What is the nature & purpose of AMCOR's restructuring liability as oF Q2 of FY2023 close?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "AMCOR_2023Q2_10Q",
+            9
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            14
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            31
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            25
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            30
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            36
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            41
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            27
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            39
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            11
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "AMCOR_2023Q2_10Q",
+          "metric": "net_income",
+          "tokens": 594,
+          "company": "AMCOR",
+          "fiscal_year": 2023,
+          "filing": "AMCOR_2023Q2_10Q"
+        },
+        "document": "AMCOR_2023Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 1.1687692403793335,
+        "first_retrieved": [
+          [
+            "AMCOR_2023Q2_10Q",
+            9
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            14
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            31
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            25
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            30
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            36
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            41
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            27
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            39
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            11
+          ]
+        ],
+        "generation_tokens": 1968,
+        "timing_ms": {
+          "routing_ms": 2448.166,
+          "index_ms": 5902.232,
+          "retrieval_ms": 28.061,
+          "rerank_ms": 2425.416,
+          "extraction_ms": 0.004,
+          "generation_ms": 18820.665,
+          "total_ms": 29633.658
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00684",
+      "question": "Does AMCOR have an improving gross margin profile as of FY2023? If gross margin is not a useful metric for a company like this, then state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            32
+          ],
+          [
+            "AMCOR_2023_10K",
+            57
+          ],
+          [
+            "AMCOR_2023_10K",
+            99
+          ],
+          [
+            "AMCOR_2023_10K",
+            49
+          ],
+          [
+            "AMCOR_2023_10K",
+            34
+          ],
+          [
+            "AMCOR_2023_10K",
+            37
+          ],
+          [
+            "AMCOR_2023_10K",
+            47
+          ],
+          [
+            "AMCOR_2023_10K",
+            56
+          ],
+          [
+            "AMCOR_2023_10K",
+            55
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "AMCOR_2023_10K",
+          "metric": "net_income",
+          "tokens": 605,
+          "company": "AMCOR",
+          "fiscal_year": 2023,
+          "filing": "AMCOR_2023_10K"
+        },
+        "document": "AMCOR_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 0.5733404755592346,
+        "first_retrieved": [
+          [
+            "AMCOR_2023_10K",
+            59
+          ],
+          [
+            "AMCOR_2023_10K",
+            32
+          ],
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            13
+          ],
+          [
+            "AMCOR_2023_10K",
+            49
+          ],
+          [
+            "AMCOR_2023_10K",
+            5
+          ],
+          [
+            "AMCOR_2023_10K",
+            34
+          ],
+          [
+            "AMCOR_2023_10K",
+            71
+          ],
+          [
+            "AMCOR_2023_10K",
+            37
+          ],
+          [
+            "AMCOR_2023_10K",
+            99
+          ]
+        ],
+        "generation_tokens": 2051,
+        "timing_ms": {
+          "routing_ms": 2587.438,
+          "index_ms": 0.002,
+          "retrieval_ms": 43.665,
+          "rerank_ms": 2517.469,
+          "extraction_ms": 0.004,
+          "generation_ms": 28021.806,
+          "total_ms": 33174.813
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00605",
+      "question": "What percent of Ulta Beauty's total spend on stock repurchases for FY 2023 occurred in Q4 of FY2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            31
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            32
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            53
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            57
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            42
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            77
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            74
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            71
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            49
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "ULTABEAUTY_2023_10K",
+          "metric": "total_assets",
+          "tokens": 602,
+          "company": "ULTABEAUTY",
+          "fiscal_year": 2023,
+          "filing": "ULTABEAUTY_2023_10K"
+        },
+        "document": "ULTABEAUTY_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.711181402206421,
+        "first_retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            31
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            32
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            53
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            57
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            42
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            77
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            74
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            71
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            49
+          ]
+        ],
+        "generation_tokens": 2065,
+        "timing_ms": {
+          "routing_ms": 2792.916,
+          "index_ms": 0.05,
+          "retrieval_ms": 41.42,
+          "rerank_ms": 2542.852,
+          "extraction_ms": 0.003,
+          "generation_ms": 16431.486,
+          "total_ms": 21809.537
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01346",
+      "question": "How much has the effective tax rate of Corning changed between FY2021 and FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "CORNING_2022_10K",
+            31
+          ],
+          [
+            "CORNING_2022_10K",
+            76
+          ],
+          [
+            "CORNING_2022_10K",
+            25
+          ],
+          [
+            "CORNING_2022_10K",
+            23
+          ],
+          [
+            "CORNING_2022_10K",
+            78
+          ],
+          [
+            "CORNING_2022_10K",
+            101
+          ],
+          [
+            "CORNING_2022_10K",
+            77
+          ],
+          [
+            "CORNING_2022_10K",
+            95
+          ],
+          [
+            "CORNING_2022_10K",
+            60
+          ],
+          [
+            "CORNING_2022_10K",
+            72
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "CORNING_2022_10K",
+          "metric": "net_income",
+          "tokens": 590,
+          "company": "CORNING",
+          "fiscal_year": 2022,
+          "filing": "CORNING_2022_10K"
+        },
+        "document": "CORNING_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.362404823303223,
+        "first_retrieved": [
+          [
+            "CORNING_2022_10K",
+            31
+          ],
+          [
+            "CORNING_2022_10K",
+            76
+          ],
+          [
+            "CORNING_2022_10K",
+            78
+          ],
+          [
+            "CORNING_2022_10K",
+            23
+          ],
+          [
+            "CORNING_2022_10K",
+            25
+          ],
+          [
+            "CORNING_2022_10K",
+            77
+          ],
+          [
+            "CORNING_2022_10K",
+            101
+          ],
+          [
+            "CORNING_2022_10K",
+            95
+          ],
+          [
+            "CORNING_2022_10K",
+            72
+          ],
+          [
+            "CORNING_2022_10K",
+            37
+          ]
+        ],
+        "generation_tokens": 1800,
+        "timing_ms": {
+          "routing_ms": 2377.943,
+          "index_ms": 0.002,
+          "retrieval_ms": 50.086,
+          "rerank_ms": 2687.715,
+          "extraction_ms": 0.003,
+          "generation_ms": 202252.926,
+          "total_ms": 207369.573
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00711",
+      "question": "Roughly how many times has JnJ sold its inventory in FY2022? Calculate inventory turnover ratio for FY2022; if conventional inventory management is not meaningful for the company then state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            112
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            77
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            52
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            114
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            107
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            12
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            37
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            39
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            44
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "JOHNSON_JOHNSON_2022_10K",
+          "metric": "inventories",
+          "tokens": 621,
+          "company": "JOHNSON_JOHNSON",
+          "fiscal_year": 2022,
+          "filing": "JOHNSON_JOHNSON_2022_10K"
+        },
+        "document": "JOHNSON_JOHNSON_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": -3.775604486465454,
+        "first_retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            112
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            77
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            52
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            114
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            107
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            12
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            37
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            39
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            44
+          ]
+        ],
+        "timing_ms": {
+          "routing_ms": 3648.263,
+          "index_ms": 0.013,
+          "retrieval_ms": 109.69,
+          "rerank_ms": 3188.775,
+          "extraction_ms": 0.004,
+          "generation_ms": 0.0,
+          "total_ms": 6949.369
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00724",
+      "question": "For Pfizer, which geographic region had the biggest drop in Q22023 year over year revenues (on a percentage basis)?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            44
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            46
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            41
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            45
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            48
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            49
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            38
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            39
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            7
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "Pfizer_2023Q2_10Q",
+          "metric": "operating_cashflow",
+          "tokens": 599,
+          "company": "Pfizer",
+          "fiscal_year": 2023,
+          "filing": "Pfizer_2023Q2_10Q"
+        },
+        "document": "Pfizer_2023Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 1.3877218961715698,
+        "first_retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            46
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            44
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            48
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            45
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            41
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            39
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            49
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            3
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            55
+          ]
+        ],
+        "generation_tokens": 2046,
+        "timing_ms": {
+          "routing_ms": 3243.685,
+          "index_ms": 17648.056,
+          "retrieval_ms": 39.055,
+          "rerank_ms": 3720.003,
+          "extraction_ms": 0.003,
+          "generation_ms": 28836.493,
+          "total_ms": 53488.61
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00685",
+      "question": "Are Best Buy's gross margins historically consistent (not fluctuating more than roughly 2% each year)? If gross margins are not a relevant metric for a company like this, then please state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "BESTBUY_2023_10K",
+            25
+          ],
+          [
+            "BESTBUY_2023_10K",
+            26
+          ],
+          [
+            "BESTBUY_2023_10K",
+            32
+          ],
+          [
+            "BESTBUY_2023_10K",
+            31
+          ],
+          [
+            "BESTBUY_2023_10K",
+            35
+          ],
+          [
+            "BESTBUY_2023_10K",
+            43
+          ],
+          [
+            "BESTBUY_2023_10K",
+            24
+          ],
+          [
+            "BESTBUY_2023_10K",
+            22
+          ],
+          [
+            "BESTBUY_2023_10K",
+            50
+          ],
+          [
+            "BESTBUY_2023_10K",
+            17
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "BESTBUY_2023_10K",
+          "metric": "net_income",
+          "tokens": 610,
+          "company": "BESTBUY",
+          "fiscal_year": 2023,
+          "filing": "BESTBUY_2023_10K"
+        },
+        "document": "BESTBUY_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": -0.30502763390541077,
+        "first_retrieved": [
+          [
+            "BESTBUY_2023_10K",
+            25
+          ],
+          [
+            "BESTBUY_2023_10K",
+            31
+          ],
+          [
+            "BESTBUY_2023_10K",
+            49
+          ],
+          [
+            "BESTBUY_2023_10K",
+            32
+          ],
+          [
+            "BESTBUY_2023_10K",
+            26
+          ],
+          [
+            "BESTBUY_2023_10K",
+            35
+          ],
+          [
+            "BESTBUY_2023_10K",
+            43
+          ],
+          [
+            "BESTBUY_2023_10K",
+            24
+          ],
+          [
+            "BESTBUY_2023_10K",
+            21
+          ],
+          [
+            "BESTBUY_2023_10K",
+            7
+          ]
+        ],
+        "generation_tokens": 1920,
+        "timing_ms": {
+          "routing_ms": 2748.576,
+          "index_ms": 0.003,
+          "retrieval_ms": 48.05,
+          "rerank_ms": 3982.694,
+          "extraction_ms": 0.004,
+          "generation_ms": 25718.052,
+          "total_ms": 32498.604
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01244",
+      "question": "Has CVS Health paid dividends to common shareholders in Q2 of FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "CVSHEALTH_2022_10K",
+            67
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            69
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            91
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            112
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            167
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            92
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            192
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            68
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            109
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            163
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "CVSHEALTH_2022_10K",
+          "metric": "dividends",
+          "tokens": 587,
+          "company": "CVSHEALTH",
+          "fiscal_year": 2022,
+          "filing": "CVSHEALTH_2022_10K"
+        },
+        "document": "CVSHEALTH_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.457391262054443,
+        "first_retrieved": [
+          [
+            "CVSHEALTH_2022_10K",
+            67
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            69
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            112
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            91
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            167
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            192
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            68
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            109
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            92
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            166
+          ]
+        ],
+        "generation_tokens": 2170,
+        "timing_ms": {
+          "routing_ms": 2415.268,
+          "index_ms": 64643.947,
+          "retrieval_ms": 55.949,
+          "rerank_ms": 3849.263,
+          "extraction_ms": 0.004,
+          "generation_ms": 26263.732,
+          "total_ms": 97228.717
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00702",
+      "question": "Were there any potential events that are not in Pfizer's standard business operations that substantially increased net income in 2019?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            14
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            11
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            7
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            56
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            27
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            55
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            8
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            57
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            10
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "Pfizer_2023Q2_10Q",
+          "metric": "net_income",
+          "tokens": 595,
+          "company": "Pfizer",
+          "fiscal_year": 2023,
+          "filing": "Pfizer_2023Q2_10Q"
+        },
+        "document": "Pfizer_2023Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": -0.3667604327201843,
+        "first_retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            56
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            60
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            41
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            55
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            50
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            14
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            15
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            11
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            27
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ]
+        ],
+        "generation_tokens": 1919,
+        "timing_ms": {
+          "routing_ms": 2850.06,
+          "index_ms": 0.002,
+          "retrieval_ms": 23.391,
+          "rerank_ms": 2425.448,
+          "extraction_ms": 0.003,
+          "generation_ms": 27563.523,
+          "total_ms": 32862.863
+        }
+      }
+    },
+    {
+      "id": "financebench_id_02419",
+      "question": "As of Q2'2023, is Pfizer spinning off any large business segments?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            12
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            36
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            3
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            40
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            48
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            44
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            33
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            63
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            59
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "Pfizer_2023Q2_10Q",
+          "metric": "net_income",
+          "tokens": 589,
+          "company": "Pfizer",
+          "fiscal_year": 2023,
+          "filing": "Pfizer_2023Q2_10Q"
+        },
+        "document": "Pfizer_2023Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.5807831287384033,
+        "first_retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            12
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            36
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            3
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            40
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            48
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            44
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            33
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            63
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            59
+          ]
+        ],
+        "generation_tokens": 2112,
+        "timing_ms": {
+          "routing_ms": 2583.333,
+          "index_ms": 0.002,
+          "retrieval_ms": 13.357,
+          "rerank_ms": 2487.407,
+          "extraction_ms": 0.003,
+          "generation_ms": 12996.614,
+          "total_ms": 18081.169
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00735",
+      "question": "Has Pepsico reported any materially important ongoing legal battles from FY2022 and FY2021?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PEPSICO_2022_10K",
+            34
+          ],
+          [
+            "PEPSICO_2022_10K",
+            25
+          ],
+          [
+            "PEPSICO_2022_10K",
+            23
+          ],
+          [
+            "PEPSICO_2022_10K",
+            33
+          ],
+          [
+            "PEPSICO_2022_10K",
+            118
+          ],
+          [
+            "PEPSICO_2022_10K",
+            13
+          ],
+          [
+            "PEPSICO_2022_10K",
+            501
+          ],
+          [
+            "PEPSICO_2022_10K",
+            67
+          ],
+          [
+            "PEPSICO_2022_10K",
+            500
+          ],
+          [
+            "PEPSICO_2022_10K",
+            2
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2022_10K",
+          "metric": "total_assets",
+          "tokens": 587,
+          "company": "PEPSICO",
+          "fiscal_year": 2022,
+          "filing": "PEPSICO_2022_10K"
+        },
+        "document": "PEPSICO_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.528355360031128,
+        "first_retrieved": [
+          [
+            "PEPSICO_2022_10K",
+            34
+          ],
+          [
+            "PEPSICO_2022_10K",
+            25
+          ],
+          [
+            "PEPSICO_2022_10K",
+            23
+          ],
+          [
+            "PEPSICO_2022_10K",
+            33
+          ],
+          [
+            "PEPSICO_2022_10K",
+            118
+          ],
+          [
+            "PEPSICO_2022_10K",
+            13
+          ],
+          [
+            "PEPSICO_2022_10K",
+            501
+          ],
+          [
+            "PEPSICO_2022_10K",
+            67
+          ],
+          [
+            "PEPSICO_2022_10K",
+            500
+          ],
+          [
+            "PEPSICO_2022_10K",
+            2
+          ]
+        ],
+        "generation_tokens": 1490,
+        "timing_ms": {
+          "routing_ms": 2217.619,
+          "index_ms": 0.002,
+          "retrieval_ms": 78.341,
+          "rerank_ms": 2144.323,
+          "extraction_ms": 0.003,
+          "generation_ms": 9386.723,
+          "total_ms": 13828.459
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00215",
+      "question": "Is Verizon a capital intensive business based on FY 2022 data?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "VERIZON_2022_10K",
+            22
+          ],
+          [
+            "VERIZON_2022_10K",
+            20
+          ],
+          [
+            "VERIZON_2022_10K",
+            11
+          ],
+          [
+            "VERIZON_2022_10K",
+            37
+          ],
+          [
+            "VERIZON_2022_10K",
+            36
+          ],
+          [
+            "VERIZON_2022_10K",
+            38
+          ],
+          [
+            "VERIZON_2022_10K",
+            41
+          ],
+          [
+            "VERIZON_2022_10K",
+            30
+          ],
+          [
+            "VERIZON_2022_10K",
+            3
+          ],
+          [
+            "VERIZON_2022_10K",
+            21
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "VERIZON_2022_10K",
+          "metric": "operating_cashflow",
+          "tokens": 585,
+          "company": "VERIZON",
+          "fiscal_year": 2022,
+          "filing": "VERIZON_2022_10K"
+        },
+        "document": "VERIZON_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 3.6452510356903076,
+        "first_retrieved": [
+          [
+            "VERIZON_2022_10K",
+            22
+          ],
+          [
+            "VERIZON_2022_10K",
+            20
+          ],
+          [
+            "VERIZON_2022_10K",
+            11
+          ],
+          [
+            "VERIZON_2022_10K",
+            37
+          ],
+          [
+            "VERIZON_2022_10K",
+            36
+          ],
+          [
+            "VERIZON_2022_10K",
+            38
+          ],
+          [
+            "VERIZON_2022_10K",
+            41
+          ],
+          [
+            "VERIZON_2022_10K",
+            30
+          ],
+          [
+            "VERIZON_2022_10K",
+            3
+          ],
+          [
+            "VERIZON_2022_10K",
+            21
+          ]
+        ],
+        "generation_tokens": 1696,
+        "timing_ms": {
+          "routing_ms": 2473.933,
+          "index_ms": 4.237,
+          "retrieval_ms": 56.202,
+          "rerank_ms": 2593.036,
+          "extraction_ms": 0.003,
+          "generation_ms": 10739.268,
+          "total_ms": 15868.31
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01935",
+      "question": "What was the key agenda of the AMCOR's 8k filing dated 1st July 2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            0
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            1
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            2
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            6
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            3
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            8
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            5
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            4
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            7
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "AMCOR_2022_8K_dated-2022-07-01",
+          "metric": "net_income",
+          "tokens": 605,
+          "company": "AMCOR",
+          "fiscal_year": 2022,
+          "filing": "AMCOR_2022_8K_dated-2022-07-01"
+        },
+        "document": "AMCOR_2022_8K_dated-2022-07-01",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.8199281692504883,
+        "first_retrieved": [
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            0
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            1
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            2
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            6
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            3
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            8
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            5
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            4
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            7
+          ]
+        ],
+        "generation_tokens": 2036,
+        "timing_ms": {
+          "routing_ms": 3219.945,
+          "index_ms": 1273.448,
+          "retrieval_ms": 19.932,
+          "rerank_ms": 2455.456,
+          "extraction_ms": 0.004,
+          "generation_ms": 12987.889,
+          "total_ms": 19961.753
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00540",
+      "question": "Roughly how many times has AES Corporation sold its inventory in FY2022? Calculate inventory turnover ratio for the FY2022; if conventional inventory management is not meaningful for the company then state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "AES_2022_10K",
+            166
+          ],
+          [
+            "AES_2022_10K",
+            83
+          ],
+          [
+            "AES_2022_10K",
+            129
+          ],
+          [
+            "AES_2022_10K",
+            201
+          ],
+          [
+            "AES_2022_10K",
+            1
+          ],
+          [
+            "AES_2022_10K",
+            35
+          ],
+          [
+            "AES_2022_10K",
+            134
+          ],
+          [
+            "AES_2022_10K",
+            110
+          ],
+          [
+            "AES_2022_10K",
+            148
+          ],
+          [
+            "AES_2022_10K",
+            183
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "AES_2022_10K",
+          "metric": "net_income",
+          "tokens": 615,
+          "company": "AES",
+          "fiscal_year": 2022,
+          "filing": "AES_2022_10K"
+        },
+        "document": "AES_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 0.6131327748298645,
+        "first_retrieved": [
+          [
+            "AES_2022_10K",
+            166
+          ],
+          [
+            "AES_2022_10K",
+            83
+          ],
+          [
+            "AES_2022_10K",
+            129
+          ],
+          [
+            "AES_2022_10K",
+            201
+          ],
+          [
+            "AES_2022_10K",
+            1
+          ],
+          [
+            "AES_2022_10K",
+            35
+          ],
+          [
+            "AES_2022_10K",
+            134
+          ],
+          [
+            "AES_2022_10K",
+            110
+          ],
+          [
+            "AES_2022_10K",
+            148
+          ],
+          [
+            "AES_2022_10K",
+            183
+          ]
+        ],
+        "generation_tokens": 1792,
+        "timing_ms": {
+          "routing_ms": 2929.943,
+          "index_ms": 40568.214,
+          "retrieval_ms": 47.844,
+          "rerank_ms": 2486.947,
+          "extraction_ms": 0.003,
+          "generation_ms": 16933.441,
+          "total_ms": 62975.545
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01902",
+      "question": "Which Best Buy product category performed the best (by top line) in the domestic (USA) Market during Q2 of FY2024?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "BESTBUY_2024Q2_10Q",
+            16
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            18
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            17
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            13
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            1
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            12
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            25
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            28
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            14
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            7
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "BESTBUY_2024Q2_10Q",
+          "metric": "net_income",
+          "tokens": 598,
+          "company": "BESTBUY",
+          "fiscal_year": 2024,
+          "filing": "BESTBUY_2024Q2_10Q"
+        },
+        "document": "BESTBUY_2024Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 1.5755337476730347,
+        "first_retrieved": [
+          [
+            "BESTBUY_2024Q2_10Q",
+            16
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            18
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            17
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            13
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            1
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            12
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            25
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            28
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            14
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            7
+          ]
+        ],
+        "generation_tokens": 1820,
+        "timing_ms": {
+          "routing_ms": 2668.133,
+          "index_ms": 4368.426,
+          "retrieval_ms": 22.752,
+          "rerank_ms": 2463.392,
+          "extraction_ms": 0.004,
+          "generation_ms": 11085.138,
+          "total_ms": 20620.154
+        }
+      }
+    },
+    {
+      "id": "financebench_id_02119",
+      "question": "If JPM went bankrupted by the end by 2021 Q1 and liquidated all of its assets to pay its shareholders, how much could each shareholder get?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "JPMORGAN_2021Q1_10Q",
+            30
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            172
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            80
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            140
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            38
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            21
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            154
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            87
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            149
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            142
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "JPMORGAN_2021Q1_10Q",
+          "metric": "total_assets",
+          "tokens": 606,
+          "company": "JPMORGAN",
+          "fiscal_year": 2021,
+          "filing": "JPMORGAN_2021Q1_10Q"
+        },
+        "document": "JPMORGAN_2021Q1_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 1.0488409996032715,
+        "first_retrieved": [
+          [
+            "JPMORGAN_2021Q1_10Q",
+            30
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            172
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            80
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            140
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            38
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            21
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            154
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            87
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            149
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            142
+          ]
+        ],
+        "generation_tokens": 2042,
+        "timing_ms": {
+          "routing_ms": 2733.836,
+          "index_ms": 26134.683,
+          "retrieval_ms": 35.702,
+          "rerank_ms": 2508.19,
+          "extraction_ms": 0.003,
+          "generation_ms": 12818.955,
+          "total_ms": 44235.952
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00591",
+      "question": "Does Adobe have an improving Free cashflow conversion as of FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "ADOBE_2022_10K",
+            46
+          ],
+          [
+            "ADOBE_2022_10K",
+            56
+          ],
+          [
+            "ADOBE_2022_10K",
+            62
+          ],
+          [
+            "ADOBE_2022_10K",
+            50
+          ],
+          [
+            "ADOBE_2022_10K",
+            69
+          ],
+          [
+            "ADOBE_2022_10K",
+            72
+          ],
+          [
+            "ADOBE_2022_10K",
+            68
+          ],
+          [
+            "ADOBE_2022_10K",
+            39
+          ],
+          [
+            "ADOBE_2022_10K",
+            63
+          ],
+          [
+            "ADOBE_2022_10K",
+            52
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "ADOBE_2022_10K",
+          "metric": "operating_cashflow",
+          "tokens": 585,
+          "company": "ADOBE",
+          "fiscal_year": 2022,
+          "filing": "ADOBE_2022_10K"
+        },
+        "document": "ADOBE_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.217797756195068,
+        "first_retrieved": [
+          [
+            "ADOBE_2022_10K",
+            5
+          ],
+          [
+            "ADOBE_2022_10K",
+            39
+          ],
+          [
+            "ADOBE_2022_10K",
+            38
+          ],
+          [
+            "ADOBE_2022_10K",
+            72
+          ],
+          [
+            "ADOBE_2022_10K",
+            4
+          ],
+          [
+            "ADOBE_2022_10K",
+            2
+          ],
+          [
+            "ADOBE_2022_10K",
+            23
+          ],
+          [
+            "ADOBE_2022_10K",
+            14
+          ],
+          [
+            "ADOBE_2022_10K",
+            40
+          ],
+          [
+            "ADOBE_2022_10K",
+            89
+          ]
+        ],
+        "generation_tokens": 1993,
+        "timing_ms": {
+          "routing_ms": 2420.606,
+          "index_ms": 15557.875,
+          "retrieval_ms": 18.508,
+          "rerank_ms": 2518.528,
+          "extraction_ms": 0.003,
+          "generation_ms": 27407.847,
+          "total_ms": 47923.748
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01490",
+      "question": "What is the amount of the gain accruing to JnJ as a result of the separation of its Consumer Health business segment, as of August 30, 2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            3
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            7
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            5
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            15
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            18
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            20
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            23
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            19
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            1
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            6
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+          "metric": "net_income",
+          "tokens": 623,
+          "company": "JOHNSON_JOHNSON",
+          "fiscal_year": 2023,
+          "filing": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30"
+        },
+        "document": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+        "expected_tool": "rag",
+        "top_rerank_score": -2.223667860031128,
+        "first_retrieved": [
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            3
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            7
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            5
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            15
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            18
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            20
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            23
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            19
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            1
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            6
+          ]
+        ],
+        "generation_tokens": 2281,
+        "timing_ms": {
+          "routing_ms": 3650.986,
+          "index_ms": 2618.46,
+          "retrieval_ms": 24.225,
+          "rerank_ms": 2340.774,
+          "extraction_ms": 0.003,
+          "generation_ms": 179459.473,
+          "total_ms": 188094.342
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00407",
+      "question": "Which type of debt received the largest investment among the short term investments for MGM in H1 FY2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            10
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            9
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            2
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            35
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            5
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            36
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            15
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            17
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            14
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            32
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "MGMRESORTS_2023Q2_10Q",
+          "metric": "total_assets",
+          "tokens": 596,
+          "company": "MGMRESORTS",
+          "fiscal_year": 2023,
+          "filing": "MGMRESORTS_2023Q2_10Q"
+        },
+        "document": "MGMRESORTS_2023Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 3.746548891067505,
+        "first_retrieved": [
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            9
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            10
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            36
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            2
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            5
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            14
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            15
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            35
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            32
+          ],
+          [
+            "MGMRESORTS_2023Q2_10Q",
+            34
+          ]
+        ],
+        "generation_tokens": 1594,
+        "timing_ms": {
+          "routing_ms": 3024.376,
+          "index_ms": 7998.846,
+          "retrieval_ms": 21.976,
+          "rerank_ms": 2506.767,
+          "extraction_ms": 0.003,
+          "generation_ms": 21596.679,
+          "total_ms": 35149.71
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01107",
+      "question": "Has CVS Health reported any materially important ongoing legal battles from 2022, 2021 and 2020?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "CVSHEALTH_2022_10K",
+            174
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            47
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            173
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            162
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            39
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            170
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            91
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            19
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            85
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            151
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "CVSHEALTH_2022_10K",
+          "metric": "rag",
+          "tokens": 597,
+          "company": "CVSHEALTH",
+          "fiscal_year": 2022,
+          "filing": "CVSHEALTH_2022_10K"
+        },
+        "document": "CVSHEALTH_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 3.0226571559906006,
+        "first_retrieved": [
+          [
+            "CVSHEALTH_2022_10K",
+            174
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            47
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            173
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            162
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            39
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            170
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            91
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            19
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            85
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            151
+          ]
+        ],
+        "generation_tokens": 1856,
+        "timing_ms": {
+          "routing_ms": 2517.973,
+          "index_ms": 0.002,
+          "retrieval_ms": 30.039,
+          "rerank_ms": 2322.503,
+          "extraction_ms": 0.003,
+          "generation_ms": 19471.772,
+          "total_ms": 24342.637
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01482",
+      "question": "At the Pepsico AGM held on May 3, 2023, what was the outcome of the shareholder vote on the shareholder proposal for a congruency report by Pepsico on net-zero emissions policies?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            3
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            1
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            80
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            2
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            71
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            152
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            0
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            97
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            128
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            47
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2023_8K_dated-2023-05-30",
+          "metric": "net_working_capital",
+          "tokens": 628,
+          "company": "PEPSICO",
+          "fiscal_year": 2023,
+          "filing": "PEPSICO_2023_8K_dated-2023-05-30"
+        },
+        "document": "PEPSICO_2023_8K_dated-2023-05-30",
+        "expected_tool": "rag",
+        "top_rerank_score": -0.13832494616508484,
+        "first_retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            3
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            1
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            80
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            2
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            71
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            152
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            0
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            97
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            128
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            47
+          ]
+        ],
+        "generation_tokens": 1962,
+        "timing_ms": {
+          "routing_ms": 3781.182,
+          "index_ms": 0.002,
+          "retrieval_ms": 62.837,
+          "rerank_ms": 2432.889,
+          "extraction_ms": 0.003,
+          "generation_ms": 12485.78,
+          "total_ms": 18763.141
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00601",
+      "question": "What drove the reduction in SG&A expense as a percent of net sales in FY2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            101
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            128
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            113
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            23
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            88
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            87
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            35
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            147
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            5
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            11
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2023_8K_dated-2023-05-30",
+          "metric": "operating_cashflow",
+          "tokens": 603,
+          "company": "PEPSICO",
+          "fiscal_year": 2023,
+          "filing": "PEPSICO_2023_8K_dated-2023-05-30"
+        },
+        "document": "PEPSICO_2023_8K_dated-2023-05-30",
+        "expected_tool": "rag",
+        "top_rerank_score": -6.288020610809326,
+        "first_retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            101
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            128
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            113
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            23
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            88
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            87
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            35
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            147
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            5
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            11
+          ]
+        ],
+        "timing_ms": {
+          "routing_ms": 3394.509,
+          "index_ms": 0.002,
+          "retrieval_ms": 28.075,
+          "rerank_ms": 2305.357,
+          "extraction_ms": 0.005,
+          "generation_ms": 0.0,
+          "total_ms": 5732.876
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00669",
+      "question": "What drove gross margin change as of FY2022 for JnJ? If gross margin is not a useful metric for a company like this, then please state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            34
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            52
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            148
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            55
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            58
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            44
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            46
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            63
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            39
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "JOHNSON_JOHNSON_2022_10K",
+          "metric": "net_income",
+          "tokens": 612,
+          "company": "JOHNSON_JOHNSON",
+          "fiscal_year": 2022,
+          "filing": "JOHNSON_JOHNSON_2022_10K"
+        },
+        "document": "JOHNSON_JOHNSON_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": -2.220061779022217,
+        "first_retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            34
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            12
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            63
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            114
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            52
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            44
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            58
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            59
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            89
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            61
+          ]
+        ],
+        "generation_tokens": 1028,
+        "timing_ms": {
+          "routing_ms": 2917.567,
+          "index_ms": 0.002,
+          "retrieval_ms": 70.538,
+          "rerank_ms": 2584.773,
+          "extraction_ms": 0.003,
+          "generation_ms": 15682.199,
+          "total_ms": 21259.398
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00606",
+      "question": "Did Ulta Beauty's wages expense as a percent of net sales increase or decrease in FY2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            54
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            37
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            56
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            38
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            55
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            36
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            43
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            40
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            11
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "ULTABEAUTY_2023_10K",
+          "metric": "working_capital_ratio",
+          "tokens": 599,
+          "company": "ULTABEAUTY",
+          "fiscal_year": 2023,
+          "filing": "ULTABEAUTY_2023_10K"
+        },
+        "document": "ULTABEAUTY_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 3.5307483673095703,
+        "first_retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            54
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            37
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            56
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            38
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            55
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            36
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            43
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            40
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            11
+          ]
+        ],
+        "generation_tokens": 2247,
+        "timing_ms": {
+          "routing_ms": 3256.092,
+          "index_ms": 3.782,
+          "retrieval_ms": 44.796,
+          "rerank_ms": 2371.61,
+          "extraction_ms": 0.003,
+          "generation_ms": 20832.5,
+          "total_ms": 26513.375
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01912",
+      "question": "Which region had the worst topline performance for MGM during FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            6
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            0
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            1
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            5
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            12
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            4
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            10
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            14
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            3
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            13
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "MGMRESORTS_2022Q4_EARNINGS",
+          "metric": "working_capital_ratio",
+          "tokens": 592,
+          "company": "MGMRESORTS",
+          "fiscal_year": 2022,
+          "filing": "MGMRESORTS_2022Q4_EARNINGS"
+        },
+        "document": "MGMRESORTS_2022Q4_EARNINGS",
+        "expected_tool": "rag",
+        "top_rerank_score": -2.2548248767852783,
+        "first_retrieved": [
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            6
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            0
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            1
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            5
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            12
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            4
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            10
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            14
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            3
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            13
+          ]
+        ],
+        "generation_tokens": 2298,
+        "timing_ms": {
+          "routing_ms": 3088.099,
+          "index_ms": 0.052,
+          "retrieval_ms": 23.86,
+          "rerank_ms": 2503.656,
+          "extraction_ms": 0.003,
+          "generation_ms": 14374.91,
+          "total_ms": 19990.945
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01476",
+      "question": "As of FY2023Q1, by how many percentage points did Pepsico raise full year guidance in respect of core constant currency EPS growth?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            0
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            2
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            9
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            11
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            1
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            10
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            6
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            14
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            7
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            8
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PEPSICO_2023Q1_EARNINGS",
+          "metric": "net_income",
+          "tokens": 600,
+          "company": "PEPSICO",
+          "fiscal_year": 2023,
+          "filing": "PEPSICO_2023Q1_EARNINGS"
+        },
+        "document": "PEPSICO_2023Q1_EARNINGS",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.372818946838379,
+        "first_retrieved": [
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            0
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            2
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            9
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            11
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            1
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            10
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            6
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            14
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            7
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            8
+          ]
+        ],
+        "generation_tokens": 1446,
+        "timing_ms": {
+          "routing_ms": 2837.765,
+          "index_ms": 0.016,
+          "retrieval_ms": 21.796,
+          "rerank_ms": 2565.535,
+          "extraction_ms": 0.003,
+          "generation_ms": 9372.009,
+          "total_ms": 14797.501
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00799",
+      "question": "Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "AMCOR_2023_10K",
+            85
+          ],
+          [
+            "AMCOR_2023_10K",
+            59
+          ],
+          [
+            "AMCOR_2023_10K",
+            57
+          ],
+          [
+            "AMCOR_2023_10K",
+            55
+          ],
+          [
+            "AMCOR_2023_10K",
+            52
+          ],
+          [
+            "AMCOR_2023_10K",
+            37
+          ],
+          [
+            "AMCOR_2023_10K",
+            51
+          ],
+          [
+            "AMCOR_2023_10K",
+            73
+          ],
+          [
+            "AMCOR_2023_10K",
+            106
+          ],
+          [
+            "AMCOR_2023_10K",
+            47
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "AMCOR_2023_10K",
+          "metric": "quick_ratio",
+          "tokens": 615,
+          "company": "AMCOR",
+          "fiscal_year": 2023,
+          "filing": "AMCOR_2023_10K"
+        },
+        "document": "AMCOR_2023_10K",
+        "expected_tool": "quick_ratio",
+        "top_rerank_score": -1.1295708417892456,
+        "first_retrieved": [
+          [
+            "AMCOR_2023_10K",
+            85
+          ],
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            60
+          ],
+          [
+            "AMCOR_2023_10K",
+            73
+          ],
+          [
+            "AMCOR_2023_10K",
+            26
+          ],
+          [
+            "AMCOR_2023_10K",
+            100
+          ],
+          [
+            "AMCOR_2023_10K",
+            144
+          ],
+          [
+            "AMCOR_2023_10K",
+            39
+          ],
+          [
+            "AMCOR_2023_10K",
+            3
+          ],
+          [
+            "AMCOR_2023_10K",
+            9
+          ]
+        ],
+        "timing_ms": {
+          "routing_ms": 2817.169,
+          "index_ms": 0.003,
+          "retrieval_ms": 86.024,
+          "rerank_ms": 2514.911,
+          "extraction_ms": 88.772,
+          "generation_ms": 0.0,
+          "total_ms": 5508.435
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00603",
+      "question": "What drove the increase in Ulta Beauty's merchandise inventories balance at end of FY2023?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            40
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            53
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            32
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            10
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            5
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            56
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            23
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            33
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            49
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "ULTABEAUTY_2023_10K",
+          "metric": "net_income",
+          "tokens": 591,
+          "company": "ULTABEAUTY",
+          "fiscal_year": 2023,
+          "filing": "ULTABEAUTY_2023_10K"
+        },
+        "document": "ULTABEAUTY_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 4.4642863273620605,
+        "first_retrieved": [
+          [
+            "ULTABEAUTY_2023_10K",
+            40
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            53
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            32
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            10
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            5
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            56
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            23
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            33
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            49
+          ],
+          [
+            "ULTABEAUTY_2023_10K",
+            9
+          ]
+        ],
+        "generation_tokens": 2114,
+        "timing_ms": {
+          "routing_ms": 2739.745,
+          "index_ms": 0.002,
+          "retrieval_ms": 23.4,
+          "rerank_ms": 2543.846,
+          "extraction_ms": 0.003,
+          "generation_ms": 19221.297,
+          "total_ms": 24528.846
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00080",
+      "question": "Does Paypal have positive working capital based on FY2022 data? If working capital is not a useful or relevant metric for this company, then please state that and explain why.",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "PAYPAL_2022_10K",
+            50
+          ],
+          [
+            "PAYPAL_2022_10K",
+            69
+          ],
+          [
+            "PAYPAL_2022_10K",
+            44
+          ],
+          [
+            "PAYPAL_2022_10K",
+            73
+          ],
+          [
+            "PAYPAL_2022_10K",
+            111
+          ],
+          [
+            "PAYPAL_2022_10K",
+            49
+          ],
+          [
+            "PAYPAL_2022_10K",
+            58
+          ],
+          [
+            "PAYPAL_2022_10K",
+            74
+          ],
+          [
+            "PAYPAL_2022_10K",
+            60
+          ],
+          [
+            "PAYPAL_2022_10K",
+            93
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "PAYPAL_2022_10K",
+          "metric": "working_capital_ratio",
+          "tokens": 607,
+          "company": "PAYPAL",
+          "fiscal_year": 2022,
+          "filing": "PAYPAL_2022_10K"
+        },
+        "document": "PAYPAL_2022_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.066823720932007,
+        "first_retrieved": [
+          [
+            "PAYPAL_2022_10K",
+            50
+          ],
+          [
+            "PAYPAL_2022_10K",
+            69
+          ],
+          [
+            "PAYPAL_2022_10K",
+            23
+          ],
+          [
+            "PAYPAL_2022_10K",
+            106
+          ],
+          [
+            "PAYPAL_2022_10K",
+            44
+          ],
+          [
+            "PAYPAL_2022_10K",
+            7
+          ],
+          [
+            "PAYPAL_2022_10K",
+            38
+          ],
+          [
+            "PAYPAL_2022_10K",
+            29
+          ],
+          [
+            "PAYPAL_2022_10K",
+            73
+          ],
+          [
+            "PAYPAL_2022_10K",
+            60
+          ]
+        ],
+        "generation_tokens": 1931,
+        "timing_ms": {
+          "routing_ms": 3202.357,
+          "index_ms": 20750.829,
+          "retrieval_ms": 44.889,
+          "rerank_ms": 2555.631,
+          "extraction_ms": 0.005,
+          "generation_ms": 29046.955,
+          "total_ms": 55602.359
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00382",
+      "question": "Which region had the Highest EBITDAR Contribution for MGM during FY2022?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            1
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            0
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            3
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            13
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            14
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            12
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            2
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            5
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            11
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            6
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "MGMRESORTS_2022Q4_EARNINGS",
+          "metric": "operating_cashflow",
+          "tokens": 591,
+          "company": "MGMRESORTS",
+          "fiscal_year": 2022,
+          "filing": "MGMRESORTS_2022Q4_EARNINGS"
+        },
+        "document": "MGMRESORTS_2022Q4_EARNINGS",
+        "expected_tool": "rag",
+        "top_rerank_score": 1.6920361518859863,
+        "first_retrieved": [
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            1
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            0
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            3
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            13
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            14
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            12
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            2
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            5
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            11
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            6
+          ]
+        ],
+        "generation_tokens": 2360,
+        "timing_ms": {
+          "routing_ms": 2943.316,
+          "index_ms": 0.002,
+          "retrieval_ms": 12.273,
+          "rerank_ms": 2619.638,
+          "extraction_ms": 0.003,
+          "generation_ms": 21653.181,
+          "total_ms": 27228.745
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00552",
+      "question": "Has Microsoft increased its debt on balance sheet between FY2023 and the FY2022 period?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "MICROSOFT_2023_10K",
+            59
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            95
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            65
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            80
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            64
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            75
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            74
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            61
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            60
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            89
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "MICROSOFT_2023_10K",
+          "metric": "net_income",
+          "tokens": 591,
+          "company": "MICROSOFT",
+          "fiscal_year": 2023,
+          "filing": "MICROSOFT_2023_10K"
+        },
+        "document": "MICROSOFT_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 2.149740219116211,
+        "first_retrieved": [
+          [
+            "MICROSOFT_2023_10K",
+            95
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            61
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            86
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            80
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            65
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            74
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            47
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            75
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            64
+          ],
+          [
+            "MICROSOFT_2023_10K",
+            50
+          ]
+        ],
+        "generation_tokens": 1674,
+        "timing_ms": {
+          "routing_ms": 2661.661,
+          "index_ms": 15373.428,
+          "retrieval_ms": 26.881,
+          "rerank_ms": 2471.069,
+          "extraction_ms": 0.004,
+          "generation_ms": 26914.815,
+          "total_ms": 47448.843
+        }
+      }
+    },
+    {
+      "id": "financebench_id_01928",
+      "question": "What Was AMCOR's Adjusted Non GAAP EBITDA for FY 2023",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "AMCOR_2023_10K",
+            32
+          ],
+          [
+            "AMCOR_2023_10K",
+            34
+          ],
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            85
+          ],
+          [
+            "AMCOR_2023_10K",
+            99
+          ],
+          [
+            "AMCOR_2023_10K",
+            100
+          ],
+          [
+            "AMCOR_2023_10K",
+            45
+          ],
+          [
+            "AMCOR_2023_10K",
+            37
+          ],
+          [
+            "AMCOR_2023_10K",
+            1
+          ],
+          [
+            "AMCOR_2023_10K",
+            53
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "AMCOR_2023_10K",
+          "metric": "net_income",
+          "tokens": 586,
+          "company": "AMCOR",
+          "fiscal_year": 2023,
+          "filing": "AMCOR_2023_10K"
+        },
+        "document": "AMCOR_2023_10K",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.858603000640869,
+        "first_retrieved": [
+          [
+            "AMCOR_2023_10K",
+            32
+          ],
+          [
+            "AMCOR_2023_10K",
+            34
+          ],
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            85
+          ],
+          [
+            "AMCOR_2023_10K",
+            99
+          ],
+          [
+            "AMCOR_2023_10K",
+            100
+          ],
+          [
+            "AMCOR_2023_10K",
+            45
+          ],
+          [
+            "AMCOR_2023_10K",
+            37
+          ],
+          [
+            "AMCOR_2023_10K",
+            1
+          ],
+          [
+            "AMCOR_2023_10K",
+            53
+          ]
+        ],
+        "generation_tokens": 1816,
+        "timing_ms": {
+          "routing_ms": 2540.059,
+          "index_ms": 0.002,
+          "retrieval_ms": 19.34,
+          "rerank_ms": 2506.077,
+          "extraction_ms": 0.002,
+          "generation_ms": 12099.309,
+          "total_ms": 17165.198
+        }
+      }
+    },
+    {
+      "id": "financebench_id_02049",
+      "question": "Looking at VaR, did the risk that JPM faced in the second fiscal quarter of 2023 decrease compared to the same period in the prior year?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "JPMORGAN_2023Q2_10Q",
+            84
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            86
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            15
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            163
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            85
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            83
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            12
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            25
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            55
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            37
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "JPMORGAN_2023Q2_10Q",
+          "metric": "net_working_capital",
+          "tokens": 611,
+          "company": "JPMORGAN",
+          "fiscal_year": 2023,
+          "filing": "JPMORGAN_2023Q2_10Q"
+        },
+        "document": "JPMORGAN_2023Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 5.218019008636475,
+        "first_retrieved": [
+          [
+            "JPMORGAN_2023Q2_10Q",
+            84
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            86
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            15
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            163
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            85
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            83
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            12
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            25
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            55
+          ],
+          [
+            "JPMORGAN_2023Q2_10Q",
+            37
+          ]
+        ],
+        "generation_tokens": 1818,
+        "timing_ms": {
+          "routing_ms": 3558.544,
+          "index_ms": 31842.648,
+          "retrieval_ms": 34.706,
+          "rerank_ms": 2384.279,
+          "extraction_ms": 0.006,
+          "generation_ms": 17443.3,
+          "total_ms": 55269.65
+        }
+      }
+    },
+    {
+      "id": "financebench_id_00283",
+      "question": "How much does Pfizer expect to pay to spin off Upjohn in the future in USD million?",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            39
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            13
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            36
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            49
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            40
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            41
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            50
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            24
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            48
+          ]
+        ],
+        "attempts": 2,
+        "cache_hit": false,
+        "decision": {
+          "document": "Pfizer_2023Q2_10Q",
+          "metric": "dividends",
+          "tokens": 589,
+          "company": "Pfizer",
+          "fiscal_year": 2023,
+          "filing": "Pfizer_2023Q2_10Q"
+        },
+        "document": "Pfizer_2023Q2_10Q",
+        "expected_tool": "rag",
+        "top_rerank_score": 0.19540275633335114,
+        "first_retrieved": [
+          [
+            "Pfizer_2023Q2_10Q",
+            39
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            13
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            36
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            49
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            40
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            37
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            41
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            50
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            24
+          ],
+          [
+            "Pfizer_2023Q2_10Q",
+            48
+          ]
+        ],
+        "generation_tokens": 2090,
+        "timing_ms": {
+          "routing_ms": 2815.617,
+          "index_ms": 0.002,
+          "retrieval_ms": 19.655,
+          "rerank_ms": 2476.461,
+          "extraction_ms": 0.003,
+          "generation_ms": 14006.889,
+          "total_ms": 19319.019
+        }
+      }
+    }
+  ]
+}

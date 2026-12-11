@@ -1,0 +1,2455 @@
+{
+  "scope": "V3 regression replay (tuned/previously observed) and fresh 23 question-disjoint FinanceBench questions; independent semantic adjudication not included",
+  "pages": 4528,
+  "documents": 37,
+  "summary": {
+    "regression": {
+      "n": 12,
+      "metadata_correct": 10,
+      "retrieval_hits": 8,
+      "strict_exact": 0,
+      "abstentions": 2,
+      "median_seconds": 69.43447575008031,
+      "tokens": 21522
+    },
+    "fresh": {
+      "n": 23,
+      "metadata_correct": 16,
+      "retrieval_hits": 11,
+      "strict_exact": 0,
+      "abstentions": 6,
+      "median_seconds": 35.08088759984821,
+      "tokens": 53633
+    }
+  },
+  "rows": [
+    {
+      "id": "financebench_id_01163",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Nike in FY2023?",
+      "group": "regression",
+      "result": {
+        "answer": "Operating activities",
+        "status": "calculated",
+        "document": "NIKE_2023_10K",
+        "metric": "cashflow_compare",
+        "source": {
+          "doc": "NIKE_2023_10K",
+          "page": 62
+        },
+        "extraction": {
+          "metric": "cashflow_compare",
+          "answer": "Operating activities",
+          "values": {
+            "operating": 5841.0,
+            "investing": 564.0,
+            "financing": -7447.0
+          },
+          "evidence": [
+            "Cash provided (used) by operations                                                     5,841       5,188       6,657",
+            "Cash provided (used) by investing activities                                           564       (1,524)      (3,800)",
+            "Cash provided (used) by financing activities                                                  (7,447)      (4,836)      (1,459)"
+          ],
+          "doc": "NIKE_2023_10K",
+          "page": 62
+        },
+        "retrieved": [
+          [
+            "NIKE_2023_10K",
+            61
+          ]
+        ],
+        "tokens": 0,
+        "seconds": 0.03168819984421134,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "Among the three, cash flow from operations was the highest for Nike in FY2023.",
+      "gold_doc": "NIKE_2023_10K",
+      "gold_pages": [
+        [
+          "NIKE_2023_10K",
+          61
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01275",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Best Buy in FY2023?",
+      "group": "regression",
+      "result": {
+        "answer": "Operating activities",
+        "status": "calculated",
+        "document": "BESTBUY_2023_10K",
+        "metric": "cashflow_compare",
+        "source": {
+          "doc": "BESTBUY_2023_10K",
+          "page": 42
+        },
+        "extraction": {
+          "metric": "cashflow_compare",
+          "answer": "Operating activities",
+          "values": {
+            "operating": 1824.0,
+            "investing": -962.0,
+            "financing": -1806.0
+          },
+          "evidence": [
+            "Total cash provided by operating activities                                                             1,824                      3,252                      4,927",
+            "Total cash used in investing activities                                                                       (962)                       (1,372)                        (788)",
+            "Total cash used in financing activities                                                                       (1,806)                       (4,297)                        (876)"
+          ],
+          "doc": "BESTBUY_2023_10K",
+          "page": 42
+        },
+        "retrieved": [
+          [
+            "BESTBUY_2023_10K",
+            41
+          ]
+        ],
+        "tokens": 0,
+        "seconds": 0.02481499989517033,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "Best Buy generated the most cash flow from operating activities in FY 2023 ($1.8 bn)",
+      "gold_doc": "BESTBUY_2023_10K",
+      "gold_pages": [
+        [
+          "BESTBUY_2023_10K",
+          41
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00799",
+      "question": "Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.",
+      "group": "regression",
+      "result": {
+        "answer": "Quick ratio improved from 0.67 in 2022 to 0.69 in 2023.",
+        "status": "calculated",
+        "document": "AMCOR_2023_10K",
+        "metric": "quick_ratio",
+        "source": {
+          "doc": "AMCOR_2023_10K",
+          "page": 52
+        },
+        "extraction": {
+          "metric": "quick_ratio",
+          "answer": "Quick ratio improved from 0.67 in 2022 to 0.69 in 2023.",
+          "ratios": {
+            "2022": 0.6690182245737801,
+            "2023": 0.6914655942806077
+          },
+          "doc": "AMCOR_2023_10K",
+          "page": 52,
+          "evidence": [
+            "Total current assets                                                                                                    5,308               5,853",
+            "Raw materials and supplies                                                                                    992               1,114; Work in process and finished goods                                                                                    1,221               1,325",
+            "Total current liabilities                                                                                                 4,476               5,103"
+          ],
+          "definition": "(current assets minus inventory)/current liabilities"
+        },
+        "retrieved": [
+          [
+            "AMCOR_2023_10K",
+            51
+          ]
+        ],
+        "tokens": 0,
+        "seconds": 0.026683100033551455,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump)",
+      "gold_doc": "AMCOR_2023_10K",
+      "gold_pages": [
+        [
+          "AMCOR_2023_10K",
+          51
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00394",
+      "question": "In 2022 Q2, which of JPM's business segments had the highest net income?",
+      "group": "regression",
+      "result": {
+        "answer": "In 2022 Q2, the Asset & Wealth Management segment had the highest net income at $16.931 billion.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JPMORGAN_2022Q2_10Q",
+          "page": 178
+        },
+        "evidence_excerpt": "Segment results and reconciliation(a)\n                               Consumer &                  Corporate &                                                   Asset & Wealth\n As of or for the six months      Community Banking            Investment Bank             Commercial Banking             Management\n ended June 30,\n (in millions, except ratios)      2022      2021         2022       2021          2022       202\n...\n Net interest income                                   (212)       (1,816)            (201)        (218)          29,000       25,630\n Total net revenue                                    (801)       (1,642)           (1,788)       (1,769)          61,432       62,745\n Provision for credit losses                            57          65            \u2014         \u2014           2,564       (6,441)\n Noninterest expense                               390        1,391            \u2014         \u2014          37,940       36,392\n  Income/(loss) before income tax expense/\n  (benefit)                                           (1,248)       (3,098)           (1,788)       (1,769)          20,928       32,794\n Income tax expense/(benefit)                           (218)         (951)    (b)       (1,788)       (1,769)           3,997        6,546\n Net income/(loss)                          $   (1,030)  $   (2,147)    (b)  $      \u2014  $      \u2014     $   16,931  $   26,248\n Average equity                             $   55,234  $   77,209     $      \u2014  $      \u2014     $  250,234  $  248,209\n Total assets                                     1,459,528    1,382,653            NA         NA        3,841,314    3,684,256\n ROE                                   NM         NM         NM        NM            13 %       21 %\n Overhead ratio                             NM         NM         NM        NM            62          58\n\n(a) Segment managed results reflect revenue on an FTE basis with the corresponding income tax impact recorded within income tax expense/(benefit). These\n    adjustments are eliminated in reconciling items to arrive at the Firm\u2019s reported U.S. GAAP results.\n(b) In the first quarter of 2022, the Firm changed its methodology for allocating income taxes to the LOBs, wi",
+        "document": "JPMORGAN_2022Q2_10Q",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JPMORGAN_2022Q2_10Q",
+            2
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            4
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            87
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            177
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            162
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            20
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            176
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            32
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            36
+          ],
+          [
+            "JPMORGAN_2022Q2_10Q",
+            178
+          ]
+        ],
+        "tokens": 3279,
+        "seconds": 72.30518480017781,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "Corporate & Investment Bank. Its net income was $3725 million.",
+      "gold_doc": "JPMORGAN_2022Q2_10Q",
+      "gold_pages": [
+        [
+          "JPMORGAN_2022Q2_10Q",
+          20
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00601",
+      "question": "What drove the reduction in SG&A expense as a percent of net sales in FY2023?",
+      "group": "regression",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 0,\n  \"answer\": \"INSUFFICIENT_EVIDENCE\"\n}",
+        "document": "PEPSICO_2023_8K_dated-2023-05-30",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            101
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            128
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            113
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            23
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            88
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            87
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            35
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            147
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            5
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            11
+          ]
+        ],
+        "tokens": 2663,
+        "seconds": 82.97598250000738,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "Lower marketing expenses and leverage of incentive compensation due to higher sales. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",
+      "gold_doc": "ULTABEAUTY_2023Q4_EARNINGS",
+      "gold_pages": [
+        [
+          "ULTABEAUTY_2023Q4_EARNINGS",
+          1
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_00669",
+      "question": "What drove gross margin change as of FY2022 for JnJ? If gross margin is not a useful metric for a company like this, then please state that and explain why.",
+      "group": "regression",
+      "result": {
+        "answer": "The gross margin change for JnJ in FY2022 was driven by a decrease in selling, marketing, and administrative expenses as a percent to sales, primarily due to reduced brand marketing expenses in the Pharmaceutical and Consumer Health businesses. However, gross margin is a useful metric for JnJ as it reflects the efficiency of their operations and cost management strategies.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2022_10K",
+          "page": 35
+        },
+        "evidence_excerpt": "Selling, Marketing and Administrative Expenses decreased as a percent to sales driven by:\n     \u2022   Reduction of brand marketing expenses in the Pharmaceutical and Consumer Health businesses\n\nResearch and Development Expense:\nResearch and development expense by segment of business was as follows:\n                                                                                   2022                                    \n...\ntesting and developing new products, upfront payments and developmental milestones, improving existing products, as well as ensuring product efficacy\nand regulatory compliance prior to launch. The Company remains committed to investing in research and development with the aim of delivering high\nquality and innovative products.\n\nResearch and Development decreased as a percent to sales primarily driven by:\n     \u2022   Lower milestone payments in the Pharmaceutical business\n\nIn-Process Research and Development (IPR&D): In the fiscal year 2022, the Company recorded an intangible asset impairment charge of approximately\n$0.8 billion related to an in-process research and development asset, bermekimab (JnJ-77474462), an investigational drug for the treatment of Atopic\nDermatitis (AD) and Hidradenitis Suppurativa (HS). Additional information regarding efficacy of the AD indication and HS indication became available\nwhich led the Company to the decision to terminate the development of bermekimab for both AD and HS. The Company acquired all rights to bermekimab\nfrom XBiotech, Inc. in the fiscal year 2020. In fiscal year 2021, the Company recorded a partial IPR&D charge of $0.9 billion primarily related to expected\ndevelopment delays in the general surgery digital robotics platform (Ottava) acquired with the Auris Health acquisition in 2019. The impairment charge\nwas calculated based on revisions to the discounted cash flow valuation model reflecting a delay of first in human procedures of approximately two years\nfrom the initial acquisition model assumption of the second half of 2022. The Company will continue to monitor the remaining $1.5 billion Ottava platform\nintangible asset as development program activities are ongoing.\n\nOther (Income) Expense, Net: Ot",
+        "document": "JOHNSON_JOHNSON_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            34
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            52
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            148
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            55
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            58
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            44
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            46
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            63
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            39
+          ]
+        ],
+        "tokens": 2454,
+        "seconds": 76.72738910000771,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "For FY22, JnJ had changes in gross margin due to: One-time COVID-19 vaccine manufacturing exit related costs, Currency impacts in the Pharmaceutical segment, Commodity inflation in the MedTech and Consumer Health segments, partially offset by Supply chain benefits in the Consumer Health segment.",
+      "gold_doc": "JOHNSON_JOHNSON_2022_10K",
+      "gold_pages": [
+        [
+          "JOHNSON_JOHNSON_2022_10K",
+          33
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01936",
+      "question": "What is the nature & purpose of AMCOR's restructuring liability as oF Q2 of FY2023 close?",
+      "group": "regression",
+      "result": {
+        "answer": "AMCOR's restructuring liability as of Q2 of FY2023 is related to restructuring activities, primarily involving the Flexibles reportable segment, and includes costs such as employee costs, fixed asset related costs, and other costs, with a total liability balance at June 30, 2022 of $118 million, which has been adjusted for net charges and cash paid.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "AMCOR_2023Q2_10Q",
+          "page": 15
+        },
+        "evidence_excerpt": "Note 6 - Restructuring\n\n  The Company's restructuring activities in the three and six months ended December 31, 2022 were primarily comprised of restructuring\nactivities related to the Russia-Ukraine conflict and the three and six months ended December 31, 2021 included expenses related to the\nCompany's 2019 plan from the integration of acquired Bemis operations which was substantially completed at the end of fiscal year 2022.\n\n  Restructuring and related expenses, net were $2 million and $10 million during the three months ended December 31, 2022 and 2021, and $3\nmillion and $18 million in the six months ended December 31, 2022 and 2021, respectively, and primarily relate to the Flexibles reportable\nsegment. The expenses related to restructuring activities have been presented on the unaudited condensed consolidated statements of income as\nrestructuring and other related activities, net.\n\n  An analysis of the Company's restructuring plan liability is as follows:\n                                                                                                                        Total\n                                                                         Fixed Asset                        Restructuring\n($ in millions)                                     Employee Costs    Related Costs     Other Costs          Costs\nLiability balance at June 30, 2022                      $           97  $            3  $           18  $           118\nNet charges to earnings                                             2       \u2014       \u2014                2\nCash paid                                                                 (16)                  (1)                  (8)                (25)\nReversal of unused amounts                                                    (2)       \u2014       ",
+        "document": "AMCOR_2023Q2_10Q",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "AMCOR_2023Q2_10Q",
+            9
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            14
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            31
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            25
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            30
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            36
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            41
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            27
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            39
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            11
+          ]
+        ],
+        "tokens": 2309,
+        "seconds": 73.61468290002085,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "87% of the total restructuring liability is related Employee liabilities.",
+      "gold_doc": "AMCOR_2023Q2_10Q",
+      "gold_pages": [
+        [
+          "AMCOR_2023Q2_10Q",
+          14
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00859",
+      "question": "Among all of the derivative instruments that Verizon used to manage the exposure to fluctuations of foreign currencies exchange rates or interest rates, which one had the highest notional value in FY 2021?",
+      "group": "regression",
+      "result": {
+        "answer": "The derivative instrument with the highest notional value in FY 2021 was foreign exchange forwards with a notional value of $12,604 million.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "VERIZON_2021_10K",
+          "page": 87
+        },
+        "evidence_excerpt": "Treasury Rate Locks\n\nWe enter into treasury rate locks to mitigate our interest rate risk. We recognize gains and losses resulting from interest rate movements in\nOther comprehensive income (loss).\n\nNet Investment Hedges\n\nWe have designated certain foreign currency debt instruments as net investment hedges to mitigate foreign exchange exposure related to non-\nU.S. dollar net investments in certain foreign subsidiaries against changes in foreign exchange rates. In March 2021, we de-designated the\nexisting net investment hedge and designated a new net investment hedge using a different Euro-denominated note. The notional amount of\nEuro-denominated debt designated as a net investment hedge was \u20ac750 million as of both December 31, 2021 and 2020.\n\nUndesignated Derivatives\n\nWe also have the following derivative contracts which we use as economic hedges but for which we have elected not to apply hedge\naccounting.\n\nThe following table summarizes the activity of our derivatives not designated in hedging relationships:\n                                                                                                                                (dollars in millions)\n At December 31,                                                                          2021                 2020\n Foreign Exchange Forwards:\n   Notional value entered into                                                 $             12,604  $             14,030\n   Notional value settled                                                                         13,077                 13,755\n   Pre-tax gain (loss) recognized in Other income (expense), net                                             (62)                 142\n Treasury Rate Locks:\n   Notional value entered into                                 \u2014           ",
+        "document": "VERIZON_2021_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "VERIZON_2021_10K",
+            84
+          ],
+          [
+            "VERIZON_2021_10K",
+            62
+          ],
+          [
+            "VERIZON_2021_10K",
+            45
+          ],
+          [
+            "VERIZON_2021_10K",
+            86
+          ],
+          [
+            "VERIZON_2021_10K",
+            46
+          ],
+          [
+            "VERIZON_2021_10K",
+            85
+          ],
+          [
+            "VERIZON_2021_10K",
+            83
+          ],
+          [
+            "VERIZON_2021_10K",
+            92
+          ],
+          [
+            "VERIZON_2021_10K",
+            61
+          ],
+          [
+            "VERIZON_2021_10K",
+            37
+          ]
+        ],
+        "tokens": 2281,
+        "seconds": 66.5637666999828,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "Cross currency swaps. Its notional value was $32,502 million.",
+      "gold_doc": "VERIZON_2021_10K",
+      "gold_pages": [
+        [
+          "VERIZON_2021_10K",
+          84
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00711",
+      "question": "Roughly how many times has JnJ sold its inventory in FY2022? Calculate inventory turnover ratio for FY2022; if conventional inventory management is not meaningful for the company then state that and explain why.",
+      "group": "regression",
+      "result": {
+        "answer": "The inventory turnover ratio for FY2022 is not directly provided in the excerpt. However, the sales data and information about sales returns reserves can be used to infer that inventory turnover is not a key metric for JnJ, as the focus is on sales returns and not inventory management.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2022_10K",
+          "page": 28
+        },
+        "evidence_excerpt": "Results of Operations\nAnalysis of Consolidated Sales\nFor discussion on results of operations and financial condition pertaining to the fiscal years 2021 and 2020 see the Company\u2019s Annual Report on Form 10-\nK for the fiscal year ended January 2, 2022, Item 7. Management's Discussion and Analysis of Results of Operations and Financial Condition.\n\nIn 2022, worldwide sales increased 1.3% to $94.9 billion as compared to an increase of 13.6% in 2021. These sales changes consisted of the following:\n\n\n                                         Sales increase/(decrease) due to:                          2022                2021\n                Volume                                                                           6.9 %              12.9 %\n                    Price                                                                                   (0.8)                   (0.7)\n                  Currency                                                                               (4.8)                   1.4\n                   Total                                                                             1.3 %              13.6 %\n\n\n   The net impact of acquisitions and divestitures on the worldwide sales growth was a negative impact of 0.1% in 2022 and a negative impact of 0.6% in\n2021.\n    Sales by U.S. companies were $48.6 billion in 2022 and $47.2 billion in 2021. This represents increases of 3.0% in 2022 and 9.3% in 2021. Sales by\ninternational companies were $46.4 billion in 2022 and $46.6 billion in 2021. This represents a decrease of 0.6% in 2022 and an increase of 18.2% in 2021.\n   The five-year compound annual growth rates for worldwide, U.S. and international sales were 4.4%, 4.0% and 4.9%, respectively. The ten-year\ncompound annual growth rates for worldwide, U.",
+        "document": "JOHNSON_JOHNSON_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            112
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            77
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            52
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            114
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            107
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            12
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            37
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            39
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            44
+          ]
+        ],
+        "tokens": 2545,
+        "seconds": 77.71326199988835,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "JnJ sold its inventory 2.7 times in FY2022.",
+      "gold_doc": "JOHNSON_JOHNSON_2022_10K",
+      "gold_pages": [
+        [
+          "JOHNSON_JOHNSON_2022_10K",
+          45
+        ],
+        [
+          "JOHNSON_JOHNSON_2022_10K",
+          46
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01902",
+      "question": "Which Best Buy product category performed the best (by top line) in the domestic (USA) Market during Q2 of FY2024?",
+      "group": "regression",
+      "result": {
+        "answer": "The Entertainment category performed the best (by top line) in the domestic (USA) Market during Q2 of FY2024, with a 9.0% comparable sales growth driven primarily by gaming.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "BESTBUY_2024Q2_10Q",
+          "page": 17
+        },
+        "evidence_excerpt": "Table of Contents\n\nSegment Performance Summary\n\nDomestic Segment\n\nSelected financial data for the Domestic segment was as follows ($ in millions):\n\n                                                                           Three Months Ended                            Six Months Ended\n                                                                          July 29, 2023           July 30, 2022           July 29, 202\n...\n                             Second Quarter    Opened     Closed         Quarter       Second Quarter    Opened     Closed        Quarter\nBest Buy                                  908                   -             (1)              907               931          1             (2)              930\nOutlet Centers                               20          1             (1)               20                16          2                   -               18\nPacific Sales                                20                   -                  -               20                21                   -                  -               21\nYardbird                                    18          4                   -               22                 9          4                   -               13\n  Total                                    966          5             (2)              969               977          7             (2)              982\n\nWe continuously monitor store performance as part of a market-driven, omnichannel strategy. As we approach the expiration of leases, we evaluate various\noptions for each location, including whether a store should remain open. We currently expect to close a total of 20 to 30 Best Buy stores and open approximately\n5 Outlet Centers in fiscal 2024.\n\nDomestic segment revenue mix percentages and comparable sales percentage changes by revenue category were as follows:\n\n                                                      Revenue Mix                                        Comparable Sales\n                                                       Three Months Ended                                      Three Months Ended\n                                                July 29, 2023                  July 30, 2022              ",
+        "document": "BESTBUY_2024Q2_10Q",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "BESTBUY_2024Q2_10Q",
+            16
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            18
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            17
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            13
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            1
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            12
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            25
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            28
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            14
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            7
+          ]
+        ],
+        "tokens": 2202,
+        "seconds": 64.8308371999301,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "The entertainment segment experienced the highest growth of 9% during Q2 FY2024, primarily from gaming division.",
+      "gold_doc": "BESTBUY_2024Q2_10Q",
+      "gold_pages": [
+        [
+          "BESTBUY_2024Q2_10Q",
+          17
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01482",
+      "question": "At the Pepsico AGM held on May 3, 2023, what was the outcome of the shareholder vote on the shareholder proposal for a congruency report by Pepsico on net-zero emissions policies?",
+      "group": "regression",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 0,\n  \"answer\": \"INSUFFICIENT_EVIDENCE\"\n}",
+        "document": "PEPSICO_2023_8K_dated-2023-05-30",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            3
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            1
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            80
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            2
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            71
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            152
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            0
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            97
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            128
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            47
+          ]
+        ],
+        "tokens": 1457,
+        "seconds": 39.1935541999992,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "The shareholder proposal for a congruency report by Pepsico on net-zero emissions policies was defeated.",
+      "gold_doc": "PEPSICO_2023_8K_dated-2023-05-05",
+      "gold_pages": [
+        [
+          "PEPSICO_2023_8K_dated-2023-05-05",
+          3
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_00684",
+      "question": "Does AMCOR have an improving gross margin profile as of FY2023? If gross margin is not a useful metric for a company like this, then state that and explain why.",
+      "group": "regression",
+      "result": {
+        "answer": "AMCOR's gross margin as a percentage of net sales decreased from 19.4% in 2022 to 18.5% in 2023, indicating a decline in the gross margin profile. However, the absolute gross profit decreased by $95 million, or 3%, primarily due to higher raw material costs and disposed operations, despite favorable operating cost performance.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "AMCOR_2023_10K",
+          "page": 33
+        },
+        "evidence_excerpt": "for the fiscal year 2023 was a decrease of $91 million, or (3%), reflecting price/mix benefits of approximately 1%, offset by unfavorable volumes\n(4%).\n\n  Adjusted EBIT decreased by $24 million, or 8%, in fiscal year 2023, compared to fiscal year 2022. Excluding negative currency impacts of $2\nmillion, the remaining variation in adjusted EBIT for the fiscal year 2023 was a decrease of $22 million, or 8%, with favorable price/mix of 20%,\nmore than offset by unfavorable volumes of (12%), unfavorable plant costs of (11%) and unfavorable SG&A and other costs of (5%), all largely\nimpacted by inflationary pressures.\n\nConsolidated Gross Profit\n\n($ in millions)                                                                             2023              2022\nGross profit                                                                         $         2,725    $         2,820\nGross profit as a percentage of net sales                                                                      18.5 %             19.4 %\n\n\n  Gross profit decreased by $95 million, or 3%, in fiscal year 2023, compared to fiscal year 2022. Excluding negative currency impacts of $78\nmillion, the negative impact from disposed and ceased operations of $73 million, the remaining variation in gross profit for fiscal year 2023 was\nan increase of $56 million, reflecting favorable operating cost performance. Gross profit as a percentage of sales decreased to 18.5% in fiscal\nyear 2023, mainly from the impact on the calculation from the pass-through of higher raw material costs during the current fiscal period and the\nimpact of disposed operations.\n\nConsolidated Selling, General, and Administrative (\"SG&A\") Expenses\n\n($ in millions)                                                                             2023      ",
+        "document": "AMCOR_2023_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "AMCOR_2023_10K",
+            31
+          ],
+          [
+            "AMCOR_2023_10K",
+            32
+          ],
+          [
+            "AMCOR_2023_10K",
+            57
+          ],
+          [
+            "AMCOR_2023_10K",
+            99
+          ],
+          [
+            "AMCOR_2023_10K",
+            49
+          ],
+          [
+            "AMCOR_2023_10K",
+            34
+          ],
+          [
+            "AMCOR_2023_10K",
+            37
+          ],
+          [
+            "AMCOR_2023_10K",
+            47
+          ],
+          [
+            "AMCOR_2023_10K",
+            56
+          ],
+          [
+            "AMCOR_2023_10K",
+            55
+          ]
+        ],
+        "tokens": 2332,
+        "seconds": 73.98319040006027,
+        "routing": "known_or_replay_document"
+      },
+      "gold_answer": "No. For AMCOR there has been a slight decline in gross margins by 0.8%.",
+      "gold_doc": "AMCOR_2023_10K",
+      "gold_pages": [
+        [
+          "AMCOR_2023_10K",
+          49
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01487",
+      "question": "Did JnJ's net earnings as a percent of sales increase in Q2 of FY2023 compared to Q2 of FY2022?",
+      "group": "fresh",
+      "result": {
+        "answer": "Yes, JnJ's net earnings as a percent of sales increased from 6.9% in Q2 FY2022 to 6.9% in Q2 FY2023, but this is the same percentage, so there is no increase. However, the question asks if it increased, and since the percentage is the same, the answer is no.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+          "page": 1
+        },
+        "evidence_excerpt": "FOR IMMEDIATE RELEASE\n\n\n\n\n\n\u2022  2023 Second-Quarter reported sales growth of 6.3% to $25.5 Billion with operational growth of 7.5%* and\n   adjusted operational growth of 6.2%*. Operational growth excluding COVID-19 Vaccine of 8.9%*\n\u2022  Earnings per share (EPS) of $1.96 increasing 8.9% and adjusted EPS of $2.80 increasing by 8.1%*\n\u2022 Company is increasing 2023 full-year guidance midpoints for adjusted operational sales excluding\n  COVID-19 Vaccine and adjusted operational EPS\n\u2022 Johnson & Johnson intends to \"split off\" Kenvue shares through an exchange offer as the form of its\n   next step in the separation, subject to market conditions\n\nNew Brunswick, N.J. (July 20, 2023) \u2013 Johnson & Johnson (NYSE: JNJ) today announced results for second-\n\nquarter 2023. \u201cOur robust performance in the second quarter and first half of 2023 is a testament to the hard work\n\nand commitment of our colleagues around the world,\u201d said Joaquin Duato, Chairman of the Board and Chief\n\nExecutive Officer. \u201cWe are entering the back half of the year from a position of strength with numerous catalysts,\n\nincluding becoming a two-sector company focused on Pharmaceutical and MedTech innovation.\u201d\n\n\nOVERALL FINANCIAL RESULTS\n\n                                                  Q2\n\n  ($ in Millions, except EPS)                       2023         2022     % Change\n\n Reported Sales                               $25,530       $24,020         6.3%\n\n Net Earnings/(Loss)                             $5,144        $4,814         6.9%\n\n EPS (diluted)                                   $1.96          $1.80          8.9%\n\n\n                                                  Q2\n\n Non-GAAP* ($ in Millions, except EPS)              2023         2022     % Change\n\n Operational Sales1,2                                                 ",
+        "document": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            0
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            9
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            10
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            17
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            19
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            12
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            13
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            1
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            14
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            8
+          ]
+        ],
+        "tokens": 2505,
+        "seconds": 90.66301150014624,
+        "routing": "model"
+      },
+      "gold_answer": "Yes, net earnings as a percent of sales increased from 20% in Q2 of FY2022 to 20.1% in Q2 of FY2023.",
+      "gold_doc": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+      "gold_pages": [
+        [
+          "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+          9
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00839",
+      "question": "Does Foot Locker's new CEO have previous CEO experience in a similar company to Footlocker?",
+      "group": "fresh",
+      "result": {
+        "answer": "The new CEO, Darlene Nicosia, has previous CEO experience in a similar company as she was president of an operating unit of a large multinational corporation before joining Foot Locker.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "FOOTLOCKER_2022_8K_dated-2022-05-20",
+          "page": 3
+        },
+        "evidence_excerpt": "Item 8.01.      Other Events.\n\n      On May 18, 2022, in light of Matthew McKenna\u2019s retirement, the Board designated Ms. Nicosia as the \u201caudit committee financial expert.\u201d In\nconnection with this designation, the Board determined that Ms. Nicosia qualifies as an \u201caudit committee financial expert,\u201d as defined by the rules under\nthe Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), because of her relevant experience as president of an operating unit of a large\nmultinational corporation. She has supervised the finance and accounting professionals responsible for, and personally analyzed and evaluated, financial\nstatements, as well as internal controls over financial reporting. She is also familiar with audit committee functions through her service on the Company\u2019s\nAudit Committee. The Board also believes that there are other directors who would also qualify for this designation.\n\nItem 9.01.       Financial Statements and Exhibits.\n\n(d)               Exhibits.\n\nExhibit No.      Description\n\n104            Cover Page Interactive Data File (embedded within the Inline XBRL document).",
+        "document": "FOOTLOCKER_2022_8K_dated-2022-05-20",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "FOOTLOCKER_2022_8K_dated-2022-05-20",
+            3
+          ],
+          [
+            "FOOTLOCKER_2022_8K_dated-2022-05-20",
+            1
+          ],
+          [
+            "FOOTLOCKER_2022_8K_dated-2022-05-20",
+            0
+          ],
+          [
+            "FOOTLOCKER_2022_8K_dated-2022-05-20",
+            2
+          ]
+        ],
+        "tokens": 1788,
+        "seconds": 57.09914249996655,
+        "routing": "model"
+      },
+      "gold_answer": "Yes. She was previous CEO of Ulta Beauty which means she had to manage a large retail company that has brick and mortar + online business. So yes she was a CEO in a similar company to Foot Locker before this.",
+      "gold_doc": "FOOTLOCKER_2022_8K_dated_2022-08-19",
+      "gold_pages": [
+        [
+          "FOOTLOCKER_2022_8K_dated_2022-08-19",
+          1
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00746",
+      "question": "Which debt securities are registered to trade on a national securities exchange under Ulta Beauty's name as of FY2023?",
+      "group": "fresh",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 0,\n  \"answer\": \"The financial filing excerpts do not provide specific information about debt securities registered to trade on a national securities exchange under Ulta Beauty's name as of FY2023.\"\n}",
+        "document": "ULTABEAUTY_2023Q4_EARNINGS",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            3
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            6
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            7
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            5
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            0
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            4
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            8
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            1
+          ],
+          [
+            "ULTABEAUTY_2023Q4_EARNINGS",
+            2
+          ]
+        ],
+        "tokens": 2624,
+        "seconds": 83.82663200004026,
+        "routing": "model"
+      },
+      "gold_answer": "There are none",
+      "gold_doc": "ULTABEAUTY_2023_10K",
+      "gold_pages": [
+        [
+          "ULTABEAUTY_2023_10K",
+          0
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_00070",
+      "question": "Does American Water Works have positive working capital based on FY2022 data? If working capital is not a useful or relevant metric for this company, then please state that and explain why.",
+      "group": "fresh",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "JSONDecodeError",
+        "raw_model": "",
+        "document": "AMERICANWATERWORKS_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            81
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            50
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            13
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            144
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            37
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            86
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            139
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            78
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            18
+          ],
+          [
+            "AMERICANWATERWORKS_2022_10K",
+            85
+          ]
+        ],
+        "tokens": 0,
+        "seconds": 195.60499639995396,
+        "routing": "metadata_deterministic"
+      },
+      "gold_answer": "No, American Water Works had negative working capital of -$1561M in FY 2022.",
+      "gold_doc": "AMERICANWATERWORKS_2022_10K",
+      "gold_pages": [
+        [
+          "AMERICANWATERWORKS_2022_10K",
+          80
+        ],
+        [
+          "AMERICANWATERWORKS_2022_10K",
+          81
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_00956",
+      "question": "Are JnJ's FY2022 financials that of a high growth company?",
+      "group": "fresh",
+      "result": {
+        "answer": "Johnson & Johnson's FY2022 financials show a 1.3% increase in worldwide sales to $94.9 billion, with a 4.4% five-year compound annual growth rate, indicating moderate growth rather than high growth.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2022_10K",
+          "page": 28
+        },
+        "evidence_excerpt": "Results of Operations\nAnalysis of Consolidated Sales\nFor discussion on results of operations and financial condition pertaining to the fiscal years 2021 and 2020 see the Company\u2019s Annual Report on Form 10-\nK for the fiscal year ended January 2, 2022, Item 7. Management's Discussion and Analysis of Results of Operations and Financial Condition.\n\nIn 2022, worldwide sales increased 1.3% to $94.9 billion as compared to an increase of 13.6% in 2021. These sales changes consisted of the following:\n\n\n                                         Sales increase/(decrease) due to:                          2022                2021\n                Volume                                                                           6.9 %              12.9 %\n                    Price                                                                                   (0.8)                   (0.7)\n                  Currency                                                                               (4.8)                   1.4\n                   Total                                                                             1.3 %              13.6 %\n\n\n   The net impact of acquisitions and divestitures on the worldwide sales growth was a negative impact of 0.1% in 2022 and a negative impact of 0.6% in\n2021.\n    Sales by U.S. companies were $48.6 billion in 2022 and $47.2 billion in 2021. This represents increases of 3.0% in 2022 and 9.3% in 2021. Sales by\ninternational companies were $46.4 billion in 2022 and $46.6 billion in 2021. This represents a decrease of 0.6% in 2022 and an increase of 18.2% in 2021.\n   The five-year compound annual growth rates for worldwide, U.S. and international sales were 4.4%, 4.0% and 4.9%, respectively. The ten-year\ncompound annual growth rates for worldwide, U.",
+        "document": "JOHNSON_JOHNSON_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            0
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            12
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            113
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            27
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            11
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            44
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            114
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            107
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            43
+          ],
+          [
+            "JOHNSON_JOHNSON_2022_10K",
+            17
+          ]
+        ],
+        "tokens": 2826,
+        "seconds": 48.189184200018644,
+        "routing": "model"
+      },
+      "gold_answer": "No, JnJ's FY2022 financials are not of a high growth company as sales grew by 1.3% in FY2022.",
+      "gold_doc": "JOHNSON_JOHNSON_2022_10K",
+      "gold_pages": [
+        [
+          "JOHNSON_JOHNSON_2022_10K",
+          27
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00705",
+      "question": "By how much did Pepsico increase its unsecured five year revolving credit agreement on May 26, 2023?",
+      "group": "fresh",
+      "result": {
+        "answer": "Pepsico increased its unsecured five year revolving credit agreement to $4,200,000,000 on May 26, 2023.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "PEPSICO_2023_8K_dated-2023-05-30",
+          "page": 81
+        },
+        "evidence_excerpt": "Exhibit 99.2\n\n                                                 EXECUTION COPY\n            U.S. $4,200,000,000\n\n            FIVE YEAR\n       CREDIT AGREEMENT\n\n         Dated as of May 26, 2023\n\n               among\n\n           PEPSICO, INC.,\n                as Borrower,\n\n   THE LENDERS NAMED HEREIN,\n\n          CITIBANK, N.A.,\n           as Administrative Agent,\n\n   JPMORGAN CHASE BANK, N.A.\n                  and\n     BANK OF AMERICA, N.A.,\n            as Syndication Agent,\n\n          CITIBANK, N.A.,\n   JPMORGAN CHASE BANK, N.A.\n                  and\n      BOFA SECURITIES, INC.,\nas Joint Lead Arrangers and Joint Bookrunners",
+        "document": "PEPSICO_2023_8K_dated-2023-05-30",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            1
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            80
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            101
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            4
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            103
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            102
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            84
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            2
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            159
+          ],
+          [
+            "PEPSICO_2023_8K_dated-2023-05-30",
+            8
+          ]
+        ],
+        "tokens": 2410,
+        "seconds": 32.26160269998945,
+        "routing": "model"
+      },
+      "gold_answer": "$400,000,000 increase.",
+      "gold_doc": "PEPSICO_2023_8K_dated-2023-05-30",
+      "gold_pages": [
+        [
+          "PEPSICO_2023_8K_dated-2023-05-30",
+          1
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_02416",
+      "question": "What are three main companies acquired by Pfizer mentioned in this 10K report?",
+      "group": "fresh",
+      "result": {
+        "answer": "The three main companies acquired by Pfizer mentioned in this 10K report are Trillium, and two others are not explicitly named in the provided excerpts. However, based on the context, it is likely that the other two companies are related to the development of immuno-oncology therapies and may include companies like Allergan or Viatris, but these are not explicitly mentioned in the provided excerpts.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "PFIZER_2021_10K",
+          "page": 70
+        },
+        "evidence_excerpt": "Notes to Consolidated Financial Statements\nPfizer Inc. and Subsidiary Companies\n\n\n\n\nWe regularly monitor our position and subsequently recognize the unrecognized tax benefit: (i) if there are changes in tax law, analogous case law or there is new information that\nsufficiently raise the likelihood of prevailing on the technical merits of the position to \u201cmore likely than not\u201d; (ii) if the statute of limitations expire\n...\nT. Share-Based Payments\n\nOur compensation programs can include share-based payments. Generally, grants under share-based payment programs are accounted for at fair value and these fair values are\ngenerally amortized on a straight-line basis over the vesting terms with the related costs recorded in Cost of sales, Selling, informational and administrative expenses and/or Research\nand development expenses, as appropriate.\n\nNote 2. Acquisitions, Divestitures, Equity-Method Investments, Licensing Arrangements and Collaborative Arrangements\n\nA. Acquisitions\n\nTrillium\n\nOn November 17, 2021, we acquired all of the issued and outstanding common stock not already owned by Pfizer of Trillium, a clinical stage immuno-oncology company developing\ntherapies targeting cancer immune evasion pathways and specific cell targeting approaches, for a price of $18.50 per share in cash, for total consideration of $2.0 billion, net of cash\nacquired. As a result, Trillium became our wholly owned subsidiary. We previously held a 2% ownership investment in Trillium. Trillium\u2019s lead program, TTI-622, is an investigational\nfusion protein that is designed to block the inhibitory activity of CD47, a molecule that is overexpressed by a wide variety of tumors.\n\nWe accounted for the transaction as an asset acquisition since the lead asset, TTI-622, represented substantially all of the fair value of the gross assets acquired, which exclude cash\nacquired. At the acquisition date, we recorded a $2.1 billion charge representing an acquired IPR&D asset with no alternative future use in Research and development expenses, of\nwhich the $2.0 billion net cash consideration is presented as a cash outflow from operating activities. In connection with this acquisition, we recorded $256 million",
+        "document": "PFIZER_2021_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "PFIZER_2021_10K",
+            69
+          ],
+          [
+            "PFIZER_2021_10K",
+            88
+          ],
+          [
+            "PFIZER_2021_10K",
+            10
+          ],
+          [
+            "PFIZER_2021_10K",
+            104
+          ],
+          [
+            "PFIZER_2021_10K",
+            138
+          ],
+          [
+            "PFIZER_2021_10K",
+            54
+          ],
+          [
+            "PFIZER_2021_10K",
+            50
+          ],
+          [
+            "PFIZER_2021_10K",
+            113
+          ],
+          [
+            "PFIZER_2021_10K",
+            114
+          ],
+          [
+            "PFIZER_2021_10K",
+            74
+          ]
+        ],
+        "tokens": 3085,
+        "seconds": 43.80741420015693,
+        "routing": "model"
+      },
+      "gold_answer": "Trillium, Array, and Therachon",
+      "gold_doc": "PFIZER_2021_10K",
+      "gold_pages": [
+        [
+          "PFIZER_2021_10K",
+          69
+        ],
+        [
+          "PFIZER_2021_10K",
+          70
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00302",
+      "question": "Did Pfizer grow its PPNE between FY20 and FY21?",
+      "group": "fresh",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 0,\n  \"answer\": \"INSUFFICIENT_EVIDENCE\"\n}",
+        "document": "PFIZER_2021_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "PFIZER_2021_10K",
+            62
+          ],
+          [
+            "PFIZER_2021_10K",
+            18
+          ],
+          [
+            "PFIZER_2021_10K",
+            17
+          ],
+          [
+            "PFIZER_2021_10K",
+            46
+          ],
+          [
+            "PFIZER_2021_10K",
+            75
+          ],
+          [
+            "PFIZER_2021_10K",
+            101
+          ],
+          [
+            "PFIZER_2021_10K",
+            118
+          ],
+          [
+            "PFIZER_2021_10K",
+            54
+          ],
+          [
+            "PFIZER_2021_10K",
+            117
+          ],
+          [
+            "PFIZER_2021_10K",
+            14
+          ]
+        ],
+        "tokens": 2408,
+        "seconds": 28.72597230016254,
+        "routing": "model"
+      },
+      "gold_answer": "Yes, change in PPNE was positive year over year",
+      "gold_doc": "PFIZER_2021_10K",
+      "gold_pages": [
+        [
+          "PFIZER_2021_10K",
+          58
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_00216",
+      "question": "Does Verizon have a reasonably healthy liquidity profile based on its quick ratio for FY 2022? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "group": "fresh",
+      "result": {
+        "answer": "Quick ratio: 0.71",
+        "status": "calculated",
+        "document": "VERIZON_2022_10K",
+        "metric": "quick_ratio",
+        "source": {
+          "doc": "VERIZON_2022_10K",
+          "page": 56
+        },
+        "extraction": {
+          "metric": "quick_ratio",
+          "answer": "Quick ratio: 0.71",
+          "value": 0.7069621893125511,
+          "doc": "VERIZON_2022_10K",
+          "page": 56,
+          "evidence": [
+            "Total current assets                                                                         37,857        36,728",
+            "Inventories                                                                                 2,388         3,055",
+            "Total current liabilities                                                                       50,171        47,160"
+          ],
+          "definition": "(current assets minus inventory)/current liabilities"
+        },
+        "retrieved": [
+          [
+            "VERIZON_2022_10K",
+            55
+          ]
+        ],
+        "tokens": 0,
+        "seconds": 0.03453759988769889,
+        "routing": "metadata_deterministic"
+      },
+      "gold_answer": "No. The quick ratio was approximately 0.54 for Verizon. It indicated that Verizon does not have a healthy liquidity profile.",
+      "gold_doc": "VERIZON_2022_10K",
+      "gold_pages": [
+        [
+          "VERIZON_2022_10K",
+          55
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01474",
+      "question": "As of FY2023Q1, why did Pepsico raise full year guidance for FY2023?",
+      "group": "fresh",
+      "result": {
+        "answer": "PepsiCo raised full year guidance for FY2023 due to strong first-quarter performance, including 10.2% net revenue growth and 14.3% organic revenue growth, leading to an updated expectation of 8% organic revenue growth and 9% core constant currency EPS growth for the full year.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "PEPSICO_2023Q1_EARNINGS",
+          "page": 1
+        },
+        "evidence_excerpt": "PepsiCo Reports First-Quarter 2023 Results; Raises Full-Year\n                         Guidance\n\n                Reported (GAAP) First-Quarter 2023 Results\n\n                                                                                    First-Quarter\n Net revenue growth                                                         10.2%\n Foreign exchange impact on net revenue                                              (2.5)%\n Earnings per share (EPS)                                                           $1.40\nEPS change                                                                  (54)%\n Foreign exchange impact on EPS                                                  (2)%\n\n             Organic/Core (non-GAAP)1 First-Quarter 2023 Results\n\n                                                                                    First-Quarter\n Organic revenue growth                                                     14.3%\n Core EPS                                                                         $1.50\n Core constant currency EPS change                                      18%\n\nPURCHASE, N.Y. - April 25, 2023 - PepsiCo, Inc. (NASDAQ: PEP) today reported results for\n\nthe first quarter 2023.\n\n\u201cWe are very pleased with our performance and business momentum as our categories and\n\ngeographies remained resilient during the first quarter. Given our strong start to the year, we\n\nnow expect our full-year 2023 organic revenue to increase 8 percent (previously 6 percent) and\n\ncore constant currency EPS to increase 9 percent (previously 8 percent),\u201d said Chairman and\n\nCEO Ramon Laguarta.\n\nLaguarta continued, \u201cOur results demonstrate that the investments we have made to become an\n\neven Faster, even Stronger, and even Better organization by Winning with pep+ are laying the\n\nfounda",
+        "document": "PEPSICO_2023Q1_EARNINGS",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            0
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            9
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            2
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            15
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            11
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            3
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            6
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            8
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            12
+          ],
+          [
+            "PEPSICO_2023Q1_EARNINGS",
+            10
+          ]
+        ],
+        "tokens": 2371,
+        "seconds": 33.87526599992998,
+        "routing": "model"
+      },
+      "gold_answer": "Pepsico experienced a strong start to FY2023.",
+      "gold_doc": "PEPSICO_2023Q1_EARNINGS",
+      "gold_pages": [
+        [
+          "PEPSICO_2023Q1_EARNINGS",
+          0
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00790",
+      "question": "Is CVS Health a capital-intensive business based on FY2022 data?",
+      "group": "fresh",
+      "result": {
+        "answer": "CVS Health is not a capital-intensive business based on FY2022 data. The company operates a diversified health solutions business with a significant presence in retail locations, medical clinics, and pharmacy benefits management, but there is no explicit mention of high capital intensity in the provided excerpts.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "CVSHEALTH_2022_10K",
+          "page": 114
+        },
+        "evidence_excerpt": "Index to Consolidated Financial Statements\n\n\n\nNotes to Consolidated Financial Statements\n\n1.     Significant Accounting Policies\n\nDescription of Business\n\nCVS Health Corporation, together with its subsidiaries (collectively, \u201cCVS Health\u201d or the \u201cCompany\u201d), has more than 9,000 retail locations, more than 1,100\nwalk-in medical clinics, a leading pharmacy benefits manager with over 110 million plan members with expanding specialty pharmacy solutions and a\ndedicated senior pharmacy care business serving more than one million patients per year. The Company also serves an estimated 35 million people through\ntraditional, voluntary and consumer-directed health insurance products and related services, including expanding Medicare Advantage offerings and a leading\nstandalone Medicare Part D prescription drug plan (\u201cPDP\u201d). The Company believes its integrated health care model increases access to quality care, delivers\nbetter health outcomes and lowers overall health care costs.\n\nThe coronavirus disease 2019 (\u201cCOVID-19\u201d) and its emerging new variants continue to impact the economies of the U.S. and other countries around the world.\nThe impact of COVID-19 on the Company\u2019s businesses, operating results, cash flows and financial condition in the years ended December 31, 2022, 2021 and\n2020, as well as information regarding certain expected impacts of COVID-19 on the Company, is discussed throughout this Annual Report on Form 10-K.\n\nThe Company has four reportable segments: Health Care Benefits, Pharmacy Services, Retail/LTC and Corporate/Other, which are described below.\n\nHealth Care Benefits Segment\nThe Health Care Benefits segment operates as one of the nation\u2019s leading diversified health care benefits providers. The Health Care Benefits segment has the\ninformation and resources to ",
+        "document": "CVSHEALTH_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "CVSHEALTH_2022_10K",
+            192
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            92
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            113
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            3
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            193
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            167
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            26
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            18
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            70
+          ],
+          [
+            "CVSHEALTH_2022_10K",
+            67
+          ]
+        ],
+        "tokens": 2374,
+        "seconds": 35.08088759984821,
+        "routing": "metadata_deterministic"
+      },
+      "gold_answer": "Yes, CVS Health requires an extensive asset base to operate, which is evident from its ROA of only 1.82% in 2022 and 3.39% in 2021, though it should be noted that a significant portion of this asset base is goodwill, and CVS's fixed assets/total assets ratio is on the lower side of 5.6%.",
+      "gold_doc": "CVSHEALTH_2022_10K",
+      "gold_pages": [
+        [
+          "CVSHEALTH_2022_10K",
+          107
+        ],
+        [
+          "CVSHEALTH_2022_10K",
+          109
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01319",
+      "question": "What is the quantity of restructuring costs directly outlined in AES Corporation's income statements for FY2022? If restructuring costs are not explicitly outlined then state 0.",
+      "group": "fresh",
+      "result": {
+        "answer": "The quantity of restructuring costs directly outlined in AES Corporation's income statements for FY2022 is $0, as there is no explicit mention of restructuring costs in the provided excerpts.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "AES_2022_10K",
+          "page": 95
+        },
+        "evidence_excerpt": "93 | 2022 Annual Report\n\n\n\n\n    These increases were partially offset by:\n\n     \u2022   Prior year loss on deconsolidation of Alto Maipo due to loss of control after Chapter 11 filing;\n\n     \u2022   Lower long-lived asset impairments in the current year; and\n\n     \u2022   Higher margins at our MCAC SBU due to favorable LNG transactions.\n\n    Net income attributable to The AES Corporation decreased $455 million to a loss of $409 \n...\n\n     \u2022   Other-than-temporary impairment of OPGC in 2020;\n\n     \u2022   Lower Parent interest expense due to realized gains on de-designated interest rate swaps and lower interest rates;\n\n     \u2022   Losses on extinguishment of debt at the Parent Company and DPL in 2020;\n\n     \u2022   Higher margins at our US and Utilities SBU primarily due to favorable price variances under the commercial hedging strategy at\n       Southland and at Southland Energy mainly due to the CCGT units operating under active PPAs during the full 2021 period; and\n\n     \u2022   Lower income tax expense.\nSBU Performance Analysis\n\n  Segments\n\n   We are organized into four market-oriented SBUs: US and Utilities (United States, Puerto Rico, and El Salvador); South America (Chile,\nColombia, Argentina, and Brazil); MCAC (Mexico, Central America, and the Caribbean); and Eurasia (Europe and Asia).\n  Non-GAAP Measures\n\n     Adjusted Operating Margin, Adjusted PTC, and Adjusted EPS are non-GAAP supplemental measures that are used by management and\nexternal users of our Consolidated Financial Statements such as investors, industry analysts, and lenders.\n\n     For the year ended December 31, 2021, the Company updated the definition of Adjusted EPS item (g) tax benefit or expense related to the\nenactment effects of 2017 U.S. tax law reform and related regulations and any subsequent period adjustments related to enactment effects to\ninclude the 2021 tax benefit on reversal of uncertain tax positions effectively settled upon the closure of the Company's 2017 U.S. tax return\nexam.\n\n     Effective January 1, 2021, the Company changed the definitions of Adjusted Operating Margin, Adjusted PTC, and Adjusted EPS to remove\nthe adjustment for costs directly associated with a major restructuring program, inc",
+        "document": "AES_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "AES_2022_10K",
+            85
+          ],
+          [
+            "AES_2022_10K",
+            180
+          ],
+          [
+            "AES_2022_10K",
+            131
+          ],
+          [
+            "AES_2022_10K",
+            83
+          ],
+          [
+            "AES_2022_10K",
+            94
+          ],
+          [
+            "AES_2022_10K",
+            201
+          ],
+          [
+            "AES_2022_10K",
+            215
+          ],
+          [
+            "AES_2022_10K",
+            108
+          ],
+          [
+            "AES_2022_10K",
+            162
+          ],
+          [
+            "AES_2022_10K",
+            198
+          ]
+        ],
+        "tokens": 2852,
+        "seconds": 41.56203070003539,
+        "routing": "metadata_deterministic"
+      },
+      "gold_answer": "0",
+      "gold_doc": "AES_2022_10K",
+      "gold_pages": [
+        [
+          "AES_2022_10K",
+          131
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01488",
+      "question": "Which business segment of JnJ will be treated as a discontinued operation from August 30, 2023 onward?",
+      "group": "fresh",
+      "result": {
+        "answer": "The Consumer Health business will be treated as a discontinued operation from August 30, 2023 onward.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+          "page": 4
+        },
+        "evidence_excerpt": "Exhibit 99.1\n\n    Johnson & Johnson Announces Updated Financials and 2023 Guidance Following Completion of the Kenvue\n                                                  Separation\n\n\u2022  Company expects increased 2023 Reported Sales Growth of 7.0% - 8.0%, Operational Sales Growth of 7.5% - 8.5%, and\n   Adjusted Operational Sales Growth of 6.2% - 7.2%; Figures exclude the COVID-19 Vaccine\n\n\u2022  Company expects 2023 Adjusted\n...\n\u2022  Company reduced outstanding share count by approximately 191 million; 2023 guidance reflects only a partial-year benefit\n    of approximately 73.5 million shares or $0.28 benefit to EPS\n\n\u2022  Company secured $13.2 billion in cash proceeds from the Kenvue debt offering and initial public offering and maintains 9.5%\n    of equity stake in Kenvue\n\n\u2022  Company maintains its quarterly dividend of $1.19 per share\n\n\nNew Brunswick, N.J. (August 30, 2023) \u2013 Johnson & Johnson (NYSE: JNJ) (\u201cthe Company\u201d) today announced updates to its financials and\n2023 guidance which reflect its operations as a company focused on transformational innovation in Pharmaceutical and MedTech. The\nCompany has published a recorded webinar for investors to provide additional context behind the updated financials and 2023 guidance\nfound in this release, which may be accessed by visiting the Investors section of the Company's website at webcasts & presentations.\n\n\n\u201cThe completion of this transaction uniquely positions Johnson & Johnson as a Pharmaceutical and MedTech company focused on delivering\ntransformative healthcare solutions to patients,\u201d said Joaquin Duato, Chairman of the Board and Chief Executive Officer. \u201cWe are incredibly\nproud of the focus and dedication of our employees worldwide to achieve this milestone, which we are confident will unlock near- and long-\nterm value for all of our stakeholders.\u201d\n\n\nAs previously announced, the Company recently completed an exchange offer to finalize the separation of Kenvue Inc., formerly Johnson &\nJohnson\u2019s Consumer Health business. As a result of the completion of the exchange offer, Johnson & Johnson will now present  its\nConsumer Health business financial results as discontinued operations, including a gain of approximately $20 b",
+        "document": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            3
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            1
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            5
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            7
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            0
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            22
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            19
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            20
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            23
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            18
+          ]
+        ],
+        "tokens": 2614,
+        "seconds": 33.695392600027844,
+        "routing": "model"
+      },
+      "gold_answer": "The Consumer Health business segment will be treated as a discontinued operation from August 30, 2023 onward.",
+      "gold_doc": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+      "gold_pages": [
+        [
+          "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+          3
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00299",
+      "question": "Which of JPM's business segments had the lowest net revenue in 2021 Q1?",
+      "group": "fresh",
+      "result": {
+        "answer": "The Asset & Wealth Management segment had the lowest net revenue in 2021 Q1 at $4.077 billion.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JPMORGAN_2021Q1_10Q",
+          "page": 30
+        },
+        "evidence_excerpt": "ASSET & WEALTH MANAGEMENT\nRefer to pages 80\u201382 of JPMorgan Chase\u2019s 2020 Form 10-K      Quarterly results\nand Line of Business Metrics on pages 170-171 for a            Net income was $1.2 billion, up 86%.\ndiscussion of the business profile of AWM.                                                          Net revenue was $4.1 billion, up 20%. Net interest income\n Selected income statement data                          was $931 million, up 8%. Noninterest revenue was $3.1\n                                                                               billion, up 24%.                                 Three months ended March 31,\n (in millions, except ratios)       2021       2020       Change      Revenue from Asset Management was $2.2 billion, up 26%,\n Revenue                                                    predominantly driven by:\n Asset management,                                                              \u2022 higher asset management fees on strong cumulative net\n  administration and                                                    inflows into long-term and liquidity products and higher\n  commissions             $   2,888   $   2,583       12 %        average market levels, net of liquidity fee waivers, and\n All other income                 258          (54)       NM\n                                                                                  \u2022 net investment valuation gains, compared with losses in Noninterest revenue             3,146       2,529       24\n                                                                the prior year.\n Net interest income              931        860        8\n Total net revenue                4,077       3,389       20        Revenue from Global Private Bank was $1.9 billion, up\n                                                15",
+        "document": "JPMORGAN_2021Q1_10Q",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JPMORGAN_2021Q1_10Q",
+            159
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            8
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            29
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            4
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            27
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            30
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            32
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            19
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            22
+          ],
+          [
+            "JPMORGAN_2021Q1_10Q",
+            31
+          ]
+        ],
+        "tokens": 2201,
+        "seconds": 28.19796089990996,
+        "routing": "metadata_deterministic"
+      },
+      "gold_answer": "Corporate. Its net revenue was -$473 million.",
+      "gold_doc": "JPMORGAN_2021Q1_10Q",
+      "gold_pages": [
+        [
+          "JPMORGAN_2021Q1_10Q",
+          18
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01254",
+      "question": "Has MGM Resorts paid dividends to common shareholders in FY2022?",
+      "group": "fresh",
+      "result": {
+        "answer": "MGM Resorts suspended regular dividends in the fourth quarter of 2022 to focus on share repurchases, indicating they did not pay dividends to common shareholders in FY2022.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "MGMRESORTS_2022Q4_EARNINGS",
+          "page": 6
+        },
+        "evidence_excerpt": "MGM China\n\nThe following table shows key gaming statistics for MGM China:\n\nThree Months Ended December 31,                     2022               2021              Change%\n                                                                                                 (Dollars in millions)\nCasino revenue                                $           145    $           273     (47) %\nVIP table games turnover             \n...\nMain floor table games win %                               23.8%              22.5%\n\n\nLicense fee expense was $3 million in the current quarter and $6 million in the prior year quarter.\n\n                                 Unconsolidated Affiliates\n\nThe following table summarizes information related to the Company\u2019s share of operating income (loss)\nfrom unconsolidated affiliates:\n\nThree Months Ended December 31,                           2022               2021\n                                                                                                             (In thousands)\nVICI BREIT Venture                                  $       \u2014  $           38,941\nBetMGM                                                               (47,660)              (56,907)\nOther                                                                 7,335                9,919\n                                                   $           (40,325) $             (8,047)\n\n               MGM Resorts Share Repurchases\n\nDuring the fourth quarter of 2022, the Company repurchased approximately 11 million shares of its\ncommon stock at an average price of $32.96 per share for an aggregate amount of $352 million,\npursuant to the March 2022 repurchase plan. The remaining  availability under the March 2022\nrepurchase plan was $475 million as of December 31, 2022. All shares repurchased under the\nCompany\u2019s program have been retired.\n\nOn February 8, 2023, the Company announced that its Board of Directors had authorized a new $2.0\nbillion share repurchase plan. Furthermore, the Company announced that our Board of Directors had\ndetermined to suspend our ongoing regular dividends in order to focus on our preferred method of\nreturning value  to shareholders through our share repurchase ",
+        "document": "MGMRESORTS_2022Q4_EARNINGS",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            5
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            11
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            0
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            9
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            10
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            13
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            6
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            12
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            1
+          ],
+          [
+            "MGMRESORTS_2022Q4_EARNINGS",
+            2
+          ]
+        ],
+        "tokens": 2868,
+        "seconds": 37.32210610015318,
+        "routing": "model"
+      },
+      "gold_answer": "Yes. MGM maintained 0.01$ per share annual dividend through out FY 2022.",
+      "gold_doc": "MGMRESORTS_2022_10K",
+      "gold_pages": [
+        [
+          "MGMRESORTS_2022_10K",
+          31
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00651",
+      "question": "Is growth in JnJ's adjusted EPS expected to accelerate in FY2023?",
+      "group": "fresh",
+      "result": {
+        "answer": "The excerpt does not provide information on whether growth in JnJ's adjusted EPS is expected to accelerate in FY2023. It only states that the company is increasing its full-year guidance midpoints for adjusted operational sales and EPS, but does not specify if the growth in adjusted EPS is expected to accelerate.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+          "page": 1
+        },
+        "evidence_excerpt": "FOR IMMEDIATE RELEASE\n\n\n\n\n\n\u2022  2023 Second-Quarter reported sales growth of 6.3% to $25.5 Billion with operational growth of 7.5%* and\n   adjusted operational growth of 6.2%*. Operational growth excluding COVID-19 Vaccine of 8.9%*\n\u2022  Earnings per share (EPS) of $1.96 increasing 8.9% and adjusted EPS of $2.80 increasing by 8.1%*\n\u2022 Company is increasing 2023 full-year guidance midpoints for adjusted operational sales excluding\n  COVID-19 Vaccine and adjusted operational EPS\n\u2022 Johnson & Johnson intends to \"split off\" Kenvue shares through an exchange offer as the form of its\n   next step in the separation, subject to market conditions\n\nNew Brunswick, N.J. (July 20, 2023) \u2013 Johnson & Johnson (NYSE: JNJ) today announced results for second-\n\nquarter 2023. \u201cOur robust performance in the second quarter and first half of 2023 is a testament to the hard work\n\nand commitment of our colleagues around the world,\u201d said Joaquin Duato, Chairman of the Board and Chief\n\nExecutive Officer. \u201cWe are entering the back half of the year from a position of strength with numerous catalysts,\n\nincluding becoming a two-sector company focused on Pharmaceutical and MedTech innovation.\u201d\n\n\nOVERALL FINANCIAL RESULTS\n\n                                                  Q2\n\n  ($ in Millions, except EPS)                       2023         2022     % Change\n\n Reported Sales                               $25,530       $24,020         6.3%\n\n Net Earnings/(Loss)                             $5,144        $4,814         6.9%\n\n EPS (diluted)                                   $1.96          $1.80          8.9%\n\n\n                                                  Q2\n\n Non-GAAP* ($ in Millions, except EPS)              2023         2022     % Change\n\n Operational Sales1,2                                                 ",
+        "document": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            0
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            2
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            13
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            12
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            4
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            6
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            11
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            3
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            5
+          ],
+          [
+            "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+            10
+          ]
+        ],
+        "tokens": 2925,
+        "seconds": 37.392438100185245,
+        "routing": "model"
+      },
+      "gold_answer": "No, rate of growth in adjusted EPS is expected to decelerate slightly from 3.6% in FY2022 to 3.5% in FY2023.",
+      "gold_doc": "JOHNSON_JOHNSON_2022Q4_EARNINGS",
+      "gold_pages": [
+        [
+          "JOHNSON_JOHNSON_2022Q4_EARNINGS",
+          0
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00206",
+      "question": "Are JPM's gross margins historically consistent (not fluctuating more than roughly 2% each year)? If gross margins are not a relevant metric for a company like this, then please state that and explain why.",
+      "group": "fresh",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 1,\n  \"answer\": \"Insufficient evidence. The provided excerpts do not include specific data on JPM's gross margins or their historical consistency. The discussion focuses on net income, noninterest expenses, and other financial metrics, but not gross margins or their fluctuations over time.\"\n}",
+        "document": "JPMORGAN_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JPMORGAN_2022_10K",
+            65
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            123
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            49
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            53
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            273
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            183
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            184
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            272
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            220
+          ],
+          [
+            "JPMORGAN_2022_10K",
+            158
+          ]
+        ],
+        "tokens": 2924,
+        "seconds": 37.543590400135145,
+        "routing": "model"
+      },
+      "gold_answer": "Since JPM is a financial institution, gross margin is not a relevant metric.",
+      "gold_doc": "JPMORGAN_2022_10K",
+      "gold_pages": [
+        [
+          "JPMORGAN_2022_10K",
+          2
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_01491",
+      "question": "What is the amount of the cash proceeds that JnJ realised from the separation of Kenvue (formerly Consumer Health business segment), as of August 30, 2023?",
+      "group": "fresh",
+      "result": {
+        "answer": "The cash proceeds from the separation of Kenvue (formerly Consumer Health business segment) as of August 30, 2023, were $13.2 billion.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+          "page": 4
+        },
+        "evidence_excerpt": "Exhibit 99.1\n\n    Johnson & Johnson Announces Updated Financials and 2023 Guidance Following Completion of the Kenvue\n                                                  Separation\n\n\u2022  Company expects increased 2023 Reported Sales Growth of 7.0% - 8.0%, Operational Sales Growth of 7.5% - 8.5%, and\n   Adjusted Operational Sales Growth of 6.2% - 7.2%; Figures exclude the COVID-19 Vaccine\n\n\u2022  Company expects 2023 Adjusted\n...\n   12.5% at the mid-point and Adjusted Operational EPS of $9.90 - $10.00, reflecting increased growth of 11.5% at the mid-\n    point\n\n\u2022  Company reduced outstanding share count by approximately 191 million; 2023 guidance reflects only a partial-year benefit\n    of approximately 73.5 million shares or $0.28 benefit to EPS\n\n\u2022  Company secured $13.2 billion in cash proceeds from the Kenvue debt offering and initial public offering and maintains 9.5%\n    of equity stake in Kenvue\n\n\u2022  Company maintains its quarterly dividend of $1.19 per share\n\n\nNew Brunswick, N.J. (August 30, 2023) \u2013 Johnson & Johnson (NYSE: JNJ) (\u201cthe Company\u201d) today announced updates to its financials and\n2023 guidance which reflect its operations as a company focused on transformational innovation in Pharmaceutical and MedTech. The\nCompany has published a recorded webinar for investors to provide additional context behind the updated financials and 2023 guidance\nfound in this release, which may be accessed by visiting the Investors section of the Company's website at webcasts & presentations.\n\n\n\u201cThe completion of this transaction uniquely positions Johnson & Johnson as a Pharmaceutical and MedTech company focused on delivering\ntransformative healthcare solutions to patients,\u201d said Joaquin Duato, Chairman of the Board and Chief Executive Officer. \u201cWe are incredibly\nproud of the focus and dedication of our employees worldwide to achieve this milestone, which we are confident will unlock near- and long-\nterm value for all of our stakeholders.\u201d\n\n\nAs previously announced, the Company recently completed an exchange offer to finalize the separation of Kenvue Inc., formerly Johnson &\nJohnson\u2019s Consumer Health business. As a result of the completion of the exchange offer, Johnson & Johnso",
+        "document": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            3
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            5
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            1
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            7
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            26
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            24
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            25
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            19
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            18
+          ],
+          [
+            "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+            23
+          ]
+        ],
+        "tokens": 2670,
+        "seconds": 33.890984299825504,
+        "routing": "model"
+      },
+      "gold_answer": "JnJ realised $13.2 billion in cash proceeds from the separation of Kenvue.",
+      "gold_doc": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+      "gold_pages": [
+        [
+          "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+          3
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01079",
+      "question": "What are major acquisitions that AMCOR has done in FY2023, FY2022 and FY2021?",
+      "group": "fresh",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 3,\n  \"answer\": \"In FY2023, AMCOR acquired a medical device packaging company based in Shanghai, China, with annual sales of approximately $50 million. In FY2022, AMCOR completed the acquisition of DGPack s.r.o., a Czech Republic company, for $60 million. In FY2021, there is insufficient evidence to determine major acquisitions.\"\n}",
+        "document": "AMCOR_2023Q2_10Q",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "AMCOR_2023Q2_10Q",
+            31
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            33
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            13
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            25
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            12
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            17
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            35
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            7
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            34
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            15
+          ]
+        ],
+        "tokens": 2460,
+        "seconds": 36.04722340009175,
+        "routing": "model"
+      },
+      "gold_answer": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "gold_doc": "AMCOR_2023_10K",
+      "gold_pages": [
+        [
+          "AMCOR_2023_10K",
+          63
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_00460",
+      "question": "Was there any change in the number of Best Buy stores between Q2 of FY2024 and FY2023?",
+      "group": "fresh",
+      "result": {
+        "answer": "The number of Best Buy stores in the Domestic segment decreased from 930 at the beginning of fiscal 2023 to 907 at the beginning of fiscal 2024, with 1 store opened and 1 closed during Q2 FY2024.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "BESTBUY_2024Q2_10Q",
+          "page": 17
+        },
+        "evidence_excerpt": "Table of Contents\n\nSegment Performance Summary\n\nDomestic Segment\n\nSelected financial data for the Domestic segment was as follows ($ in millions):\n\n                                                                           Three Months Ended                            Six Months Ended\n                                                                          July 29, 2023           July 30, 2022           July 29, 202\n...\n(1)  Comparable online sales are included in the comparable sales calculation.\n\nThe decrease in revenue in the second quarter and first six months of fiscal 2024 was primarily driven by comparable sales declines in appliances, home theater,\ncomputing and mobile phones, partially offset by comparable sales growth in gaming. Online revenue of $2.8 billion and $5.5 billion in the second quarter and\nfirst six months of fiscal 2024 decreased 7.1% and 9.7% on a comparable basis, respectively. These decreases in revenue were primarily due to the reasons\ndescribed above and within the Consolidated Results section, above.\n\nDomestic segment stores open at the beginning and end of the second quarters of fiscal 2024 and fiscal 2023 were as follows:\n\n                                                                Fiscal 2024                                                         Fiscal 2023\n                                      Total Stores at                                  Total Stores at       Total Stores at                                 Total Stores at\n                                 Beginning of       Stores      Stores     End of Second      Beginning of       Stores      Stores    End of Second\n                             Second Quarter    Opened     Closed         Quarter       Second Quarter    Opened     Closed        Quarter\nBest Buy                                  908                   -             (1)              907               931          1             (2)              930\nOutlet Centers                               20          1             (1)               20                16          2                   -               18\nPacific Sales                                20                   -                  -               20 ",
+        "document": "BESTBUY_2024Q2_10Q",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "BESTBUY_2024Q2_10Q",
+            18
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            16
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            17
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            13
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            0
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            14
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            1
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            7
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            24
+          ],
+          [
+            "BESTBUY_2024Q2_10Q",
+            15
+          ]
+        ],
+        "tokens": 2157,
+        "seconds": 29.753552900161594,
+        "routing": "metadata_deterministic"
+      },
+      "gold_answer": "Yes, there is decline in number stores by 1.32% from 982 stores in Q2 FY 2023 to 969 by the end of Q2 FY2024.",
+      "gold_doc": "BESTBUY_2024Q2_10Q",
+      "gold_pages": [
+        [
+          "BESTBUY_2024Q2_10Q",
+          16
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": true,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_01148",
+      "question": "What industry does AMCOR primarily operate in?",
+      "group": "fresh",
+      "result": {
+        "answer": "AMCOR primarily operates in the packaging and container industry, as evidenced by the references to the issuance of senior notes related to its subsidiaries and the context of the indentures.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "AMCOR_2022_8K_dated-2022-07-01",
+          "page": 2
+        },
+        "evidence_excerpt": "Item 8.01      Other Events.\n\n      On June 30, 2022, Amcor Finance (USA), Inc. (the \u201cFormer Issuer\u201d) and Amcor Flexibles North America, Inc. (the \u201cSubstitute Issuer\u201d),\neach a wholly-owned subsidiary of Amcor plc (the \u201cCompany\u201d), entered into a (i) Second Supplemental Indenture (the \u201cSecond Supplemental\nIndenture\u201d) with the Trustee (as defined below) with respect to the Indenture, dated as of April 28, 2016 (as amended and/or supplemented to\ndate, the \u201c2016 Indenture\u201d and, together with the Second Supplemental Indenture, the \u201c2016 Indenture\u201d), among the Former Issuer, the\nguarantors party thereto and Deutsche Bank Trust Company Americas, as trustee (the \u201cTrustee\u201d), governing the Former Issuer\u2019s (a) 3.625%\nGuaranteed Senior Notes due 2026 (the \u201c2026 Notes\u201d) and (b) 4.500% Guaranteed Senior Notes due 2028 (the \u201c2028 Notes\u201d and, together with\nthe 2026 Notes, the \u201cExisting Notes\u201d) and (ii) First Supplemental Indenture (the \u201cFirst Supplemental Indenture\u201d and, together with the Second\nSupplemental Indenture, the \u201cSupplemental Indentures\u201d) with the Trustee with respect to the Indenture, dated as of June 13, 2019 (as amended\nand/or supplemented to date, the \u201c2019 Indenture\u201d and, together with the First Supplemental Indenture, the \u201c2019 Indenture\u201d and, together with\nthe 2016 Indenture, the \u201cIndentures\u201d), among the Former Issuer, the guarantors party thereto and the Trustee, governing the Former Issuer\u2019s\n(a) 3.625% Guaranteed Senior Notes due 2026 (the \u201cNew 2026 Notes\u201d) and (b) 4.500% Guaranteed Senior Notes due 2028 (the \u201cNew 2028\nNotes\u201d and, together with the New 2026 Notes, the \u201cNew Notes\u201d), in each case, relating to the substitution of the Substitute Issuer for the Former\nIssuer and the assumption by the Substitute Issuer of the covenants of the Former Issuer under the Indent",
+        "document": "AMCOR_2022_8K_dated-2022-07-01",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            6
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            1
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            3
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            8
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            5
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            0
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            2
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            7
+          ],
+          [
+            "AMCOR_2022_8K_dated-2022-07-01",
+            4
+          ]
+        ],
+        "tokens": 2384,
+        "seconds": 29.644286300055683,
+        "routing": "model"
+      },
+      "gold_answer": "Amcor is a global leader in packaging production for various use cases.",
+      "gold_doc": "AMCOR_2023_10K",
+      "gold_pages": [
+        [
+          "AMCOR_2023_10K",
+          4
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    },
+    {
+      "id": "financebench_id_00822",
+      "question": "Were there any board member nominees who had substantially more votes against joining than the other nominees?",
+      "group": "fresh",
+      "result": {
+        "answer": "INSUFFICIENT_EVIDENCE",
+        "status": "abstain",
+        "reason": "ValueError",
+        "raw_model": "{\n  \"source\": 0,\n  \"answer\": \"INSUFFICIENT_EVIDENCE\"\n}",
+        "document": "AMCOR_2023Q2_10Q",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "AMCOR_2023Q2_10Q",
+            55
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            54
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            50
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            15
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            14
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            47
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            29
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            1
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            9
+          ],
+          [
+            "AMCOR_2023Q2_10Q",
+            30
+          ]
+        ],
+        "tokens": 3021,
+        "seconds": 30.712203100090846,
+        "routing": "model"
+      },
+      "gold_answer": "Yes, his name is Richard A. Johnson",
+      "gold_doc": "FOOTLOCKER_2022_8K_dated-2022-05-20",
+      "gold_pages": [
+        [
+          "FOOTLOCKER_2022_8K_dated-2022-05-20",
+          1
+        ]
+      ],
+      "metadata_correct": false,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": true
+    },
+    {
+      "id": "financebench_id_00438",
+      "question": "Does Adobe have an improving operating margin profile as of FY2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",
+      "group": "fresh",
+      "result": {
+        "answer": "The 2022 10-K does not provide specific operating margin data, making it impossible to determine if Adobe's operating margin is improving. The document focuses on revenue recognition policies and accounting guidance rather than financial performance metrics.",
+        "status": "cited_unverified",
+        "source": {
+          "doc": "ADOBE_2022_10K",
+          "page": 64
+        },
+        "evidence_excerpt": "Table of Contents\n\n\n                                ADOBE INC.\n\n               NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (Continued)\n\n\n     Our investment portfolio consists of investment-grade securities diversified among security types, industries and issuers.\nOur cash and investments are held and primarily managed by recognized financial institutions that follow our investment\npolicy. Our policy limits the amount\n...\nletters of credit or other guarantees, whenever deemed necessary. The credit limit given to the customer is based on our risk\nassessment of their ability to pay, country risk and other factors and is not contingent on the resale of the product or on the\ncollection of payments from their customers. Certain contracts with advertising agencies contain sequential liability provisions,\nunder which the agency is not required to pay until payment is received from the agency\u2019s customers. In these circumstances,\nwe evaluate the credit-worthiness of the agency\u2019s customers in addition to the agency itself. If we license our software or\nprovide SaaS services to a customer where we have a reason to believe the customer\u2019s ability and intention to pay is not\nprobable, the arrangement is not considered to be a revenue contract. Accordingly, we will not recognize any consideration\nreceived as revenue until termination or substantive completion of the services.\n\nAdopted Accounting Guidance and Accounting Pronouncements Not Yet Effective\n\n      There have been no recent accounting pronouncements, changes in accounting pronouncements or recently adopted\naccounting guidance during fiscal 2022 that are of significance or potential significance to us.\n\nNOTE 2. REVENUE\n\nSegment Information\n\n    We report segment information based on the \u201cmanagement\u201d approach. The management approach designates the internal\nreporting used by management for making decisions and assessing performance as the source of our reportable segments.\n\n     Our Chief Executive Officer, the chief operating decision maker, reviews revenue and gross margin information for each\nof our reportable segments, but does not review operating expenses on a segment by segment basis. In addition, with the\nexcept",
+        "document": "ADOBE_2022_10K",
+        "metric": "rag",
+        "retrieved": [
+          [
+            "ADOBE_2022_10K",
+            22
+          ],
+          [
+            "ADOBE_2022_10K",
+            32
+          ],
+          [
+            "ADOBE_2022_10K",
+            23
+          ],
+          [
+            "ADOBE_2022_10K",
+            63
+          ],
+          [
+            "ADOBE_2022_10K",
+            25
+          ],
+          [
+            "ADOBE_2022_10K",
+            37
+          ],
+          [
+            "ADOBE_2022_10K",
+            50
+          ],
+          [
+            "ADOBE_2022_10K",
+            27
+          ],
+          [
+            "ADOBE_2022_10K",
+            42
+          ],
+          [
+            "ADOBE_2022_10K",
+            19
+          ]
+        ],
+        "tokens": 2166,
+        "seconds": 29.434075400000438,
+        "routing": "metadata_deterministic"
+      },
+      "gold_answer": "No the operating margins of Adobe have recently declined from 36.8% in FY 2021 to 34.6% in FY2022. A drop by 2.2% in a year.",
+      "gold_doc": "ADOBE_2022_10K",
+      "gold_pages": [
+        [
+          "ADOBE_2022_10K",
+          53
+        ]
+      ],
+      "metadata_correct": true,
+      "hit_at_10": false,
+      "strict_exact": false,
+      "abstain": false
+    }
+  ]
+}
